@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "cocktails": [
+    {
+      "id": "daiquiri",
+      "nameEn": "Daiquiri",
+      "nameZh": "黛綺莉",
+      "aliases": [
+        "代基里",
+        "戴吉利"
+      ],
+      "ibaCategory": "unforgettables",
+      "bases": [
+        "rum"
+      ],
+      "collections": [],
+      "featuredRank": 1,
+      "intro": "蘭姆酒、萊姆汁與糖構成的短飲，材料少，酸甜比例很直接。",
+      "flavorNote": "萊姆酸味明顯，糖把尖銳感收住，尾端留有蘭姆酒香。",
+      "taste": {
+        "sour": 4,
+        "sweet": 2,
+        "bitter": 0,
+        "spirit": 3
+      },
+      "aromas": [
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "light"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Daiquiri",
+            "url": "https://iba-world.com/iba-cocktail/daiquiri/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "萊姆汁約占總液量 25%，酸 4；糖僅 2 吧匙，甜 2；無苦味材料；60 ml 烈酒經搖盪稀釋，酒感 3。作為酸味基準。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "白色古巴蘭姆酒",
+          "amount": 60,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮萊姆汁",
+          "amount": 20,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "特細砂糖",
+          "amount": 2,
+          "unit": "barspoon",
+          "note": "",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料放入雪克杯，攪拌到砂糖溶解。",
+        "加入冰塊搖盪。",
+        "濾入冰鎮過的雞尾酒杯。"
+      ],
+      "glass": "coupe",
+      "techniques": [
+        "stir",
+        "shake",
+        "strain"
+      ],
+      "garnish": "無",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Daiquiri",
+        "url": "https://iba-world.com/iba-cocktail/daiquiri/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/glassware/coupe.svg",
+        "alt": "淺口高腳杯示意圖",
+        "type": "glassware"
+      },
+      "status": "published"
+    },
+    {
+      "id": "negroni",
+      "nameEn": "Negroni",
+      "nameZh": "尼格羅尼",
+      "aliases": [
+        "內格羅尼"
+      ],
+      "ibaCategory": "unforgettables",
+      "bases": [
+        "gin"
+      ],
+      "collections": [],
+      "featuredRank": 2,
+      "intro": "琴酒、金巴利與甜紅香艾酒等比例直接在杯中調製，以苦甜交織聞名。",
+      "flavorNote": "柑橘與草本的苦味最突出，香艾酒的甜味在後面支撐。",
+      "taste": {
+        "sour": 0,
+        "sweet": 3,
+        "bitter": 4,
+        "spirit": 4
+      },
+      "aromas": [
+        "herbal",
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "rounded"
+      ],
+      "families": [
+        "spirit-forward",
+        "aperitif"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [
+          "sulfites"
+        ],
+        "notes": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+        "sources": [
+          {
+            "title": "IBA — Negroni",
+            "url": "https://iba-world.com/iba-cocktail/negroni/",
+            "checkedAt": "2026-12-17"
+          },
+          {
+            "title": "衛生福利部食品藥物管理署：食品過敏原標示",
+            "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "無酸性材料，酸 0；金巴利占三分之一，苦 4；金巴利與甜香艾酒都帶糖，甜 3；全部為含酒精材料且只輕攪，酒感 4。作為苦味基準。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "琴酒",
+          "amount": 30,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "金巴利苦酒（Campari）",
+          "amount": 30,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "甜紅香艾酒",
+          "amount": 30,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "在冰鎮過的古典杯中裝滿冰塊。",
+        "倒入所有材料，輕輕攪拌。"
+      ],
+      "glass": "old-fashioned",
+      "techniques": [
+        "build",
+        "stir"
+      ],
+      "garnish": "半片柳橙",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Negroni",
+        "url": "https://iba-world.com/iba-cocktail/negroni/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/glassware/old-fashioned.svg",
+        "alt": "古典杯示意圖",
+        "type": "glassware"
+      },
+      "status": "published"
+    },
+    {
+      "id": "mojito",
+      "nameEn": "Mojito",
+      "nameZh": "莫希托",
+      "aliases": [
+        "莫吉托",
+        "摩西多"
+      ],
+      "ibaCategory": "contemporary",
+      "bases": [
+        "rum"
+      ],
+      "collections": [
+        "sparkling"
+      ],
+      "featuredRank": 3,
+      "intro": "蘭姆酒、萊姆、薄荷與蘇打水的長飲，清涼感來自薄荷與氣泡。",
+      "flavorNote": "薄荷香先出現，萊姆酸味被氣泡水拉開，喝起來輕盈。",
+      "taste": {
+        "sour": 3,
+        "sweet": 2,
+        "bitter": 0,
+        "spirit": 2
+      },
+      "aromas": [
+        "citrus",
+        "herbal"
+      ],
+      "drinkFormat": "long",
+      "carbonation": "sparkling",
+      "mouthfeel": [
+        "light"
+      ],
+      "families": [
+        "fizz-collins"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Mojito",
+            "url": "https://iba-world.com/iba-cocktail/mojito/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "萊姆汁與黛綺莉同為 20 ml，但有蘇打水稀釋，酸 3；糖 2 茶匙，甜 2；無苦味材料；蘭姆酒 45 ml 再以蘇打水補滿，酒感 2。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "白色古巴蘭姆酒",
+          "amount": 45,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮萊姆汁",
+          "amount": 20,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "薄荷枝",
+          "amount": 6,
+          "unit": "sprig",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "白蔗糖",
+          "amount": 2,
+          "unit": "tsp",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "蘇打水",
+          "amount": null,
+          "unit": null,
+          "note": "補滿",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將薄荷枝、糖與萊姆汁在杯中混合。",
+        "加入少量蘇打水，再把杯子裝滿冰塊。",
+        "倒入蘭姆酒，以蘇打水補滿，輕輕攪拌。"
+      ],
+      "glass": "highball",
+      "techniques": [
+        "build",
+        "stir"
+      ],
+      "garnish": "薄荷枝、萊姆片",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Mojito",
+        "url": "https://iba-world.com/iba-cocktail/mojito/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/glassware/highball.svg",
+        "alt": "高球杯示意圖",
+        "type": "glassware"
+      },
+      "status": "published"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "unforgettables",
+      "labelZh": "難忘經典",
+      "labelEn": "The Unforgettables"
+    },
+    {
+      "id": "contemporary",
+      "labelZh": "當代經典",
+      "labelEn": "Contemporary Classics"
+    },
+    {
+      "id": "new-era",
+      "labelZh": "新時代調酒",
+      "labelEn": "New Era Drinks"
+    }
+  ],
+  "bases": [
+    {
+      "id": "gin",
+      "labelZh": "琴酒",
+      "labelEn": "Gin"
+    },
+    {
+      "id": "rum",
+      "labelZh": "蘭姆酒",
+      "labelEn": "Rum"
+    },
+    {
+      "id": "whiskey",
+      "labelZh": "威士忌",
+      "labelEn": "Whiskey"
+    },
+    {
+      "id": "vodka",
+      "labelZh": "伏特加",
+      "labelEn": "Vodka"
+    },
+    {
+      "id": "tequila",
+      "labelZh": "龍舌蘭",
+      "labelEn": "Tequila"
+    },
+    {
+      "id": "brandy",
+      "labelZh": "白蘭地",
+      "labelEn": "Brandy"
+    },
+    {
+      "id": "pisco",
+      "labelZh": "皮斯可",
+      "labelEn": "Pisco"
+    },
+    {
+      "id": "cachaca",
+      "labelZh": "卡夏莎",
+      "labelEn": "Cachaça"
+    },
+    {
+      "id": "mezcal",
+      "labelZh": "梅斯卡爾",
+      "labelEn": "Mezcal"
+    },
+    {
+      "id": "wine",
+      "labelZh": "葡萄酒",
+      "labelEn": "Wine"
+    },
+    {
+      "id": "aperitif",
+      "labelZh": "開胃酒類",
+      "labelEn": "Aperitif"
+    },
+    {
+      "id": "liqueur",
+      "labelZh": "利口酒",
+      "labelEn": "Liqueur"
+    },
+    {
+      "id": "non-alcoholic",
+      "labelZh": "無酒精",
+      "labelEn": "Non-alcoholic"
+    }
+  ],
+  "aromas": [
+    {
+      "id": "citrus",
+      "labelZh": "柑橘",
+      "labelEn": "Citrus"
+    },
+    {
+      "id": "berry",
+      "labelZh": "莓果",
+      "labelEn": "Berry"
+    },
+    {
+      "id": "orchard-fruit",
+      "labelZh": "果園水果",
+      "labelEn": "Orchard fruit"
+    },
+    {
+      "id": "tropical",
+      "labelZh": "熱帶水果",
+      "labelEn": "Tropical"
+    },
+    {
+      "id": "herbal",
+      "labelZh": "草本",
+      "labelEn": "Herbal"
+    },
+    {
+      "id": "floral",
+      "labelZh": "花香",
+      "labelEn": "Floral"
+    },
+    {
+      "id": "nutty",
+      "labelZh": "堅果",
+      "labelEn": "Nutty"
+    },
+    {
+      "id": "coffee",
+      "labelZh": "咖啡",
+      "labelEn": "Coffee"
+    },
+    {
+      "id": "cocoa",
+      "labelZh": "可可",
+      "labelEn": "Cocoa"
+    },
+    {
+      "id": "spice",
+      "labelZh": "香料",
+      "labelEn": "Spice"
+    },
+    {
+      "id": "smoky",
+      "labelZh": "煙燻",
+      "labelEn": "Smoky"
+    },
+    {
+      "id": "oak-vanilla",
+      "labelZh": "木質／香草",
+      "labelEn": "Oak / vanilla"
+    },
+    {
+      "id": "caramel",
+      "labelZh": "焦糖",
+      "labelEn": "Caramel"
+    },
+    {
+      "id": "savory",
+      "labelZh": "鹹鮮",
+      "labelEn": "Savory"
+    }
+  ],
+  "glassware": [
+    {
+      "id": "old-fashioned",
+      "labelZh": "古典杯",
+      "labelEn": "Old fashioned"
+    },
+    {
+      "id": "highball",
+      "labelZh": "高球杯",
+      "labelEn": "Highball"
+    },
+    {
+      "id": "coupe",
+      "labelZh": "淺口高腳杯",
+      "labelEn": "Coupe"
+    },
+    {
+      "id": "collins",
+      "labelZh": "柯林杯",
+      "labelEn": "Collins"
+    },
+    {
+      "id": "cocktail",
+      "labelZh": "馬丁尼杯",
+      "labelEn": "Cocktail glass"
+    },
+    {
+      "id": "unknown",
+      "labelZh": "未明確指定",
+      "labelEn": "Not specified"
+    },
+    {
+      "id": "hurricane",
+      "labelZh": "颶風杯",
+      "labelEn": "Hurricane"
+    }
+  ],
+  "techniques": [
+    {
+      "id": "shake",
+      "labelZh": "搖盪",
+      "labelEn": "Shake"
+    },
+    {
+      "id": "stir",
+      "labelZh": "攪拌",
+      "labelEn": "Stir"
+    },
+    {
+      "id": "build",
+      "labelZh": "直接調製",
+      "labelEn": "Build"
+    },
+    {
+      "id": "muddle",
+      "labelZh": "搗壓",
+      "labelEn": "Muddle"
+    },
+    {
+      "id": "strain",
+      "labelZh": "過濾",
+      "labelEn": "Strain"
+    },
+    {
+      "id": "blend",
+      "labelZh": "攪打",
+      "labelEn": "Blend"
+    }
+  ],
+  "units": [
+    {
+      "id": "ml",
+      "labelZh": "毫升",
+      "labelEn": "ml"
+    },
+    {
+      "id": "barspoon",
+      "labelZh": "吧匙",
+      "labelEn": "barspoon"
+    },
+    {
+      "id": "dash",
+      "labelZh": "少量滴注",
+      "labelEn": "dash"
+    },
+    {
+      "id": "tsp",
+      "labelZh": "茶匙",
+      "labelEn": "tsp"
+    },
+    {
+      "id": "piece",
+      "labelZh": "個／片",
+      "labelEn": "piece"
+    },
+    {
+      "id": "drops",
+      "labelZh": "滴",
+      "labelEn": "drops"
+    },
+    {
+      "id": "shot",
+      "labelZh": "份",
+      "labelEn": "shot"
+    },
+    {
+      "id": "sprig",
+      "labelZh": "枝",
+      "labelEn": "sprig"
+    }
+  ],
+  "collections": [
+    {
+      "id": "coffee",
+      "labelZh": "咖啡風味",
+      "labelEn": "Coffee"
+    },
+    {
+      "id": "sparkling",
+      "labelZh": "氣泡調酒",
+      "labelEn": "Sparkling"
+    },
+    {
+      "id": "taiwan-tea",
+      "labelZh": "台灣茶香",
+      "labelEn": "Taiwanese tea"
+    },
+    {
+      "id": "non-alcoholic",
+      "labelZh": "無酒精調飲",
+      "labelEn": "Non-alcoholic"
+    }
+  ],
+  "drinkFormats": [
+    {
+      "id": "short",
+      "labelZh": "短飲",
+      "labelEn": "Short"
+    },
+    {
+      "id": "long",
+      "labelZh": "長飲",
+      "labelEn": "Long"
+    },
+    {
+      "id": "other",
+      "labelZh": "其他／不易界定",
+      "labelEn": "Other"
+    }
+  ],
+  "carbonation": [
+    {
+      "id": "still",
+      "labelZh": "無氣泡",
+      "labelEn": "Still"
+    },
+    {
+      "id": "sparkling",
+      "labelZh": "有氣泡",
+      "labelEn": "Sparkling"
+    },
+    {
+      "id": "unknown",
+      "labelZh": "待確認",
+      "labelEn": "Unknown"
+    }
+  ],
+  "mouthfeel": [
+    {
+      "id": "light",
+      "labelZh": "輕盈",
+      "labelEn": "Light"
+    },
+    {
+      "id": "rounded",
+      "labelZh": "圓潤",
+      "labelEn": "Rounded"
+    },
+    {
+      "id": "silky",
+      "labelZh": "絲滑",
+      "labelEn": "Silky"
+    },
+    {
+      "id": "creamy",
+      "labelZh": "奶油感",
+      "labelEn": "Creamy"
+    },
+    {
+      "id": "foamy",
+      "labelZh": "泡沫感",
+      "labelEn": "Foamy"
+    }
+  ],
+  "families": [
+    {
+      "id": "sour",
+      "labelZh": "酸酒類",
+      "labelEn": "Sour"
+    },
+    {
+      "id": "spirit-forward",
+      "labelZh": "烈酒主導型",
+      "labelEn": "Spirit-forward"
+    },
+    {
+      "id": "highball",
+      "labelZh": "高球類",
+      "labelEn": "Highball"
+    },
+    {
+      "id": "fizz-collins",
+      "labelZh": "氣泡長飲類",
+      "labelEn": "Fizz / Collins"
+    },
+    {
+      "id": "aperitif",
+      "labelZh": "開胃型",
+      "labelEn": "Aperitif"
+    },
+    {
+      "id": "tropical",
+      "labelZh": "熱帶／Tiki 風格",
+      "labelEn": "Tropical"
+    },
+    {
+      "id": "dessert",
+      "labelZh": "甜點風格",
+      "labelEn": "Dessert"
+    },
+    {
+      "id": "coffee",
+      "labelZh": "咖啡調酒",
+      "labelEn": "Coffee"
+    },
+    {
+      "id": "savory",
+      "labelZh": "鹹鮮型",
+      "labelEn": "Savory"
+    }
+  ],
+  "allergenTypes": [
+    {
+      "id": "crustaceans",
+      "labelZh": "甲殼類",
+      "labelEn": "Crustaceans"
+    },
+    {
+      "id": "mango",
+      "labelZh": "芒果",
+      "labelEn": "Mango"
+    },
+    {
+      "id": "peanuts",
+      "labelZh": "花生",
+      "labelEn": "Peanuts"
+    },
+    {
+      "id": "dairy",
+      "labelZh": "牛奶／羊奶",
+      "labelEn": "Milk"
+    },
+    {
+      "id": "egg",
+      "labelZh": "蛋",
+      "labelEn": "Egg"
+    },
+    {
+      "id": "tree-nuts",
+      "labelZh": "堅果類",
+      "labelEn": "Tree nuts"
+    },
+    {
+      "id": "sesame",
+      "labelZh": "芝麻",
+      "labelEn": "Sesame"
+    },
+    {
+      "id": "gluten-grains",
+      "labelZh": "含麩質穀物",
+      "labelEn": "Gluten-containing grains"
+    },
+    {
+      "id": "soy",
+      "labelZh": "大豆",
+      "labelEn": "Soy"
+    },
+    {
+      "id": "fish",
+      "labelZh": "魚類",
+      "labelEn": "Fish"
+    },
+    {
+      "id": "sulfites",
+      "labelZh": "亞硫酸鹽（依成品與原料確認）",
+      "labelEn": "Sulfites"
+    }
+  ]
+}
