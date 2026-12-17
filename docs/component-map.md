@@ -56,7 +56,7 @@
 | 已選條件 | 圖鑑 | `.chips > button.btn.chip`（aria-label「移除條件 X」）＋`.btn-link` 清除全部 | soft-blue、ink | `library.js` |
 | 酒卡網格 | 圖鑑 | `.row.row-cols-1.row-cols-md-2.row-cols-xl-3.g-3.g-lg-4` | 無 | `cards.js` |
 | 分頁 | 圖鑑 | `nav > ul.pagination > .page-item > button.page-link`，上一頁／頁碼／下一頁，`aria-current=page`，零結果隱藏 | ink、surface、line、soft-blue、muted | `library.js` |
-| 零結果 | 圖鑑 | `.empty`＋h3.h2「找不到符合的酒款」＋條件文字＋「清除全部條件」 | 同空狀態 | `library.js` |
+| 零結果 | 圖鑑 | `.empty`＋h3.h2「找不到符合的酒款」＋「清除全部條件」；條件看上方 chips | 同空狀態 | `library.js` |
 
 ## 詳情 cocktail.html
 

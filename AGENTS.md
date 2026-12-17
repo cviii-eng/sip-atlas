@@ -34,3 +34,4 @@
 - 驗證資料：`python scripts/validate-data.py`
 - 轉換插畫：`python scripts/optimize-images.py`
 - 推薦測試：`node --test tests/recommend.test.mjs`
+- 搜尋測試：`node --test tests/search.test.mjs`
