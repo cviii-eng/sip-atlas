@@ -95,9 +95,9 @@
         "checkedAt": "2026-12-17"
       },
       "image": {
-        "src": "images/glassware/coupe.svg",
-        "alt": "淺口高腳杯示意圖",
-        "type": "glassware"
+        "src": "images/cocktails/daiquiri.webp",
+        "alt": "淺口高腳杯盛裝淡黃色黛綺莉，沒有冰塊與裝飾",
+        "type": "illustration"
       },
       "status": "published"
     },
@@ -201,9 +201,9 @@
         "checkedAt": "2026-12-17"
       },
       "image": {
-        "src": "images/glassware/old-fashioned.svg",
-        "alt": "古典杯示意圖",
-        "type": "glassware"
+        "src": "images/cocktails/negroni.webp",
+        "alt": "古典杯中的深紅色尼格羅尼，有冰塊和柳橙片",
+        "type": "illustration"
       },
       "status": "published"
     },
@@ -317,9 +317,9 @@
         "checkedAt": "2026-12-17"
       },
       "image": {
-        "src": "images/glassware/highball.svg",
-        "alt": "高球杯示意圖",
-        "type": "glassware"
+        "src": "images/cocktails/mojito.webp",
+        "alt": "高球杯中的淡綠色莫希托，有冰塊、氣泡、薄荷枝和萊姆片",
+        "type": "illustration"
       },
       "status": "published"
     }
