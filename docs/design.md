@@ -23,6 +23,7 @@ Sip Atlas 是一本可以探索、搜尋、收藏的插畫式調酒手冊。調�
 | --atlas-surface | #FFFCF4 | 卡片、表單與主要閱讀區 |
 | --atlas-art-paper | #FCF4E8 | 獨立插畫圖框底色，配合母圖紙色 |
 | --atlas-ink | #283B55 | 主色、標題、主按鈕（墨藍） |
+| --atlas-ink-strong | #1D2D42 | 主按鈕 hover／active、Toast 陰影基色 |
 | --atlas-text | #292C30 | 內文字色 |
 | --atlas-muted | #566273 | 說明、次要文字 |
 | --atlas-accent | #A04731 | 收藏／連結重點、少量品牌強調（赤陶） |
@@ -38,7 +39,7 @@ Sip Atlas 是一本可以探索、搜尋、收藏的插畫式調酒手冊。調�
 | --atlas-spirit | #5D718B | 酒感圖形指標（霧藍） |
 | --atlas-bitter | #76513A | 苦度圖形指標 |
 
-主色按鈕墨藍底、白色字；hover/focus 墨藍加深（#1D2D42），disabled 使用淡色背景與可理解文字。次要按鈕紙白底墨藍邊；連結保持可辨識（正文連結底線）。赤陶作收藏啟用及少量互動重點。錯誤 Alert 用 Bootstrap danger 受控樣式並加文字，成功可用 muted green/Bootstrap success。
+主色按鈕墨藍底、白色字；hover/focus 墨藍加深（#1D2D42），disabled 使用淡色背景與可理解文字。次要按鈕紙白底墨藍邊；連結保持可辨識（正文連結底線）。赤陶作收藏啟用及少量互動重點。狀態色只用既有 token：錯誤 Alert 為 soft-terracotta 底、accent 邊框、text 字；警告 Alert（如儲存失敗）為 soft-sand 底、sand-ink 字；資訊 Alert 為 soft-blue 底、ink 字。停用按鈕用 soft-blue 底、muted 字；停用欄位用 soft-sand 底；量條與滑桿底用 soft-sand；讀取骨架用 line。半透明焦點與陰影以 color-mix() 由 ink／ink-strong 調出，--atlas-focus 是由 surface 與 ink 組成的雙層外圈，不另立色票。
 
 分類標籤：各類維持相同 badge 形式；難忘經典 ink / soft-blue，當代經典 accent / soft-terracotta，新時代調酒 sand-ink / soft-sand。分類及風味標籤皆帶文字。
 對比：普通正文、次要文字、白字主按鈕目標 WCAG AA。細分隔線作裝飾，表單從 control-line / 高對比 focus ring 顯示界線；文字和 UI 實際組合需使用對比工具驗證。不要用金色／低對比顏色作小標籤正文。
@@ -51,6 +52,7 @@ CSS 初始 token 範例（可依原型微調 spacing，僅維護一處）：
   --atlas-surface: #FFFCF4;
   --atlas-art-paper: #FCF4E8;
   --atlas-ink: #283B55;
+  --atlas-ink-strong: #1D2D42;
   --atlas-text: #292C30;
   --atlas-muted: #566273;
   --atlas-accent: #A04731;
@@ -78,6 +80,7 @@ CSS 初始 token 範例（可依原型微調 spacing，僅維護一處）：
   --atlas-space-8: 32px;
   --atlas-space-12: 48px;
   --atlas-space-16: 64px;
+  --atlas-focus: 0 0 0 2px var(--atlas-surface), 0 0 0 5px var(--atlas-ink);
   --bs-body-bg: var(--atlas-paper);
   --bs-body-color: var(--atlas-text);
   --bs-body-font-family: var(--atlas-body-font);
@@ -114,8 +117,10 @@ Bootstrap .btn-primary、.btn-outline-primary、form-range thumb、form-check-in
 | 首頁中文 hero | 36–42px | 54–60px | Noto Serif TC 600 / 1.25 |
 | 其他頁 h1 | 32px | 44px | Noto Serif TC 600 / 1.3 |
 | h2 | 24px | 30px | Noto Serif TC 600 / 1.4 |
-| 卡片中文名 | 20px | 22px | Noto Serif TC 600 / 1.4 |
-| 英文酒名 | 17–18px | 18–20px | Cormorant Garamond 600 / 1.25 |
+| 卡片英文酒名（在上） | 24px | 26px | Cormorant Garamond 600 / 1.25，墨藍 |
+| 卡片中文名（在下） | 16px | 17px | Noto Serif TC 600 / 1.4，--atlas-muted |
+| 詳情英文名 h1 | 32px | 44px | Cormorant Garamond 600 / 1.2 |
+| 詳情中文名 | 24px | 32px | Noto Serif TC 600 / 1.4，--atlas-muted |
 | 內文 | 16px | 16–18px | DM Sans / Noto Sans TC 400 / 1.65–1.75 |
 | 表單及按鈕 | 16px | 16px | DM Sans / Noto Sans TC 500 / 1.4 |
 | 標籤／說明 | 13–14px | 13–14px | DM Sans / Noto Sans TC 500 / 1.5 |
@@ -148,15 +153,15 @@ Bootstrap 5.3 標準斷點：sm 576、md 768、lg 992、xl 1200、xxl 1400px。�
 
 ### 5.1 Navbar 與 footer
 
-Navbar 暖紙底、下緣細線，一致品牌與 5 個頁面連結（首頁、風味探索、調酒圖鑑、調酒知識、收藏）。桌機可在最右放收藏入口，手機收進導覽。當前頁用底線與 aria-current／對比；收合鈕顯示可讀名稱、焦點可見。Footer 使用柔和分隔線、站名、資料來源／風味評分／AI 插畫說明、可讀的「未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車」，保留課程規定資訊位置。
+Navbar 暖紙底、下緣細線，一致品牌與 5 個頁面連結（首頁、風味探索、調酒圖鑑、調酒知識、收藏）。桌機可在最右放收藏入口，手機收進導覽。當前頁用底線與 aria-current／對比；收合鈕顯示可讀名稱、焦點可見。Footer 使用柔和分隔線：左側站名、「酒譜與分類參考 IBA 官方公開資料。」與「關於本站」連結（basics.html#about）；右側可讀的「未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車」。資料來源、風味評分與 AI 插畫說明不放頁尾，集中在 basics.html#about。導覽列不顯示收藏款數。
 
 ### 5.2 Cocktail Card
 
 圖框 4:5（540x675 或等比例），同背景、相對物件比例及基線。插畫區套用 --atlas-art-paper #FCF4E8，圖檔背景生成/適配同色，卡片正文保留 --atlas-surface。檢查紙底邊界，必要時微調圖像生成背景；object-fit: contain；固定 aspect-ratio 避免載入跳動。卡面 surface、1px line、12px 圓角，平常無重陰影。推薦、搜尋、收藏和首頁使用同一 variant，可按功能增加緊湊推薦理由列。
 
 卡片結構由上到下：
-1. 4:5 完整杯子插畫（示意圖則可見「杯型示意」文字）。
-2. 中文酒名 h2 或 h3、英文原名下一行。
+1. 4:5 完整杯子插畫。沒有插畫時用共用杯型 SVG，圖上不加文字，alt 寫「古典杯示意圖」等杯型示意。
+2. 英文酒名（h2 或 h3，Cormorant Garamond、墨藍）在上，中文酒名（Noto Serif TC、--atlas-muted）在下一行。
 3. 基酒 + 1–2 個主要風味標籤（小字明確可讀）；分類在視覺需要時顯示。
 4. 「看酒譜」或酒名連結，另有愛心收藏按鈕（outline 空心 / active 實心），觸控至少約 44x44，aria-pressed 及可讀名稱。卡片連結與收藏按鈕互不巢狀。
 5. Finder 的卡片下方加推薦理由；同樣顯示清楚的匹配與差距。無精確吻合就用「較接近」。
@@ -175,14 +180,14 @@ Input group 放放大鏡 icon、搜尋 input、清除鈕。篩選組標題、各
 
 ### 5.5 詳情
 
-麵包屑簡短、返回圖鑑入口；主圖 4:5 畫布完整呈現，手機與標題先後順序依第 4 節。上方中文名、英文名、IBA 分類、基酒與短介，收藏鍵明顯。
+麵包屑簡短，最後一項用英文酒名；返回圖鑑入口。主圖 4:5 畫布完整呈現，手機與標題先後順序依第 4 節。上方 IBA 分類、英文名（h1）、中文名、基酒與香氣標籤、短介，收藏鍵明顯。
 風味輪廓用四條水平量尺（.progress，可依主要風味色）；旁標酸/甜/苦/酒感與 0–5 數字，並明示「本站編輯評分」，這段文字是連到 basics.html#flavors 的一般正文連結；不放評分依據、評分方式等方法說明。0 分的量條仍有文字；待評顯示「待校準」。重複標籤可省略以減少干擾。
-材料列以 list-group 或清楚語意清單呈現，用量右對齊、名稱左對齊；清單下方用一行小字（.small、--atlas-muted，維持 AA 對比）列出過敏原：已知含有寫「含有：…」，選用或依品牌需確認寫「可能含有：…」，兩者以「；」分隔；兩者都沒有時不顯示，不用 Alert。長短飲、氣泡、口感與家族以圖鑑一致標籤或知識連結呈現。配方步驟為普通有序列表，不用圖示代替操作文字。知識與來源連結可辨、資料來源區域靠近配方或故事。相關酒款置底。
+材料列以 list-group 或清楚語意清單呈現，用量右對齊、名稱左對齊；清單下方用一行小字（.small、--atlas-muted，維持 AA 對比）列出過敏原：已知含有寫「含有：…」，選用或依品牌需確認寫「可能含有：…」，兩者以「；」分隔；兩者都沒有時不顯示，不用 Alert。「飲用型態與口感」以 dl 列出長短飲、氣泡、口感、家族、杯型、技法、裝飾，值可連到知識詞條；桌機放在主圖下方。配方步驟為普通有序列表，不用圖示代替操作文字。知識與來源連結可辨、資料來源區域靠近配方或故事。相關酒款置底。
 詳情分成風味、材料、調製、故事幾個 section，適當留白；不要堆疊大量互相分離的卡框。
 
 ### 5.6 知識與狀態
 
-Accordion 顯示可讀章節與中英詞名，展開內容有例酒連結。Toast 放底部右側／手機底部中央，避免遮擋主要按鈕，適當時間退出且重要錯誤有持久文字訊息。 
+Accordion 顯示可讀章節與中英詞名，展開內容有例酒連結。Toast 放底部右側／手機底部中央，避免遮擋主要按鈕，適當時間退出且重要錯誤有持久文字訊息。取消收藏的 Toast 附「復原」按鈕。 
 Loading：固定尺寸的簡潔 placeholder 或文字搭 spinner，aria-live。Error：清楚說明失敗與「重試」按鈕。空結果：說明零筆並提供「清除條件」。空收藏：一句說明、按鈕去圖鑑或探索。Invalid detail：明確找不到及返回圖鑑。所有元件準備 default、hover、focus-visible、selected、disabled（如適用）、loading/error/empty（如適用），讓設計稿含實際狀態。
 
 ## 6. 六頁高保真原型驗收
@@ -195,6 +200,8 @@ Claude Design 先完成 390px 與 1440px 的 library、finder、detail 三頁，
 - Favorites 一款已收藏、移除最後一款後的空狀態。
 - Basics Accordion 展開與收合；Home 首屏主要 CTA 可立即使用。
 原型可使用具體小型測試資料呈現設計狀態，清楚標示測試分數。確認布局、操作路徑、字級及圖像可辨，再移交程式實作。
+
+定稿原型在 docs/references/prototype/sip-atlas-handoff/，元件對照在 docs/component-map.md。原型 README「定稿時改掉的規則」已於 2026-12-18 逐項檢討並併入本文件與 spec.md；之後兩者與原型或其 README 不同時，以 spec.md 與本文件為準。
 
 ## 7. 圖鑑插畫 Art Direction
 

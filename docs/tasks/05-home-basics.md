@@ -7,10 +7,11 @@
 1. 完成 `index.html`：兩個入口、三個 IBA 分類、三款精選
 2. 首頁主圖用 `docs/references/illustration-reference.png` 轉成 WebP，存到 `images/brand/`
 3. 完成 `basics.html`：基酒、杯型、技法、風味、文化，使用 Accordion
-4. 頁尾補上資料來源、評分與 AI 插畫說明
+4. 在 `basics.html#about`（關於本站）寫資料來源、風味評分方式與 AI 插畫說明；頁尾的「關於本站」已連到這裡，頁尾本身不加說明
 
 ## 驗收
 - 首頁的分類數量由資料計算
 - 點分類會進入已篩選的圖鑑
 - 由錨點進入知識頁時，對應段落自動展開
 - 詞條能連到相關酒款
+- 從頁尾「關於本站」進入時，#about 段落可見
