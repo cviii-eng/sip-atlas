@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>同分全部展開｜Sip Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="atlas-app">
+      <a class="skip-link" href="#main">跳至主要內容</a>
+      <header>
+        <nav class="navbar navbar-expand-lg atlas-navbar" aria-label="主導覽">
+          <div class="container">
+            <a class="navbar-brand" href="../index.html" aria-label="Sip Atlas 首頁"
+              ><svg
+                width="26"
+                height="34"
+                viewBox="0 0 26 34"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M2 5.5c0 7 4.6 11 11 11s11-4 11-11"></path>
+                <ellipse cx="13" cy="5.5" rx="11" ry="2.4"></ellipse>
+                <path d="M13 16.5V31M6.5 32c1.8-1 4-1.4 6.500-1.4s4.700.4 6.500 1.400"></path></svg
+              ><span class="brand-wordmark" lang="en">Sip Atlas</span></a
+            ><button
+              type="button"
+              class="navbar-toggler"
+              aria-controls="nav"
+              aria-expanded="false"
+              aria-label="開啟選單"
+              data-bs-toggle="collapse"
+              data-bs-target="#nav"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+            <div id="nav" class="collapse navbar-collapse">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html"><span class="nav-t">首頁</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="../finder.html" aria-current="page"><span class="nav-t">風味探索</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../library.html"><span class="nav-t">調酒圖鑑</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../basics.html"><span class="nav-t">調酒知識</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../favorites.html"><span class="nav-t">收藏</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1" style="outline: none">
+        <div class="container page-foot-gap">
+          <div class="page-head"><h1 class="mb-0">風味探索</h1></div>
+          <div class="row g-4 g-xl-5">
+            <div class="col-12 col-lg-5 col-xxl-4">
+              <form class="finder-form" aria-label="風味偏好">
+                <div class="mb-4">
+                  <label class="form-label" for="base">基酒</label
+                  ><select id="base" class="form-select">
+                    <option value="" selected="">不限</option>
+                    <option value="gin">琴酒（13 款）</option>
+                    <option value="rum">蘭姆酒（9 款）</option>
+                    <option value="whiskey">威士忌（10 款）</option>
+                    <option value="vodka">伏特加（7 款）</option>
+                    <option value="tequila">龍舌蘭（4 款）</option>
+                    <option value="brandy">白蘭地（3 款）</option>
+                    <option value="pisco">皮斯可（1 款）</option>
+                    <option value="cachaca">卡夏莎（1 款）</option>
+                    <option value="mezcal">梅斯卡爾（1 款）</option>
+                    <option value="wine">葡萄酒（2 款）</option>
+                    <option value="aperitif">開胃酒類（2 款）</option>
+                    <option value="liqueur">利口酒（1 款）</option>
+                  </select>
+                </div>
+                <fieldset class="mb-4">
+                  <legend class="form-legend mb-2">風味強度</legend>
+                  <div class="axis">
+                    <div class="axis-head">
+                      <label class="form-label mb-0" for="axis-sour">酸</label><output class="axis-value num" for="axis-sour">3</output>
+                    </div>
+                    <input
+                      type="range"
+                      class="form-range"
+                      id="axis-sour"
+                      min="0"
+                      max="5"
+                      step="1"
+                      aria-valuetext="3"
+                      value="3"
+                      style="--c: var(--atlas-sour); --v: calc(12px + (100% - 24px) * 0.6)"
+                    />
+                    <div class="axis-ends"><span>0 幾乎沒有</span><span>5 很明顯</span></div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="any-sour" /><label class="form-check-label" for="any-sour"
+                        ><span>不拘<span class="visually-hidden">酸</span></span></label
+                      >
+                    </div>
+                  </div>
+                  <div class="axis">
+                    <div class="axis-head">
+                      <label class="form-label mb-0" for="axis-sweet">甜</label><output class="axis-value num" for="axis-sweet">3</output>
+                    </div>
+                    <input
+                      type="range"
+                      class="form-range"
+                      id="axis-sweet"
+                      min="0"
+                      max="5"
+                      step="1"
+                      aria-valuetext="3"
+                      value="3"
+                      style="--c: var(--atlas-sweet); --v: calc(12px + (100% - 24px) * 0.6)"
+                    />
+                    <div class="axis-ends"><span>0 低甜／偏乾</span><span>5 很明顯</span></div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="any-sweet" /><label class="form-check-label" for="any-sweet"
+                        ><span>不拘<span class="visually-hidden">甜</span></span></label
+                      >
+                    </div>
+                  </div>
+                  <div class="axis">
+                    <div class="axis-head">
+                      <label class="form-label mb-0" for="axis-bitter">苦</label
+                      ><output class="axis-value num off" for="axis-bitter">不拘</output>
+                    </div>
+                    <input
+                      type="range"
+                      class="form-range"
+                      id="axis-bitter"
+                      min="0"
+                      max="5"
+                      step="1"
+                      disabled=""
+                      aria-valuetext="不拘"
+                      value="3"
+                      style="--c: var(--atlas-bitter); --v: calc(12px + (100% - 24px) * 0.6)"
+                    />
+                    <div class="axis-ends"><span>0 幾乎沒有</span><span>5 很明顯</span></div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="any-bitter" checked="" /><label
+                        class="form-check-label"
+                        for="any-bitter"
+                        ><span>不拘<span class="visually-hidden">苦</span></span></label
+                      >
+                    </div>
+                  </div>
+                  <div class="axis">
+                    <div class="axis-head">
+                      <label class="form-label mb-0" for="axis-spirit">酒感</label
+                      ><output class="axis-value num off" for="axis-spirit">不拘</output>
+                    </div>
+                    <input
+                      type="range"
+                      class="form-range"
+                      id="axis-spirit"
+                      min="0"
+                      max="5"
+                      step="1"
+                      disabled=""
+                      aria-valuetext="不拘"
+                      value="3"
+                      style="--c: var(--atlas-spirit); --v: calc(12px + (100% - 24px) * 0.6)"
+                    />
+                    <div class="axis-ends"><span>0 輕柔</span><span>5 濃烈</span></div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="any-spirit" checked="" /><label
+                        class="form-check-label"
+                        for="any-spirit"
+                        ><span>不拘<span class="visually-hidden">酒感</span></span></label
+                      >
+                    </div>
+                  </div>
+                </fieldset>
+                <fieldset class="mb-4">
+                  <legend class="form-legend mb-1">香氣</legend>
+                  <p class="label-sm text-muted-ink mb-3">可複選。數字是目前基酒條件下的款數。</p>
+                  <div class="aroma-set">
+                    <input type="checkbox" class="btn-check" id="aroma-citrus" autocomplete="off" checked="" /><label
+                      class="btn btn-aroma"
+                      for="aroma-citrus"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >柑橘<span class="n num">41 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-berry" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-berry"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >莓果<span class="n num">6 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-orchard-fruit" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-orchard-fruit"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >果園水果<span class="n num">1 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-tropical" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-tropical"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >熱帶水果<span class="n num">4 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-herbal" autocomplete="off" checked="" /><label
+                      class="btn btn-aroma"
+                      for="aroma-herbal"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >草本<span class="n num">18 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-floral" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-floral"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >花香<span class="n num">3 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-nutty" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-nutty"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >堅果<span class="n num">2 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-coffee" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-coffee"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >咖啡<span class="n num">3 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-cocoa" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-cocoa"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >可可<span class="n num">2 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-spice" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-spice"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >香料<span class="n num">9 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-smoky" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-smoky"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >煙燻<span class="n num">2 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-oak-vanilla" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-oak-vanilla"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >木質／香草<span class="n num">10 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-caramel" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-caramel"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >焦糖<span class="n num">3 款</span></label
+                    ><input type="checkbox" class="btn-check" id="aroma-savory" autocomplete="off" /><label
+                      class="btn btn-aroma"
+                      for="aroma-savory"
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.800"
+                        aria-hidden="true"
+                      >
+                        <path d="M1.500 6.500 4.500 9.500 10.500 2.500"></path></svg
+                      >鹹鮮<span class="n num">1 款</span></label
+                    >
+                  </div>
+                </fieldset>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">看推薦</button
+                  ><button type="button" class="btn btn-outline-primary">清除偏好</button>
+                </div>
+              </form>
+            </div>
+            <section class="col-12 col-lg-7 col-xxl-8" aria-labelledby="result-title" aria-live="polite">
+              <h2 id="result-title" tabindex="-1" style="outline: none">最接近的 3 款</h2>
+              <div class="d-grid gap-3 gap-lg-4">
+                <article class="card atlas-card atlas-card-row">
+                  <div class="art-frame">
+                    <img src="../images/placeholders/gin-basil-smash.webp" alt="淺口高腳杯示意圖" width="640" height="800" loading="lazy" />
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <h3 class="cocktail-name-en mb-1" lang="en">Gin Basil Smash</h3>
+                      <p class="cocktail-name-zh mb-0">琴酒羅勒斯瑪旭</p>
+                    </div>
+                    <div class="tags">
+                      <span class="badge badge-new-era">新時代調酒</span><span class="badge badge-flavor">琴酒</span
+                      ><span class="badge badge-flavor">草本</span><span class="badge badge-flavor">柑橘</span>
+                    </div>
+                    <div class="match">
+                      <span class="match-title">完全吻合</span>
+                      <ul class="num" aria-label="風味差距">
+                        <li>酸 3</li>
+                        <li>甜 3</li>
+                      </ul>
+                      <div class="tags">
+                        <span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 柑橘</span
+                        ><span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 草本</span
+                        >
+                      </div>
+                    </div>
+                    <div class="card-actions">
+                      <a
+                        class="stretched-link"
+                        href="../cocktail.html?id=gin-basil-smash"
+                        aria-label="看 琴酒羅勒斯瑪旭 Gin Basil Smash 的酒譜"
+                        >看酒譜</a
+                      ><button type="button" class="btn-fav" aria-pressed="false" aria-label="收藏 Gin Basil Smash">
+                        <svg
+                          width="22"
+                          height="22"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                          ></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card atlas-card atlas-card-row">
+                  <div class="art-frame">
+                    <img src="../images/placeholders/last-word.webp" alt="淺口高腳杯示意圖" width="640" height="800" loading="lazy" />
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <h3 class="cocktail-name-en mb-1" lang="en">Last Word</h3>
+                      <p class="cocktail-name-zh mb-0">遺言</p>
+                    </div>
+                    <div class="tags">
+                      <span class="badge badge-unforgettables">難忘經典</span><span class="badge badge-flavor">琴酒</span
+                      ><span class="badge badge-flavor">草本</span><span class="badge badge-flavor">柑橘</span>
+                    </div>
+                    <div class="match">
+                      <span class="match-title">完全吻合</span>
+                      <ul class="num" aria-label="風味差距">
+                        <li>酸 3</li>
+                        <li>甜 3</li>
+                      </ul>
+                      <div class="tags">
+                        <span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 柑橘</span
+                        ><span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 草本</span
+                        >
+                      </div>
+                    </div>
+                    <div class="card-actions">
+                      <a class="stretched-link" href="../cocktail.html?id=last-word" aria-label="看 遺言 Last Word 的酒譜">看酒譜</a
+                      ><button type="button" class="btn-fav" aria-pressed="false" aria-label="收藏 Last Word">
+                        <svg
+                          width="22"
+                          height="22"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                          ></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card atlas-card atlas-card-row">
+                  <div class="art-frame">
+                    <img
+                      src="../images/placeholders/naked-and-famous.webp"
+                      alt="淺口高腳杯示意圖"
+                      width="640"
+                      height="800"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <h3 class="cocktail-name-en mb-1" lang="en">Naked and Famous</h3>
+                      <p class="cocktail-name-zh mb-0">赤裸與知名</p>
+                    </div>
+                    <div class="tags">
+                      <span class="badge badge-new-era">新時代調酒</span><span class="badge badge-flavor">梅斯卡爾</span
+                      ><span class="badge badge-flavor">煙燻</span><span class="badge badge-flavor">柑橘</span>
+                    </div>
+                    <div class="match">
+                      <span class="match-title">完全吻合</span>
+                      <ul class="num" aria-label="風味差距">
+                        <li>酸 3</li>
+                        <li>甜 3</li>
+                      </ul>
+                      <div class="tags">
+                        <span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 柑橘</span
+                        ><span class="badge badge-hit"
+                          ><svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true"
+                          >
+                            <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                          >命中 草本</span
+                        >
+                      </div>
+                    </div>
+                    <div class="card-actions">
+                      <a
+                        class="stretched-link"
+                        href="../cocktail.html?id=naked-and-famous"
+                        aria-label="看 赤裸與知名 Naked and Famous 的酒譜"
+                        >看酒譜</a
+                      ><button type="button" class="btn-fav" aria-pressed="false" aria-label="收藏 Naked and Famous">
+                        <svg
+                          width="22"
+                          height="22"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                          ></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="tie-bar mt-4">
+                <span>另有 <b class="num">2</b> 款同樣接近</span
+                ><button
+                  type="button"
+                  class="btn btn-outline-primary"
+                  aria-expanded="true"
+                  aria-controls="ties"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#ties"
+                >
+                  收合<svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+              </div>
+              <div id="ties" class="collapse show">
+                <div class="d-grid gap-3 gap-lg-4 mt-4">
+                  <article class="card atlas-card atlas-card-row">
+                    <div class="art-frame">
+                      <img src="../images/placeholders/old-cuban.webp" alt="淺口高腳杯示意圖" width="640" height="800" loading="lazy" />
+                    </div>
+                    <div class="card-body">
+                      <div>
+                        <h3 class="cocktail-name-en mb-1" lang="en">Old Cuban</h3>
+                        <p class="cocktail-name-zh mb-0">老古巴人</p>
+                      </div>
+                      <div class="tags">
+                        <span class="badge badge-new-era">新時代調酒</span><span class="badge badge-flavor">蘭姆酒</span
+                        ><span class="badge badge-flavor">柑橘</span><span class="badge badge-flavor">草本</span>
+                      </div>
+                      <div class="match">
+                        <span class="match-title">完全吻合</span>
+                        <ul class="num" aria-label="風味差距">
+                          <li>酸 3</li>
+                          <li>甜 3</li>
+                        </ul>
+                        <div class="tags">
+                          <span class="badge badge-hit"
+                            ><svg
+                              width="12"
+                              height="12"
+                              viewBox="0 0 12 12"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.8"
+                              aria-hidden="true"
+                            >
+                              <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                            >命中 柑橘</span
+                          ><span class="badge badge-hit"
+                            ><svg
+                              width="12"
+                              height="12"
+                              viewBox="0 0 12 12"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.8"
+                              aria-hidden="true"
+                            >
+                              <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                            >命中 草本</span
+                          >
+                        </div>
+                      </div>
+                      <div class="card-actions">
+                        <a class="stretched-link" href="../cocktail.html?id=old-cuban" aria-label="看 老古巴人 Old Cuban 的酒譜">看酒譜</a
+                        ><button type="button" class="btn-fav" aria-pressed="false" aria-label="收藏 Old Cuban">
+                          <svg
+                            width="22"
+                            height="22"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                            stroke-width="1.6"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card atlas-card atlas-card-row">
+                    <div class="art-frame">
+                      <img src="../images/placeholders/paper-plane.webp" alt="淺口高腳杯示意圖" width="640" height="800" loading="lazy" />
+                    </div>
+                    <div class="card-body">
+                      <div>
+                        <h3 class="cocktail-name-en mb-1" lang="en">Paper Plane</h3>
+                        <p class="cocktail-name-zh mb-0">紙飛機</p>
+                      </div>
+                      <div class="tags">
+                        <span class="badge badge-new-era">新時代調酒</span><span class="badge badge-flavor">威士忌</span
+                        ><span class="badge badge-flavor">柑橘</span><span class="badge badge-flavor">草本</span>
+                      </div>
+                      <div class="match">
+                        <span class="match-title">完全吻合</span>
+                        <ul class="num" aria-label="風味差距">
+                          <li>酸 3</li>
+                          <li>甜 3</li>
+                        </ul>
+                        <div class="tags">
+                          <span class="badge badge-hit"
+                            ><svg
+                              width="12"
+                              height="12"
+                              viewBox="0 0 12 12"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.8"
+                              aria-hidden="true"
+                            >
+                              <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                            >命中 柑橘</span
+                          ><span class="badge badge-hit"
+                            ><svg
+                              width="12"
+                              height="12"
+                              viewBox="0 0 12 12"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.8"
+                              aria-hidden="true"
+                            >
+                              <path d="M1.5 6.5 4.5 9.5 10.5 2.5"></path></svg
+                            >命中 草本</span
+                          >
+                        </div>
+                      </div>
+                      <div class="card-actions">
+                        <a class="stretched-link" href="../cocktail.html?id=paper-plane" aria-label="看 紙飛機 Paper Plane 的酒譜">看酒譜</a
+                        ><button type="button" class="btn-fav" aria-pressed="false" aria-label="收藏 Paper Plane">
+                          <svg
+                            width="22"
+                            height="22"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                            stroke-width="1.6"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+      <footer class="atlas-footer">
+        <div class="container">
+          <div class="row g-3 justify-content-between">
+            <div class="col-12 col-lg-7">
+              <p class="brand-wordmark mb-2" lang="en" style="font-size: 24px; color: rgb(40, 59, 85)">Sip Atlas</p>
+              <p class="mb-0">酒譜與分類參考 IBA 官方公開資料。</p>
+            </div>
+            <div class="col-12 col-lg-auto align-self-end"><strong>未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車</strong></div>
+          </div>
+        </div>
+      </footer>
+      <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

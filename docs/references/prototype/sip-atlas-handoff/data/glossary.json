@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 2,
+  "entries": [
+    {
+      "id": "gin",
+      "group": "bases",
+      "nameZh": "琴酒",
+      "nameEn": "Gin",
+      "summary": "以杜松子為主要風味的蒸餾酒，常帶柑橘皮與草本氣味。",
+      "relatedCocktailIds": [
+        "negroni",
+        "dry-martini",
+        "bramble"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "rum",
+      "group": "bases",
+      "nameZh": "蘭姆酒",
+      "nameEn": "Rum",
+      "summary": "用甘蔗汁或糖蜜發酵蒸餾。白色蘭姆酒清爽，陳年款多了焦糖與木質香。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "mojito",
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "whiskey",
+      "group": "bases",
+      "nameZh": "威士忌",
+      "nameEn": "Whiskey",
+      "summary": "穀物發酵蒸餾後，多半進橡木桶熟成。波本以玉米為主，帶泥煤的蘇格蘭威士忌有明顯煙燻味。",
+      "relatedCocktailIds": [
+        "whiskey-sour",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "vodka",
+      "group": "bases",
+      "nameZh": "伏特加",
+      "nameEn": "Vodka",
+      "summary": "風味中性的蒸餾酒，與其他材料相容有很大彈性。",
+      "relatedCocktailIds": [
+        "espresso-martini",
+        "bloody-mary"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "tequila",
+      "group": "bases",
+      "nameZh": "龍舌蘭",
+      "nameEn": "Tequila",
+      "summary": "以藍色龍舌蘭草製成的墨西哥烈酒，帶草本與胡椒般的氣味。",
+      "relatedCocktailIds": [
+        "margarita"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "brandy",
+      "group": "bases",
+      "nameZh": "白蘭地",
+      "nameEn": "Brandy",
+      "summary": "用葡萄或其他水果發酵蒸餾而成，干邑就是其中一種葡萄白蘭地。",
+      "relatedCocktailIds": [
+        "sidecar",
+        "alexander"
+      ],
+      "sources": [
+        {
+          "title": "eCFR：Standards of Identity for Distilled Spirits",
+          "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I"
+        }
+      ]
+    },
+    {
+      "id": "coupe",
+      "group": "glassware",
+      "nameZh": "淺口高腳杯",
+      "nameEn": "Coupe",
+      "summary": "碗淺口寬，杯腳讓手不會直接溫到酒。適合冰鎮後濾掉冰塊的短飲。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "espresso-martini",
+        "margarita"
+      ],
+      "sources": [
+        {
+          "title": "Total Wine：Spirits Glassware 101",
+          "url": "https://www.totalwine.com/discover/learn/spirits-glassware"
+        },
+        {
+          "title": "America’s Test Kitchen：Glassware",
+          "url": "https://www.americastestkitchen.com/lessons/articles/370-glassware?classId=335"
+        }
+      ]
+    },
+    {
+      "id": "cocktail",
+      "group": "glassware",
+      "nameZh": "雞尾酒杯",
+      "nameEn": "Cocktail glass",
+      "summary": "V 形杯身，也叫馬丁尼杯。用途和淺口高腳杯相近，多數酒款可以互換。",
+      "relatedCocktailIds": [
+        "dry-martini"
+      ],
+      "sources": [
+        {
+          "title": "Total Wine：Spirits Glassware 101",
+          "url": "https://www.totalwine.com/discover/learn/spirits-glassware"
+        }
+      ]
+    },
+    {
+      "id": "old-fashioned",
+      "group": "glassware",
+      "nameZh": "古典杯",
+      "nameEn": "Old fashioned",
+      "summary": "矮身厚底，放得下大冰塊，也能直接在杯中調製。",
+      "relatedCocktailIds": [
+        "negroni",
+        "whiskey-sour",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "VinePair：Spirits Glassware Guide",
+          "url": "https://vinepair.com/spirits-101/spirits-glassware-guide/"
+        },
+        {
+          "title": "America’s Test Kitchen：Glassware",
+          "url": "https://www.americastestkitchen.com/lessons/articles/370-glassware?classId=335"
+        }
+      ]
+    },
+    {
+      "id": "highball",
+      "group": "glassware",
+      "nameZh": "高球杯",
+      "nameEn": "Highball",
+      "summary": "杯身高而窄，比較留得住氣泡，適合加了蘇打水的長飲。",
+      "relatedCocktailIds": [
+        "mojito"
+      ],
+      "sources": [
+        {
+          "title": "VinePair：Spirits Glassware Guide",
+          "url": "https://vinepair.com/spirits-101/spirits-glassware-guide/"
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "group": "glassware",
+      "nameZh": "颶風杯",
+      "nameEn": "Hurricane",
+      "summary": "有腰身的高杯，常見於熱帶風格的調酒。",
+      "relatedCocktailIds": [
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "Total Wine：Spirits Glassware 101",
+          "url": "https://www.totalwine.com/discover/learn/spirits-glassware"
+        }
+      ]
+    },
+    {
+      "id": "shake",
+      "group": "techniques",
+      "nameZh": "搖盪",
+      "nameEn": "Shake",
+      "summary": "加冰用力搖，快速降溫、稀釋，也打進空氣。材料有果汁、蛋白或鮮奶油時通常用搖的。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "whiskey-sour",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "Death & Co：Shaken or Stirred",
+          "url": "https://fashioned.deathandcompany.com/pages/shaken-or-stirred"
+        }
+      ]
+    },
+    {
+      "id": "stir",
+      "group": "techniques",
+      "nameZh": "攪拌",
+      "nameEn": "Stir",
+      "summary": "用吧匙在冰塊間慢慢繞，成品清澈滑順。材料全是酒類時多半用攪的。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "negroni"
+      ],
+      "sources": [
+        {
+          "title": "Death & Co：Shaken or Stirred",
+          "url": "https://fashioned.deathandcompany.com/pages/shaken-or-stirred"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "group": "techniques",
+      "nameZh": "直接調製",
+      "nameEn": "Build",
+      "summary": "材料直接倒進要端上桌的杯子，加冰後輕拌幾下就完成。",
+      "relatedCocktailIds": [
+        "negroni",
+        "mojito"
+      ],
+      "sources": [
+        {
+          "title": "Tasting Table：Shaking, Stirring, and Muddling",
+          "url": "https://www.tastingtable.com/2115689/science-shaking-stirring-muddling-cocktails"
+        }
+      ]
+    },
+    {
+      "id": "muddle",
+      "group": "techniques",
+      "nameZh": "搗壓",
+      "nameEn": "Muddle",
+      "summary": "用搗棒把水果、香草或薑壓出汁液與香氣。",
+      "relatedCocktailIds": [
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "Tasting Table：Shaking, Stirring, and Muddling",
+          "url": "https://www.tastingtable.com/2115689/science-shaking-stirring-muddling-cocktails"
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "group": "techniques",
+      "nameZh": "過濾",
+      "nameEn": "Strain",
+      "summary": "倒酒時用濾網擋下冰塊與碎渣。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "dry-martini",
+        "margarita"
+      ],
+      "sources": [
+        {
+          "title": "Death & Co：Shaken or Stirred",
+          "url": "https://fashioned.deathandcompany.com/pages/shaken-or-stirred"
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "group": "techniques",
+      "nameZh": "攪打",
+      "nameEn": "Blend",
+      "summary": "和冰塊一起用果汁機打成冰沙般的質地。",
+      "relatedCocktailIds": [
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "Tasting Table：Shaking, Stirring, and Muddling",
+          "url": "https://www.tastingtable.com/2115689/science-shaking-stirring-muddling-cocktails"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "group": "flavors",
+      "nameZh": "酸、甜、苦",
+      "nameEn": "Sour, sweet, bitter",
+      "summary": "圖鑑用 0–5 表示強度，0 是幾乎沒有，5 是主導整杯。酸多半來自檸檬或萊姆，甜來自糖漿與利口酒，苦來自金巴利、苦精或咖啡。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "pina-colada",
+        "negroni"
+      ],
+      "sources": [
+        {
+          "title": "University of Minnesota：Flavor",
+          "url": "https://open.lib.umn.edu/sensationandperception/chapter/flavor-draft/"
+        }
+      ]
+    },
+    {
+      "id": "spirit",
+      "group": "flavors",
+      "nameZh": "酒感",
+      "nameEn": "Spirit",
+      "summary": "喝起來的烈酒存在感，從輕柔到濃烈。酒感不等於酒精濃度，酒感低的調酒一樣含有酒精。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "mojito"
+      ],
+      "sources": []
+    },
+    {
+      "id": "aroma",
+      "group": "flavors",
+      "nameZh": "香氣",
+      "nameEn": "Aroma",
+      "summary": "舌頭只分得出酸、甜、苦、鹹、鮮。柑橘、草本、煙燻是氣味從口腔後方進到鼻腔後，才和味覺合成的風味。",
+      "relatedCocktailIds": [
+        "penicillin",
+        "gin-basil-smash"
+      ],
+      "sources": [
+        {
+          "title": "University of Minnesota：Flavor",
+          "url": "https://open.lib.umn.edu/sensationandperception/chapter/flavor-draft/"
+        }
+      ]
+    },
+    {
+      "id": "dry",
+      "group": "flavors",
+      "nameZh": "不甜",
+      "nameEn": "Dry",
+      "summary": "在酒單上多半指不甜。Dry Martini 的 dry 最早是指用了 dry gin，現在也常被拿來說苦艾酒放得少。",
+      "relatedCocktailIds": [
+        "dry-martini"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Dryness (taste)",
+          "url": "https://en.wikipedia.org/wiki/Dryness_(taste)"
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "group": "flavors",
+      "nameZh": "長飲與短飲",
+      "nameEn": "Long and short",
+      "summary": "短飲份量小、風味集中。長飲加了果汁或蘇打水，份量多也喝得慢，補蘇打水的會帶氣泡。",
+      "relatedCocktailIds": [
+        "negroni",
+        "mojito"
+      ],
+      "sources": [
+        {
+          "title": "America’s Test Kitchen：Glassware",
+          "url": "https://www.americastestkitchen.com/lessons/articles/370-glassware?classId=335"
+        }
+      ]
+    },
+    {
+      "id": "mouthfeel",
+      "group": "flavors",
+      "nameZh": "口感",
+      "nameEn": "Mouthfeel",
+      "summary": "酒在嘴裡的質地：輕盈、圓潤、絲滑、奶油感、泡沫感。攪拌的酒偏絲滑，搖盪的酒會帶一層細泡。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "pina-colada",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "Death & Co：Shaken or Stirred",
+          "url": "https://fashioned.deathandcompany.com/pages/shaken-or-stirred"
+        }
+      ]
+    },
+    {
+      "id": "families",
+      "group": "flavors",
+      "nameZh": "調酒家族",
+      "nameEn": "Families",
+      "summary": "酸酒類由烈酒、酸、甜組成。烈酒主導型幾乎都是酒類材料。氣泡長飲類會補上蘇打水。",
+      "relatedCocktailIds": [
+        "whiskey-sour",
+        "negroni",
+        "mojito"
+      ],
+      "sources": []
+    },
+    {
+      "id": "iba",
+      "group": "culture",
+      "nameZh": "IBA 官方酒單",
+      "nameEn": "IBA cocktails",
+      "summary": "國際調酒師協會（IBA）在 1961 年公布第一份官方酒單，之後持續修訂。現在分成三類，本站的分類照著它走。",
+      "relatedCocktailIds": [],
+      "sources": [
+        {
+          "title": "IBA：酒單分類說明",
+          "url": "https://iba-world.com/?p=787"
+        }
+      ]
+    },
+    {
+      "id": "unforgettables",
+      "group": "culture",
+      "nameZh": "難忘經典",
+      "nameEn": "The Unforgettables",
+      "summary": "奠定調酒基礎、在世界各地流傳已久的老配方。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "negroni",
+        "dry-martini"
+      ],
+      "sources": [
+        {
+          "title": "IBA：酒單分類說明",
+          "url": "https://iba-world.com/?p=787"
+        }
+      ]
+    },
+    {
+      "id": "contemporary",
+      "group": "culture",
+      "nameZh": "當代經典",
+      "nameEn": "Contemporary Classics",
+      "summary": "出現得較晚，至今仍在各地酒吧流行的酒款。",
+      "relatedCocktailIds": [
+        "margarita",
+        "mojito",
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "IBA：酒單分類說明",
+          "url": "https://iba-world.com/?p=787"
+        }
+      ]
+    },
+    {
+      "id": "new-era",
+      "group": "culture",
+      "nameZh": "新時代調酒",
+      "nameEn": "New Era Drinks",
+      "summary": "收進最多新配方，會跟著飲用習慣調整的一類。",
+      "relatedCocktailIds": [
+        "espresso-martini",
+        "bramble",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "IBA：酒單分類說明",
+          "url": "https://iba-world.com/?p=787"
+        }
+      ]
+    }
+  ]
+}

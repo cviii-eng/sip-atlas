@@ -1,0 +1,52 @@
+:root {
+  --atlas-paper: #F7F2E7;
+  --atlas-surface: #FFFCF4;
+  --atlas-art-paper: #FCF4E8;
+  --atlas-ink: #283B55;
+  --atlas-ink-strong: #1D2D42;
+  --atlas-text: #292C30;
+  --atlas-muted: #566273;
+  --atlas-accent: #A04731;
+  --atlas-line: #D3CBBE;
+  --atlas-control-line: #778391;
+  --atlas-soft-blue: #E4EAF0;
+  --atlas-soft-terracotta: #F4E5DB;
+  --atlas-soft-sand: #EEE4D1;
+  --atlas-sand-ink: #705A37;
+  --atlas-gold: #B48A4A;
+  --atlas-sour: #547543;
+  --atlas-sweet: #925A78;
+  --atlas-spirit: #5D718B;
+  --atlas-bitter: #76513A;
+  --atlas-display-font: "Cormorant Garamond", "Noto Serif TC", "Songti TC", Georgia, serif;
+  --atlas-heading-zh: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --atlas-body-font: "DM Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+  --atlas-radius-sm: 6px;
+  --atlas-radius: 12px;
+  --atlas-space-1: 4px;
+  --atlas-space-2: 8px;
+  --atlas-space-3: 12px;
+  --atlas-space-4: 16px;
+  --atlas-space-6: 24px;
+  --atlas-space-8: 32px;
+  --atlas-space-12: 48px;
+  --atlas-space-16: 64px;
+  --atlas-focus: 0 0 0 2px var(--atlas-surface), 0 0 0 5px var(--atlas-ink);
+}
+:root, [data-bs-theme=light] {
+  --bs-body-bg: var(--atlas-paper);
+  --bs-body-color: var(--atlas-text);
+  --bs-body-font-family: var(--atlas-body-font);
+  --bs-body-line-height: 1.7;
+  --bs-primary: var(--atlas-ink);
+  --bs-primary-rgb: 40, 59, 85;
+  --bs-link-color: var(--atlas-ink);
+  --bs-link-color-rgb: 40, 59, 85;
+  --bs-link-hover-color: var(--atlas-accent);
+  --bs-link-hover-color-rgb: 160, 71, 49;
+  --bs-border-color: var(--atlas-line);
+  --bs-secondary-color: var(--atlas-muted);
+  --bs-heading-color: var(--atlas-ink);
+  --bs-border-radius: var(--atlas-radius-sm);
+  --bs-border-radius-lg: var(--atlas-radius);
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>移除一款，可復原｜Sip Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="atlas-app">
+      <a class="skip-link" href="#main">跳至主要內容</a>
+      <header>
+        <nav class="navbar navbar-expand-lg atlas-navbar" aria-label="主導覽">
+          <div class="container">
+            <a class="navbar-brand" href="../index.html" aria-label="Sip Atlas 首頁"
+              ><svg
+                width="26"
+                height="34"
+                viewBox="0 0 26 34"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M2 5.5c0 7 4.6 11 11 11s11-4 11-11"></path>
+                <ellipse cx="13" cy="5.5" rx="11" ry="2.4"></ellipse>
+                <path d="M13 16.5V31M6.5 32c1.8-1 4-1.4 6.500-1.4s4.700.4 6.500 1.400"></path></svg
+              ><span class="brand-wordmark" lang="en">Sip Atlas</span></a
+            ><button
+              type="button"
+              class="navbar-toggler"
+              aria-controls="nav"
+              aria-expanded="false"
+              aria-label="開啟選單"
+              data-bs-toggle="collapse"
+              data-bs-target="#nav"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+            <div id="nav" class="collapse navbar-collapse">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html"><span class="nav-t">首頁</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../finder.html"><span class="nav-t">風味探索</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../library.html"><span class="nav-t">調酒圖鑑</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../basics.html"><span class="nav-t">調酒知識</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="../favorites.html" aria-current="page"><span class="nav-t">收藏 2</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1" style="outline: none">
+        <div class="container page-foot-gap">
+          <div class="page-head d-flex flex-wrap align-items-baseline gap-3">
+            <h1 class="mb-0">收藏</h1>
+            <p class="mb-0" aria-live="polite">共 <b class="num">2</b> 款</p>
+          </div>
+          <h2 class="visually-hidden">已收藏的酒款</h2>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+            <div class="col">
+              <article class="card atlas-card">
+                <div class="art-frame">
+                  <img
+                    src="../images/cocktails/negroni.webp"
+                    alt="古典杯中的紅橙色尼格羅尼，有冰塊和半片柳橙"
+                    width="640"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="card-body">
+                  <div>
+                    <h3 class="cocktail-name-en mb-1" lang="en">Negroni</h3>
+                    <p class="cocktail-name-zh mb-0">尼格羅尼</p>
+                  </div>
+                  <div class="tags">
+                    <span class="badge badge-unforgettables">難忘經典</span><span class="badge badge-flavor">琴酒</span
+                    ><span class="badge badge-flavor">草本</span><span class="badge badge-flavor">柑橘</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="stretched-link" href="../cocktail.html?id=negroni" aria-label="看 尼格羅尼 Negroni 的酒譜">看酒譜</a
+                    ><button type="button" class="btn-fav" aria-pressed="true" aria-label="取消收藏 Negroni">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                        ></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card atlas-card">
+                <div class="art-frame">
+                  <img
+                    src="../images/cocktails/mojito.webp"
+                    alt="高球杯中的淡綠色莫希托，有冰塊、氣泡、薄荷枝和萊姆片"
+                    width="640"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="card-body">
+                  <div>
+                    <h3 class="cocktail-name-en mb-1" lang="en">Mojito</h3>
+                    <p class="cocktail-name-zh mb-0">莫希托</p>
+                  </div>
+                  <div class="tags">
+                    <span class="badge badge-contemporary">當代經典</span><span class="badge badge-flavor">蘭姆酒</span
+                    ><span class="badge badge-flavor">柑橘</span><span class="badge badge-flavor">草本</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="stretched-link" href="../cocktail.html?id=mojito" aria-label="看 莫希托 Mojito 的酒譜">看酒譜</a
+                    ><button type="button" class="btn-fav" aria-pressed="true" aria-label="取消收藏 Mojito">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z"
+                        ></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="atlas-footer">
+        <div class="container">
+          <div class="row g-3 justify-content-between">
+            <div class="col-12 col-lg-7">
+              <p class="brand-wordmark mb-2" lang="en" style="font-size: 24px; color: rgb(40, 59, 85)">Sip Atlas</p>
+              <p class="mb-0">酒譜與分類參考 IBA 官方公開資料。</p>
+            </div>
+            <div class="col-12 col-lg-auto align-self-end"><strong>未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車</strong></div>
+          </div>
+        </div>
+      </footer>
+      <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true">
+        <div class="toast show" role="status">
+          <div class="d-flex align-items-center">
+            <div class="toast-body">已取消收藏 Espresso Martini</div>
+            <button type="button" class="btn btn-toast">復原</button
+            ><button type="button" class="btn-close btn-close-white ms-auto me-1" aria-label="關閉訊息" data-bs-dismiss="toast"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

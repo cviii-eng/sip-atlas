@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>圖鑑零結果｜Sip Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="atlas-app">
+      <a class="skip-link" href="#main">跳至主要內容</a>
+      <header>
+        <nav class="navbar navbar-expand-lg atlas-navbar" aria-label="主導覽">
+          <div class="container">
+            <a class="navbar-brand" href="../index.html" aria-label="Sip Atlas 首頁"
+              ><svg
+                width="26"
+                height="34"
+                viewBox="0 0 26 34"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M2 5.5c0 7 4.6 11 11 11s11-4 11-11"></path>
+                <ellipse cx="13" cy="5.5" rx="11" ry="2.4"></ellipse>
+                <path d="M13 16.5V31M6.5 32c1.8-1 4-1.4 6.500-1.4s4.700.4 6.500 1.400"></path></svg
+              ><span class="brand-wordmark" lang="en">Sip Atlas</span></a
+            ><button
+              type="button"
+              class="navbar-toggler"
+              aria-controls="nav"
+              aria-expanded="false"
+              aria-label="開啟選單"
+              data-bs-toggle="collapse"
+              data-bs-target="#nav"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+            <div id="nav" class="collapse navbar-collapse">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="../index.html"><span class="nav-t">首頁</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../finder.html"><span class="nav-t">風味探索</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="../library.html" aria-current="page"><span class="nav-t">調酒圖鑑</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../basics.html"><span class="nav-t">調酒知識</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../favorites.html"><span class="nav-t">收藏</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1" style="outline: none">
+        <div class="container page-foot-gap">
+          <div class="page-head is-library row g-3 align-items-end justify-content-between">
+            <div class="col-12 col-lg-auto"><h1 class="mb-0">調酒圖鑑</h1></div>
+            <div class="col-12 col-lg-5">
+              <label class="form-label visually-hidden" for="q">搜尋酒名</label>
+              <div class="input-group">
+                <span class="input-group-text"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="10.500" cy="10.500" r="6.500"></circle>
+                    <path d="m15.500 15.500 5 5"></path></svg></span
+                ><input id="q" type="text" class="form-control" placeholder="搜尋酒名，例如 Negroni" autocomplete="off" value="" /><button
+                  type="button"
+                  class="btn btn-clear"
+                  aria-label="清除搜尋文字"
+                  disabled=""
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 6l12 12M18 6 6 18"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="library-layout">
+            <aside aria-label="篩選條件">
+              <div class="offcanvas-lg offcanvas-end filter-panel" id="filters" tabindex="-1" aria-labelledby="filters-title">
+                <div class="offcanvas-header">
+                  <h2 class="offcanvas-title" id="filters-title">篩選</h2>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    aria-label="關閉篩選"
+                    data-bs-dismiss="offcanvas"
+                    data-bs-target="#filters"
+                  ></button>
+                </div>
+                <div class="offcanvas-body">
+                  <fieldset class="filter-group">
+                    <legend class="form-legend">IBA 分類</legend>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="cat" id="cat-all" checked="" /><label
+                        class="form-check-label"
+                        for="cat-all"
+                        ><span>全部</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="cat" id="cat-unforgettables" /><label
+                        class="form-check-label"
+                        for="cat-unforgettables"
+                        ><span>難忘經典</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="cat" id="cat-contemporary" /><label
+                        class="form-check-label"
+                        for="cat-contemporary"
+                        ><span>當代經典</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="cat" id="cat-new-era" /><label
+                        class="form-check-label"
+                        for="cat-new-era"
+                        ><span>新時代調酒</span><span class="n num">0</span></label
+                      >
+                    </div>
+                  </fieldset>
+                  <fieldset class="filter-group">
+                    <legend class="form-legend">主要基酒</legend>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="base" id="base-gin" /><label
+                        class="form-check-label"
+                        for="base-gin"
+                        ><span>琴酒</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" name="base" id="base-rum" /><label
+                        class="form-check-label"
+                        for="base-rum"
+                        ><span>蘭姆酒</span><span class="n num">1</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="base" id="base-whiskey" checked="" /><label
+                        class="form-check-label"
+                        for="base-whiskey"
+                        ><span>威士忌</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="base" id="base-vodka" /><label
+                        class="form-check-label"
+                        for="base-vodka"
+                        ><span>伏特加</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="base" id="base-tequila" /><label
+                        class="form-check-label"
+                        for="base-tequila"
+                        ><span>龍舌蘭</span><span class="n num">0</span></label
+                      >
+                    </div>
+                  </fieldset>
+                  <fieldset class="filter-group">
+                    <legend class="form-legend">香氣</legend>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-citrus" /><label
+                        class="form-check-label"
+                        for="aroma-citrus"
+                        ><span>柑橘</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-berry" /><label
+                        class="form-check-label"
+                        for="aroma-berry"
+                        ><span>莓果</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-tropical" /><label
+                        class="form-check-label"
+                        for="aroma-tropical"
+                        ><span>熱帶水果</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-herbal" /><label
+                        class="form-check-label"
+                        for="aroma-herbal"
+                        ><span>草本</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-coffee" /><label
+                        class="form-check-label"
+                        for="aroma-coffee"
+                        ><span>咖啡</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-spice" /><label
+                        class="form-check-label"
+                        for="aroma-spice"
+                        ><span>香料</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-smoky" /><label
+                        class="form-check-label"
+                        for="aroma-smoky"
+                        ><span>煙燻</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-oak-vanilla" /><label
+                        class="form-check-label"
+                        for="aroma-oak-vanilla"
+                        ><span>木質／香草</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="checkbox" name="aroma" id="aroma-savory" /><label
+                        class="form-check-label"
+                        for="aroma-savory"
+                        ><span>鹹鮮</span><span class="n num">0</span></label
+                      >
+                    </div>
+                  </fieldset>
+                  <fieldset class="filter-group">
+                    <legend class="form-legend">長短飲</legend>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="fmt" id="fmt-all" checked="" /><label
+                        class="form-check-label"
+                        for="fmt-all"
+                        ><span>不限</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="fmt" id="fmt-short" /><label
+                        class="form-check-label"
+                        for="fmt-short"
+                        ><span>短飲</span><span class="n num">0</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="fmt" id="fmt-long" /><label class="form-check-label" for="fmt-long"
+                        ><span>長飲</span><span class="n num">0</span></label
+                      >
+                    </div>
+                  </fieldset>
+                  <fieldset class="filter-group">
+                    <legend class="form-legend">氣泡</legend>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="carb" id="carb-all" /><label
+                        class="form-check-label"
+                        for="carb-all"
+                        ><span>不限</span><span class="n num">2</span></label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="carb" id="carb-still" /><label
+                        class="form-check-label"
+                        for="carb-still"
+                        ><span>無氣泡</span><span class="n num">2</span></label
+                      >
+                    </div>
+                    <div class="form-check zero">
+                      <input class="form-check-input" type="radio" name="carb" id="carb-sparkling" checked="" /><label
+                        class="form-check-label"
+                        for="carb-sparkling"
+                        ><span>有氣泡</span><span class="n num">0</span></label
+                      >
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="filter-foot d-lg-none">
+                  <button type="button" class="btn btn-outline-primary">清除</button
+                  ><button type="button" class="btn btn-primary" data-bs-dismiss="offcanvas" data-bs-target="#filters">看 0 款結果</button>
+                </div>
+              </div>
+            </aside>
+            <section aria-labelledby="list-title">
+              <h2 class="visually-hidden" id="list-title">酒款列表</h2>
+              <div class="result-bar mb-3">
+                <button
+                  type="button"
+                  class="btn btn-outline-primary d-lg-none"
+                  aria-controls="filters"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#filters"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 7h9M19 7h1M4 17h1M11 17h9"></path>
+                    <circle cx="16" cy="7" r="2.500"></circle>
+                    <circle cx="8" cy="17" r="2.500"></circle></svg
+                  >篩選（2）
+                </button>
+                <p class="mb-0 order-last order-lg-first result-count" aria-live="polite">共 <b class="num">0</b> 款</p>
+                <div class="sort-box">
+                  <label for="sort" class="label-sm">排序</label
+                  ><select id="sort" class="form-select">
+                    <option value="az" selected="">英文名 A–Z</option>
+                    <option value="za">英文名 Z–A</option>
+                    <option value="featured">精選優先</option>
+                  </select>
+                </div>
+              </div>
+              <div class="chips mb-4" role="group" aria-label="作用中的條件">
+                <button type="button" class="btn chip" aria-label="移除條件 威士忌">
+                  威士忌<svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.200"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 6l12 12M18 6 6 18"></path>
+                  </svg></button
+                ><button type="button" class="btn chip" aria-label="移除條件 有氣泡">
+                  有氣泡<svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.200"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 6l12 12M18 6 6 18"></path>
+                  </svg></button
+                ><button type="button" class="btn btn-link">清除全部</button>
+              </div>
+              <div class="empty">
+                <h3 class="h2">找不到符合的酒款</h3>
+                <p class="measure">目前的條件是威士忌、有氣泡。移除其中一項，或清除全部條件再找一次。</p>
+                <button type="button" class="btn btn-primary">清除全部條件</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+      <footer class="atlas-footer">
+        <div class="container">
+          <div class="row g-3 justify-content-between">
+            <div class="col-12 col-lg-7">
+              <p class="brand-wordmark mb-2" lang="en" style="font-size: 24px; color: rgb(40, 59, 85)">Sip Atlas</p>
+              <p class="mb-0">酒譜與分類參考 IBA 官方公開資料。</p>
+            </div>
+            <div class="col-12 col-lg-auto align-self-end"><strong>未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車</strong></div>
+          </div>
+        </div>
+      </footer>
+      <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

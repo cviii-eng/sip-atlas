@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>首頁資料讀取失敗｜Sip Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="atlas-app">
+      <a class="skip-link" href="#main">跳至主要內容</a>
+      <header>
+        <nav class="navbar navbar-expand-lg atlas-navbar" aria-label="主導覽">
+          <div class="container">
+            <a class="navbar-brand" href="../index.html" aria-label="Sip Atlas 首頁"
+              ><svg
+                width="26"
+                height="34"
+                viewBox="0 0 26 34"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M2 5.5c0 7 4.6 11 11 11s11-4 11-11"></path>
+                <ellipse cx="13" cy="5.5" rx="11" ry="2.4"></ellipse>
+                <path d="M13 16.5V31M6.5 32c1.8-1 4-1.4 6.500-1.4s4.700.4 6.500 1.400"></path></svg
+              ><span class="brand-wordmark" lang="en">Sip Atlas</span></a
+            ><button
+              type="button"
+              class="navbar-toggler"
+              aria-controls="nav"
+              aria-expanded="false"
+              aria-label="開啟選單"
+              data-bs-toggle="collapse"
+              data-bs-target="#nav"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+            <div id="nav" class="collapse navbar-collapse">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" href="../index.html" aria-current="page"><span class="nav-t">首頁</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../finder.html"><span class="nav-t">風味探索</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../library.html"><span class="nav-t">調酒圖鑑</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../basics.html"><span class="nav-t">調酒知識</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../favorites.html"><span class="nav-t">收藏</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1" style="outline: none">
+        <div class="container page-foot-gap">
+          <section class="home-hero" aria-labelledby="home-title">
+            <div>
+              <p class="home-sub">經典調酒風味圖鑑</p>
+              <h1 id="home-title" class="home-title" lang="en">Flavors, Stories &amp; Classic Recipes</h1>
+              <div class="home-cta">
+                <a class="btn btn-primary" href="../finder.html">風味探索</a
+                ><a class="btn btn-outline-primary" href="../library.html">瀏覽調酒圖鑑</a>
+              </div>
+            </div>
+            <div class="home-art">
+              <img src="../images/brand/hero-plate.webp" alt="Negroni、Mojito 與 Daiquiri 三杯調酒的手繪插畫" width="1200" height="703" />
+            </div>
+          </section>
+          <section class="home-section" aria-label="酒款資料">
+            <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3" role="alert">
+              <span>酒款資料讀取失敗，請檢查網路後重試。</span><button type="button" class="btn btn-outline-primary">重試</button>
+            </div>
+          </section>
+          <section class="home-section home-flavor" aria-labelledby="home-flavor">
+            <h2 id="home-flavor" class="mb-0">認識風味</h2>
+            <ul class="flavor-links">
+              <li>
+                <a href="../basics.html#t-taste"
+                  ><span>酸、甜、苦</span
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6"></path></svg
+                ></a>
+              </li>
+              <li>
+                <a href="../basics.html#t-spirit"
+                  ><span>酒感</span
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6"></path></svg
+                ></a>
+              </li>
+              <li>
+                <a href="../basics.html#t-aroma"
+                  ><span>香氣</span
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6"></path></svg
+                ></a>
+              </li>
+              <li>
+                <a href="../basics.html#t-format"
+                  ><span>長飲與短飲</span
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6"></path></svg
+                ></a>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </main>
+      <footer class="atlas-footer">
+        <div class="container">
+          <div class="row g-3 justify-content-between">
+            <div class="col-12 col-lg-7">
+              <p class="brand-wordmark mb-2" lang="en" style="font-size: 24px; color: rgb(40, 59, 85)">Sip Atlas</p>
+              <p class="mb-0">酒譜與分類參考 IBA 官方公開資料。</p>
+            </div>
+            <div class="col-12 col-lg-auto align-self-end"><strong>未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車</strong></div>
+          </div>
+        </div>
+      </footer>
+      <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
