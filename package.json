@@ -1,0 +1,8 @@
+{
+  "name": "sip-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/recommend.test.mjs"
+  }
+}

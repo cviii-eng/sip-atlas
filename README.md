@@ -1,0 +1,28 @@
+# Sip Atlas｜經典調酒風味圖鑑
+
+結合風味推薦、IBA 經典調酒圖鑑、調酒知識與收藏的靜態網站。
+
+## 目前狀態
+已有：規格、設計規範、54 款製作清單、12 款資料草稿、29 條知識詞條草稿、推薦模組與測試、5 個杯型示意圖、插畫母圖、插畫轉檔腳本、分階段任務。
+尚未完成：六個頁面、資料轉換與驗證腳本、獨立插畫、部署。
+
+## 第一次使用
+1. 安裝 VS Code、Python 3、Node.js、Git
+2. 用 VS Code 開啟這個資料夾，安裝 Claude Code 擴充功能
+3. 在終端機執行 `python -m pip install -r requirements.txt`
+4. 執行 `node --test tests/recommend.test.mjs`，應通過 12 個測試
+5. 從 `docs/tasks/00-overview.md` 開始
+
+## 本機預覽
+`python -m http.server 8000`，再開 http://localhost:8000/
+
+直接點兩下 HTML 會讀不到 JSON。
+
+## 資料夾
+| 位置 | 內容 |
+|---|---|
+| `content/sip-atlas.xlsx` | 唯一資料來源 |
+| `data/` | 腳本產生的 JSON |
+| `art/originals/` | ChatGPT 產生的原圖 |
+| `images/cocktails/` | 網頁使用的 WebP |
+| `docs/` | 規格、設計、任務、參考圖 |
