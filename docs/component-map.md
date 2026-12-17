@@ -67,7 +67,7 @@
 | 標題區 | 詳情 | 分類 `.badge`、`h1.cocktail-name-en.detail-en`、`p.cocktail-name-zh.detail-zh`、標籤、短介 `.measure` | ink、muted、display-font、heading-zh | `detail.js` |
 | 收藏鍵（文字） | 詳情 | `button.btn.btn-outline-primary.btn-save[aria-pressed]`，「收藏」／「已收藏」 | ink、accent、soft-terracotta | `detail.js`＋`storage.js` |
 | 主圖 | 詳情 | `.art-frame.detail-art > img`（首屏，不 lazy） | art-paper、line、radius | `detail.js` |
-| 風味輪廓 | 詳情 | `.profile-row`：標籤＋`.progress[role=progressbar][aria-valuetext]`＞`.progress-bar`（`--c` 軸色）＋`.profile-score`；null 顯示「待校準」；下方一行「本站編輯評分」連到 `basics.html#flavors` | sour、sweet、bitter、spirit、paper、soft-sand | `detail.js` |
+| 風味輪廓 | 詳情 | `.profile-row`：標籤＋`.progress[role=progressbar][aria-valuetext]`＞`.progress-bar`（`--c` 軸色）＋`.profile-score`；null 顯示「待校準」；不放「本站編輯評分」 | sour、sweet、bitter、spirit、paper、soft-sand | `detail.js` |
 | 飲用型態與口感 | 詳情 | `dl.facts`（長短飲、氣泡、口感、家族、杯型、技法、裝飾），空值列省略 | line、muted | `detail.js` |
 | 材料 | 詳情 | `ul.list-group.list-group-flush > li.list-group-item.ing`（名稱、`.amt.num` 用量），選用與附註；下方 `p.small` 過敏原行 | line、text、muted | `detail.js` |
 | 調製方式 | 詳情 | `ol.steps.measure`（赤陶序號） | accent | `detail.js` |
@@ -128,7 +128,7 @@
 |---|---|---|
 | 1 | 杯型示意 | 卡片與詳情頁都不顯示文字，只在圖片 alt 寫「古典杯示意圖」等 |
 | 2 | 過敏原 | 照 spec：含有、可能含有都列，以「；」分隔 |
-| 3 | 本站編輯評分 | 風味輪廓下一行，連到 `basics.html#flavors`，不放評分方法 |
+| 3 | 本站編輯評分 | 詳情頁不顯示（2026-12-18 修訂，原為風味輪廓下一行連結）；評分說明在 basics.html#flavors、#about |
 | 4 | 頁尾 | 照原型，加「關於本站」連到 `basics.html#about`；資料來源、評分方式、AI 插畫說明在任務 05 寫進該段 |
 | 5 | 取消收藏可復原 | 做，Toast 附「復原」，回到原本順序 |
 | 6 | 導覽列收藏款數 | 不做 |

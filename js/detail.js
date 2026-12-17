@@ -90,7 +90,6 @@ function profile(cocktail) {
     el("h2", { id: "h-profile", text: "風味輪廓" }),
     cocktail.flavorNote ? el("p", { className: "measure", text: cocktail.flavorNote }) : null,
     ...AXES.map((axis) => profileRow(axis, cocktail.taste?.[axis.key])),
-    el("p", { className: "label-sm mt-2 mb-0" }, [el("a", { href: "basics.html#flavors", text: "本站編輯評分" })]),
   ]);
 }
 
