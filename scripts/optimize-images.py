@@ -1,8 +1,9 @@
 """把 art/originals/<id>.png 轉成 images/cocktails/<id>.webp（800×1000，#FCF4E8 紙底）。
 
-有 alpha 通道的原圖會先裁到實際內容，再依版面規則重新擺放：
+每張原圖都先裁到實際內容，再依版面規則重新擺放：
 水平置中、杯底約在畫布高度 80%、頂端至少留 8%。
-沒有 alpha 通道的原圖已是 4:5 完整構圖，只等比縮放。
+大小：有指定 --height 時照指定；4:5 不透明原圖保留原本縮放後的大小；
+透明背景或其他比例的原圖使用預設高度。
 """
 import argparse
 import sys
@@ -109,7 +110,7 @@ def alpha_content_box(rgba):
     return alpha.point(lambda v: 255 if v > 16 else 0).getbbox()
 
 
-def layout_cropped(image, rgba, height_fraction, warnings):
+def layout_cropped(image, rgba, height_fraction, natural_scale, warnings):
     mask = ink_mask(image)
     box = alpha_content_box(rgba)
     if box is None:
@@ -129,9 +130,11 @@ def layout_cropped(image, rgba, height_fraction, warnings):
     content = image.crop(box)
     cx = body_centre_x(mask, box) - box[0]
 
+    if height_fraction is None:
+        height_fraction = content.height * natural_scale / SIZE[1] if natural_scale else DEFAULT_HEIGHT
     max_height = BASE_Y - TOP_MIN
-    if height_fraction > max_height:
-        warnings.append(f"內容高度 {height_fraction:.3f} 超過上限 {max_height:.2f}，已縮小")
+    if height_fraction > max_height + 1e-9:
+        warnings.append(f"內容高度 {height_fraction:.3f} 超過上限 {max_height:.2f}（頂端留白不足 8%），已縮小")
         height_fraction = max_height
     scale = height_fraction * SIZE[1] / content.height
     max_width = SIZE[0] * (1 - 2 * EDGE_WARN)
@@ -147,14 +150,6 @@ def layout_cropped(image, rgba, height_fraction, warnings):
     canvas.paste(resized, (x, y))
     if scale > 1:
         warnings.append(f"原圖放大 {scale:.2f} 倍，可能偏模糊")
-    return canvas
-
-
-def layout_full(image):
-    scale = min(SIZE[0] / image.width, SIZE[1] / image.height)
-    resized = image.resize((round(image.width * scale), round(image.height * scale)), Image.Resampling.LANCZOS)
-    canvas = Image.new("RGB", SIZE, PAPER)
-    canvas.paste(resized, ((SIZE[0] - resized.width) // 2, (SIZE[1] - resized.height) // 2))
     return canvas
 
 
@@ -184,13 +179,23 @@ def convert(path, quality, height_fraction):
     else:
         warnings.append("底色 #%02X%02X%02X 與 #FCF4E8 差太多，請重新生成" % paper)
 
-    canvas = layout_cropped(image, rgba, height_fraction, warnings) if has_alpha else layout_full(image)
+    transparent = has_alpha and rgba.getchannel("A").getextrema()[0] < 255
+    natural_scale = None
+    if not transparent and abs(image.width / image.height - SIZE[0] / SIZE[1]) < 0.01:
+        natural_scale = SIZE[0] / image.width
+    if height_fraction is not None:
+        mode = "裁切重排（指定高度）"
+    elif natural_scale:
+        mode = "裁切重排（保留原尺寸）"
+    else:
+        mode = "裁切重排（預設高度）"
+    canvas = layout_cropped(image, rgba, height_fraction, natural_scale, warnings)
     warnings += edge_warnings(canvas)
 
     TARGET.mkdir(parents=True, exist_ok=True)
     output = TARGET / f"{path.stem}.webp"
     canvas.save(output, "WEBP", quality=quality, method=6)
-    return output, ("裁切重排" if has_alpha else "等比縮放"), warnings
+    return output, mode, warnings
 
 
 def parse_heights(values):
@@ -226,7 +231,7 @@ def main():
 
     failed = False
     for path in files:
-        output, mode, warnings = convert(path, args.quality, heights.get(path.stem, DEFAULT_HEIGHT))
+        output, mode, warnings = convert(path, args.quality, heights.get(path.stem))
         print(f"{output.relative_to(ROOT)}  {output.stat().st_size // 1024} KB  {mode}")
         for warning in warnings:
             print(f"  警告：{warning}")
