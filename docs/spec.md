@@ -94,6 +94,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 提交「看推薦」、重設「清除偏好」。重設恢復預設、回到初次狀態。推薦採提交時計算的輸入快照，修改後提示「偏好已變更，按看推薦更新」，避免舊結果被當成新結果。
 - 結果：預設前三款；有與第 3 款總分相同的未顯示酒款時，在結果下方呈現「另有 N 款同樣接近」可展開所有截止同分酒。順位/同分以未四捨五入總分計算，理由顯示味覺差異、命中與未命中的香氣；收藏及詳情連結、aria-live="polite"；手機／鍵盤提交後可將焦點移到結果標題（tabindex="-1"）。全不拘的精選不顯示同分。
 - 無合適基酒候選／只選香氣零命中：清楚說明，可清除該組條件重新計算；不暗中改變篩選。全不拘用「本站精選」標題。若不足 3 款按實際數量顯示。
+- 本站評分標示：結果區放一句「風味分數是本站編輯依配方估計的評分，不是 IBA 評分。」，句末「評分方式」連到 basics.html#about。全頁只放這一句，酒卡與推薦理由不重複標示。
 - 推薦偏好可在載入時採預設即可；首版收藏需要持久化，偏好持久化為可選。若加，獨立儲存並提供重設。
 
 ### 3.3 調酒圖鑑 library.html
@@ -135,7 +136,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 目標：用白話介紹探索網站時遇到的概念，形成從知識到酒譜的路徑。
 
 - 頁內導覽錨點 #bases、#glassware、#techniques、#flavors、#culture、#about。
-- 關於本站（#about）：資料來源、風味評分方式（本站編輯評分、非 IBA 評分）、AI 插畫說明。頁尾的「關於本站」連到這裡。
+- 關於本站（#about）：資料來源、風味評分方式（本站編輯依配方估計、非 IBA 評分；0–5 的意義；「待校準」與 0 不同）、AI 插畫說明。頁尾的「關於本站」和風味探索頁的評分標示都連到這裡。
 - 基酒：gin 琴酒、rum 蘭姆酒、whiskey 威士忌、vodka 伏特加、tequila 龍舌蘭、brandy 白蘭地，依收錄資料補其他基酒。
 - 杯型：coupe/cocktail glass、old-fashioned、highball/collins，以及資料實際使用的其他杯型。
 - 技法：shake、stir、build、muddle、strain 依實際出現補充。每項中英文、用途、1–2 個代表酒款。
@@ -334,7 +335,7 @@ sip-atlas/
 
 其他酒款先與基準酒比較，再決定分數。辛香、煙燻與咖啡香屬香氣，不因此提高苦或酒感。
 
-校準依材料、比例、技法、稀釋、可信描述及實際品飲（若有）比對代表酒款，逐筆寫 rating.notes、method、reviewedAt。本站評分為主觀估計，不是 IBA 評分，在調酒知識頁（#flavors、#about）說明；未評 null 和 0 必須區分。
+校準依材料、比例、技法、稀釋、可信描述及實際品飲（若有）比對代表酒款，逐筆寫 rating.notes、method、reviewedAt。本站評分為主觀估計，不是 IBA 評分。標示只在風味探索頁結果區放一句（見 3.2），詳情頁不標示；評分方式在 basics.html#about 說明，評分主觀性在 #flavors；未評 null 和 0 必須區分。
 
 ### 7.3 推薦排序與理由（v2）
 
@@ -346,7 +347,7 @@ sip-atlas/
 4. 預設顯示前三款 primary，其餘總分與第 3 款相同者全部放 boundaryTies；顯示「另有 N 款同樣接近」展開清單。低於 3 款時按實際筆數。展開後仍能進詳情與收藏，清除或更改偏好重新計算後收起。計算同分採精確分數，而非顯示小數。
 5. 只選香氣（A 空、M 非空）：只顯示至少命中一種者，按同樣公式及 tie 流程。若完全無命中，顯示 no-aroma-matches，提供清除香氣。味覺也設值時，香氣零命中可進榜（懲罰 1），理由明示未命中的香氣，避免偷偷放寬偏好或假稱符合。
 6. 完全不拘（A、M 皆空）：按 featuredRank（有值優先、升序）及英文名、id 顯示本站／此基酒精選（mode=featured，不計相似分，也沒有同分展開）。基酒無候選時 mode=no-candidates，清楚說明並提供修改條件。
-7. 模組回傳 {mode, candidateCount, rankedCount, primary, boundaryTies}（mode: ranked/featured/no-candidates/no-aroma-matches）。每筆含 cocktail、score、scoreNumerator/Denominator、tasteDistance、aromaPenalty、differences {axis, preferred, actual, delta}、matchedAromas、missingAromas；featured 的距離為 null。getAromaCounts(cocktails, base, aromaIds) 回傳基酒候選的各香氣計數。UI 依資料翻譯成理由、明確標示本站評分，可顯示小數距離但不把它叫機率或符合百分比。
+7. 模組回傳 {mode, candidateCount, rankedCount, primary, boundaryTies}（mode: ranked/featured/no-candidates/no-aroma-matches）。每筆含 cocktail、score、scoreNumerator/Denominator、tasteDistance、aromaPenalty、differences {axis, preferred, actual, delta}、matchedAromas、missingAromas；featured 的距離為 null。getAromaCounts(cocktails, base, aromaIds) 回傳基酒候選的各香氣計數。UI 依資料翻譯成理由，本站評分依 3.2 節在結果區以一句標示，可顯示小數距離但不把它叫機率或符合百分比。
 
 例：偏好酸 5、甜 2、其他不拘，選柑橘香氣。示範 A 酸 5、甜 2、有草本無柑橘 → 0 + 1 = 1；示範 B 酸 4、甜 2、有柑橘 → 0.5 + 0 = 0.5。B 排先，理由「甜度符合，酸度低一格；符合柑橘香」。若使用者選柑橘與草本兩項，只命中一項的香氣懲罰為 0.5。以上為合成測試例非實際酒款評分。
 
@@ -385,6 +386,7 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 - [ ] 精選、知識相關連結、推薦與收藏可循環使用，同款共用資料。
 - [ ] 四軸及香氣比例計分、全不拘、單基酒、單香氣、0、同分展開、零結果、未校準情境通過第 7 節；罕見香氣筆數正確。
 - [ ] 詳情材料下方以一行小字顯示 contains「含有：…」與 check「可能含有：…」，兩者都空時不顯示；詳情頁不放「本站編輯評分」標示與評分方法說明。
+- [ ] 風味探索結果區有一句「風味分數是本站編輯依配方估計的評分，不是 IBA 評分。」並連到 basics.html#about；詳情頁不標示本站評分；basics.html#about 說明評分方式。
 - [ ] 所有頁腳包含未滿 18 歲勿飲酒、酒後不開車、飲酒過量有害健康。
 - [ ] 搜尋中文別名、帶重音英文、長名、任意標點；基酒與香氣跨組組合；清除、排序與分頁正確。
 - [ ] 無效 id、錯誤 query、直接網址、瀏覽器返回/前進正常。
