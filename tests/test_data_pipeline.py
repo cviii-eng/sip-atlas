@@ -197,7 +197,9 @@ class FailureTests(PipelineTestCase):
         if not missing:
             self.skipTest("所有杯型都有 SVG")
 
+        # 三款種子已改用插畫，此處維持原測試前提：以杯型圖發佈的酒款
         def mutate(wb, ws, h, rows):
+            ws.cell(rows["daiquiri"], h["圖像類型"]).value = "glassware"
             ws.cell(rows["daiquiri"], h["杯型 ID"]).value = missing[0]
         self.assert_export_fails("nosvg", mutate, "杯型 SVG不存在")
 
