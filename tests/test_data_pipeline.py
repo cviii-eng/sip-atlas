@@ -203,6 +203,18 @@ class FailureTests(PipelineTestCase):
             ws.cell(rows["daiquiri"], h["杯型 ID"]).value = missing[0]
         self.assert_export_fails("nosvg", mutate, "杯型 SVG不存在")
 
+    def test_published_illustration_needs_fallback_glassware_svg(self):
+        taxonomy = json.loads((DATA / "taxonomy.json").read_text(encoding="utf-8"))
+        missing = [g["id"] for g in taxonomy["glassware"] if not (ROOT / f"images/glassware/{g['id']}.svg").exists()]
+        if not missing:
+            self.skipTest("所有杯型都有 SVG")
+
+        def mutate(wb, ws, h, rows):
+            r = rows["daiquiri"]
+            self.assertEqual(ws.cell(r, h["圖像類型"]).value, "illustration")
+            ws.cell(r, h["杯型 ID"]).value = missing[0]
+        self.assert_export_fails("nofallback", mutate, "後備杯型 SVG不存在")
+
     def test_missing_illustration_fails(self):
         def mutate(wb, ws, h, rows):
             r = rows["daiquiri"]

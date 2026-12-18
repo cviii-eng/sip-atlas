@@ -636,6 +636,11 @@ def check_cocktail(c: dict, tx: dict[str, set], root: Path, report: Report, requ
         if not (root / src).is_file():
             kind = "杯型 SVG" if image.get("type") == "glassware" else "插畫檔"
             report.error(cid, "image.src", f"{kind}不存在：{src}")
+    # 插畫載入失敗時網頁改用杯型 SVG，已發佈的插畫酒款也要有這個檔
+    if image.get("type") == "illustration" and c.get("status") == "published":
+        fallback = f"images/glassware/{c.get('glass')}.svg"
+        if not (root / fallback).is_file():
+            report.error(cid, "glass", f"後備杯型 SVG不存在：{fallback}")
 
 
 def check_dataset(cocktails_doc, taxonomy: dict, glossary: dict, root: Path, report: Report) -> None:
