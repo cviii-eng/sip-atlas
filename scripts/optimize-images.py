@@ -4,13 +4,16 @@
 水平置中、杯底約在畫布高度 80%、頂端至少留 8%。
 大小：有指定 --height 時照指定；4:5 不透明原圖保留原本縮放後的大小；
 透明背景或其他比例的原圖使用預設高度。
+貼上時保留主體（杯子、裝飾、接觸陰影與其包住的範圍），周圍紙面漸層淡入 #FCF4E8，
+並檢查貼上範圍邊緣內外的色差。
 """
 import argparse
+import math
 import sys
 from collections import deque
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "art" / "originals"
@@ -24,6 +27,11 @@ TOP_MIN = 0.08         # 內容頂端至少留的高度
 DEFAULT_HEIGHT = 0.70  # 裁切後內容預設占畫布高度
 EDGE_WARN = 0.05       # 內容離畫布邊緣小於這個比例就警告
 INK_THRESHOLD = 24     # 與紙色差超過此值才算內容
+KEEP_THRESHOLD = 10    # 淡入時要完整保留的下限；紙面雜訊多在 8 以下，淡陰影高於此值
+KEEP_CLOSE = 9         # 補起線稿缺口的範圍，杯內才能整塊保留
+FADE_RADIUS = 24       # 主體外紙面淡入 #FCF4E8 的模糊半徑（輸出像素）
+EDGE_FADE = 16         # 貼上範圍邊緣淡出的寬度（輸出像素）
+SEAM_WARN = 1.0        # 接縫 ΔE2000 超過此值就警告
 
 
 def corner_colour(image):
@@ -42,10 +50,91 @@ def match_paper(image, paper):
     return image.point(table)
 
 
-def ink_mask(image, paper=PAPER):
+def paper_diff(image, paper=PAPER):
     diff = ImageChops.difference(image, Image.new("RGB", image.size, paper))
     r, g, b = diff.split()
-    return ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: 255 if v > INK_THRESHOLD else 0)
+    return ImageChops.lighter(ImageChops.lighter(r, g), b)
+
+
+def ink_mask(image, paper=PAPER):
+    return paper_diff(image, paper).point(lambda v: 255 if v > INK_THRESHOLD else 0)
+
+
+def keep_mask(image):
+    """主體與它包住的範圍（例如杯內留白）都完整保留，不參與淡入。"""
+    closed = paper_diff(image).point(lambda v: 255 if v > KEEP_THRESHOLD else 0).filter(ImageFilter.MaxFilter(KEEP_CLOSE))
+    padded = Image.new("L", (image.width + 2, image.height + 2), 0)
+    padded.paste(closed, (1, 1))
+    ImageDraw.floodfill(padded, (0, 0), 128)
+    return padded.crop((1, 1, image.width + 1, image.height + 1)).point(lambda v: 0 if v == 128 else 255)
+
+
+def fade_alpha(keep):
+    """保留區為 255；往外漸層到 0，貼上範圍邊緣也收到 0，只有保留區碰到邊緣時維持 255。"""
+    w, h = keep.size
+    halo = keep.filter(ImageFilter.GaussianBlur(FADE_RADIUS)).point(lambda v: min(255, v * 2))
+    edge = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(edge).rectangle((EDGE_FADE, EDGE_FADE, w - 1 - EDGE_FADE, h - 1 - EDGE_FADE), fill=255)
+    edge = edge.filter(ImageFilter.GaussianBlur(EDGE_FADE / 2))
+    return ImageChops.lighter(keep, ImageChops.multiply(halo, edge))
+
+
+def to_lab(rgb):
+    def linear(c):
+        c /= 255
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = map(linear, rgb)
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+    f = lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
+    return 116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))
+
+
+def delta_e2000(lab1, lab2):
+    l1, a1, b1 = lab1
+    l2, a2, b2 = lab2
+    c_bar = (math.hypot(a1, b1) + math.hypot(a2, b2)) / 2
+    g = 0.5 * (1 - math.sqrt(c_bar ** 7 / (c_bar ** 7 + 25 ** 7)))
+    a1p, a2p = (1 + g) * a1, (1 + g) * a2
+    c1p, c2p = math.hypot(a1p, b1), math.hypot(a2p, b2)
+    h1 = math.degrees(math.atan2(b1, a1p)) % 360
+    h2 = math.degrees(math.atan2(b2, a2p)) % 360
+    dh = 0 if c1p * c2p == 0 else (h2 - h1 if abs(h2 - h1) <= 180 else (h2 - h1 - 360 if h2 > h1 else h2 - h1 + 360))
+    d_l, d_c = l2 - l1, c2p - c1p
+    d_h = 2 * math.sqrt(c1p * c2p) * math.sin(math.radians(dh / 2))
+    l_bar, c_bar_p = (l1 + l2) / 2, (c1p + c2p) / 2
+    h_bar = (h1 + h2) / 2 if abs(h1 - h2) <= 180 or c1p * c2p == 0 else (h1 + h2 + 360) / 2
+    t = (1 - 0.17 * math.cos(math.radians(h_bar - 30)) + 0.24 * math.cos(math.radians(2 * h_bar))
+         + 0.32 * math.cos(math.radians(3 * h_bar + 6)) - 0.2 * math.cos(math.radians(4 * h_bar - 63)))
+    s_l = 1 + 0.015 * (l_bar - 50) ** 2 / math.sqrt(20 + (l_bar - 50) ** 2)
+    s_c = 1 + 0.045 * c_bar_p
+    s_h = 1 + 0.015 * c_bar_p * t
+    r_t = (-2 * math.sqrt(c_bar_p ** 7 / (c_bar_p ** 7 + 25 ** 7))
+           * math.sin(math.radians(60 * math.exp(-((h_bar - 275) / 25) ** 2))))
+    return math.sqrt((d_l / s_l) ** 2 + (d_c / s_c) ** 2 + (d_h / s_h) ** 2 + r_t * (d_c / s_c) * (d_h / s_h))
+
+
+def seam_delta(image, rect, keep):
+    """貼上範圍每段邊緣內外兩條紙面的平均色 ΔE2000 最大值；段內有主體或外側超出畫布就略過。"""
+    left, top, right, bottom = rect
+    depth, gap, segment = 6, 2, 40
+    strips = []
+    for x0 in range(left, right - segment + 1, segment):
+        strips.append(((x0, top + gap, x0 + segment, top + gap + depth), (x0, top - gap - depth, x0 + segment, top - gap)))
+        strips.append(((x0, bottom - gap - depth, x0 + segment, bottom - gap), (x0, bottom + gap, x0 + segment, bottom + gap + depth)))
+    for y0 in range(top, bottom - segment + 1, segment):
+        strips.append(((left + gap, y0, left + gap + depth, y0 + segment), (left - gap - depth, y0, left - gap, y0 + segment)))
+        strips.append(((right - gap - depth, y0, right - gap, y0 + segment), (right + gap, y0, right + gap + depth, y0 + segment)))
+    worst = 0.0
+    for inner, outer in strips:
+        if min(outer) < 0 or outer[2] > image.width or outer[3] > image.height:
+            continue
+        if keep.crop(inner).getbbox() or keep.crop(outer).getbbox():
+            continue
+        means = [image.crop(box).resize((1, 1), Image.Resampling.BOX).getpixel((0, 0)) for box in (inner, outer)]
+        worst = max(worst, delta_e2000(to_lab(means[0]), to_lab(means[1])))
+    return worst
 
 
 def subject_box(mask):
@@ -122,7 +211,7 @@ def layout_cropped(image, rgba, height_fraction, natural_scale, warnings):
             mask.paste(0, d, region)
     if box is None:
         warnings.append("找不到內容")
-        return Image.new("RGB", SIZE, PAPER)
+        return Image.new("RGB", SIZE, PAPER), None, Image.new("L", SIZE, 0)
     touching = [side for side, hit in (("左", box[0] == 0), ("上", box[1] == 0),
                                        ("右", box[2] == image.width), ("下", box[3] == image.height)) if hit]
     if touching:
@@ -146,11 +235,14 @@ def layout_cropped(image, rgba, height_fraction, natural_scale, warnings):
     x = round(SIZE[0] / 2 - cx * scale)
     x = max(0, min(SIZE[0] - resized.width, x))
     y = round(SIZE[1] * BASE_Y) - resized.height
+    keep = keep_mask(resized)
     canvas = Image.new("RGB", SIZE, PAPER)
-    canvas.paste(resized, (x, y))
+    canvas.paste(resized, (x, y), fade_alpha(keep))
+    keep_canvas = Image.new("L", SIZE, 0)
+    keep_canvas.paste(keep, (x, y))
     if scale > 1:
         warnings.append(f"原圖放大 {scale:.2f} 倍，可能偏模糊")
-    return canvas
+    return canvas, (x, y, x + resized.width, y + resized.height), keep_canvas
 
 
 def edge_warnings(canvas):
@@ -189,13 +281,19 @@ def convert(path, quality, height_fraction):
         mode = "裁切重排（保留原尺寸）"
     else:
         mode = "裁切重排（預設高度）"
-    canvas = layout_cropped(image, rgba, height_fraction, natural_scale, warnings)
+    canvas, rect, keep = layout_cropped(image, rgba, height_fraction, natural_scale, warnings)
     warnings += edge_warnings(canvas)
 
     TARGET.mkdir(parents=True, exist_ok=True)
     output = TARGET / f"{path.stem}.webp"
     canvas.save(output, "WEBP", quality=quality, method=6)
-    return output, mode, warnings
+    seam = 0.0
+    if rect:
+        with Image.open(output) as saved:
+            seam = seam_delta(saved.convert("RGB"), rect, keep)
+        if seam > SEAM_WARN:
+            warnings.append(f"接縫色差 ΔE2000 {seam:.2f} 超過 {SEAM_WARN:g}")
+    return output, mode, warnings, seam
 
 
 def parse_heights(values):
@@ -231,8 +329,8 @@ def main():
 
     failed = False
     for path in files:
-        output, mode, warnings = convert(path, args.quality, heights.get(path.stem))
-        print(f"{output.relative_to(ROOT)}  {output.stat().st_size // 1024} KB  {mode}")
+        output, mode, warnings, seam = convert(path, args.quality, heights.get(path.stem))
+        print(f"{output.relative_to(ROOT)}  {output.stat().st_size // 1024} KB  {mode}  接縫 ΔE2000 {seam:.2f}")
         for warning in warnings:
             print(f"  警告：{warning}")
         failed = failed or any("底色" in w or "邊緣" in w or "找不到" in w for w in warnings)
