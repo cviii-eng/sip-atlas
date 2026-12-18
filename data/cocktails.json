@@ -38,7 +38,7 @@
         "status": "reviewed",
         "contains": [],
         "check": [],
-        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "notes": "配方未明示表列過敏原。",
         "sources": [
           {
             "title": "IBA — Daiquiri",
@@ -208,6 +208,312 @@
       "status": "published"
     },
     {
+      "id": "dry-martini",
+      "nameEn": "Dry Martini",
+      "nameZh": "馬丁尼",
+      "aliases": [
+        "不甜馬丁尼",
+        "乾馬丁尼",
+        "Martini"
+      ],
+      "ibaCategory": "unforgettables",
+      "bases": [
+        "gin"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "以琴酒為主、少量不甜香艾酒為輔，攪拌後不帶冰塊飲用。",
+      "flavorNote": "琴酒的草本香幾乎沒有甜味遮掩，口感俐落，酒感強烈。",
+      "taste": {
+        "sour": 0,
+        "sweet": 0,
+        "bitter": 1,
+        "spirit": 5
+      },
+      "aromas": [
+        "herbal",
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "silky"
+      ],
+      "families": [
+        "spirit-forward",
+        "aperitif"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [
+          "sulfites"
+        ],
+        "notes": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+        "sources": [
+          {
+            "title": "IBA — Dry Martini",
+            "url": "https://iba-world.com/iba-cocktail/dry-martini/",
+            "checkedAt": "2026-12-17"
+          },
+          {
+            "title": "衛生福利部食品藥物管理署：食品過敏原標示",
+            "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "琴酒與香艾酒 6:1，沒有果汁或糖，酸 0、甜 0；杜松與香艾的草本苦韻輕微，苦 1；幾乎全為烈酒，酒感 5。作為酒感基準。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "琴酒",
+          "amount": 60,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "不甜香艾酒",
+          "amount": 10,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將材料倒入裝有冰塊的調酒杯，充分攪拌。",
+        "濾入冰鎮過的馬丁尼杯。"
+      ],
+      "glass": "cocktail",
+      "techniques": [
+        "stir",
+        "strain"
+      ],
+      "garnish": "擠入檸檬皮油；也可依喜好改放綠橄欖",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Dry Martini",
+        "url": "https://iba-world.com/iba-cocktail/dry-martini/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/dry-martini.webp",
+        "alt": "V 形馬丁尼杯盛裝透明酒液，放有一小條檸檬皮",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "whiskey-sour",
+      "nameEn": "Whiskey Sour",
+      "nameZh": "威士忌酸酒",
+      "aliases": [
+        "威士忌沙瓦",
+        "Whisky Sour"
+      ],
+      "ibaCategory": "unforgettables",
+      "bases": [
+        "whiskey"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "波本威士忌加檸檬汁與糖漿，是認識酸酒類結構的代表。",
+      "flavorNote": "檸檬酸味在前，波本的木質與香草氣息在後，甜度比黛綺莉高。",
+      "taste": {
+        "sour": 4,
+        "sweet": 3,
+        "bitter": 0,
+        "spirit": 3
+      },
+      "aromas": [
+        "citrus",
+        "oak-vanilla"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "rounded"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [
+          "egg"
+        ],
+        "notes": "蛋白為選用材料，採用時才含蛋。",
+        "sources": [
+          {
+            "title": "IBA — Whiskey Sour",
+            "url": "https://iba-world.com/iba-cocktail/whiskey-sour/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "檸檬汁約占 28%，酸 4；糖漿 20 ml，比黛綺莉甜，甜 3；無苦味材料，苦 0；波本 45 ml 經搖盪，酒感 3。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "波本威士忌",
+          "amount": 45,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮檸檬汁",
+          "amount": 25,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "糖漿",
+          "amount": 20,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "蛋白",
+          "amount": null,
+          "unit": "drops",
+          "note": "數滴",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "將所有材料放入裝滿冰塊的雪克杯，充分搖盪；若加蛋白，搖得更用力讓泡沫成形。",
+        "濾入裝滿冰塊的古典杯。"
+      ],
+      "glass": "old-fashioned",
+      "techniques": [
+        "shake",
+        "strain"
+      ],
+      "garnish": "半片柳橙、馬拉斯奇諾櫻桃；柳橙皮可選用",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Whiskey Sour",
+        "url": "https://iba-world.com/iba-cocktail/whiskey-sour/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/whiskey-sour.webp",
+        "alt": "古典杯中的淡金色威士忌酸酒，有冰塊、半片柳橙和一顆櫻桃",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "margarita",
+      "nameEn": "Margarita",
+      "nameZh": "瑪格麗特",
+      "aliases": [
+        "瑪格莉特"
+      ],
+      "ibaCategory": "contemporary",
+      "bases": [
+        "tequila"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "龍舌蘭、橙皮酒與萊姆汁的組合，常以半圈鹽口搭配。",
+      "flavorNote": "萊姆與橙香清爽，龍舌蘭存在感鮮明，鹽口讓酸味更集中。",
+      "taste": {
+        "sour": 3,
+        "sweet": 2,
+        "bitter": 0,
+        "spirit": 4
+      },
+      "aromas": [
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "light"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Margarita",
+            "url": "https://iba-world.com/iba-cocktail/margarita/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "萊姆汁約占 18%，酸 3；甜味只來自橙皮酒，甜 2；無明顯苦味材料，苦 0；龍舌蘭加橙皮酒占八成以上，酒感 4。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "100% 龍舌蘭製龍舌蘭酒",
+          "amount": 50,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "白橙皮酒（Triple Sec）",
+          "amount": 20,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "現榨萊姆汁",
+          "amount": 15,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料放入加冰的雪克杯。",
+        "搖盪後濾入冰鎮過的雞尾酒杯。"
+      ],
+      "glass": "coupe",
+      "techniques": [
+        "shake",
+        "strain"
+      ],
+      "garnish": "半圈鹽口（可選）",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Margarita",
+        "url": "https://iba-world.com/iba-cocktail/margarita/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/margarita.webp",
+        "alt": "淺口高腳杯盛裝淡黃綠色瑪格麗特，杯緣有半圈鹽口",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
       "id": "mojito",
       "nameEn": "Mojito",
       "nameZh": "莫希托",
@@ -319,6 +625,681 @@
       "image": {
         "src": "images/cocktails/mojito.webp",
         "alt": "高球杯中的淡綠色莫希托，有冰塊、氣泡、薄荷枝和萊姆片",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "pina-colada",
+      "nameEn": "Pina Colada",
+      "nameZh": "鳳梨可樂達",
+      "aliases": [
+        "椰林飄香",
+        "Piña Colada"
+      ],
+      "ibaCategory": "contemporary",
+      "bases": [
+        "rum"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "蘭姆酒、椰子奶油與鳳梨汁加冰攪打，質地綿密的熱帶風格長飲。",
+      "flavorNote": "鳳梨與椰香濃郁，甜味主導，果酸只在尾端帶出一點亮度。",
+      "taste": {
+        "sour": 1,
+        "sweet": 4,
+        "bitter": 0,
+        "spirit": 2
+      },
+      "aromas": [
+        "tropical"
+      ],
+      "drinkFormat": "long",
+      "carbonation": "still",
+      "mouthfeel": [
+        "creamy"
+      ],
+      "families": [
+        "tropical"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [
+          "dairy"
+        ],
+        "notes": "部分市售椰子奶油可能添加乳成分，請看包裝標示。",
+        "sources": [
+          {
+            "title": "IBA — Pina Colada",
+            "url": "https://iba-world.com/iba-cocktail/pina-colada/",
+            "checkedAt": "2026-12-17"
+          },
+          {
+            "title": "衛生福利部食品藥物管理署：食品過敏原標示",
+            "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "酸味只來自鳳梨汁，酸 1；椰子奶油與鳳梨汁都帶甜，甜 4；無苦味材料；蘭姆酒與大量碎冰及果汁混合，酒感 2。作為甜味基準。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "白色蘭姆酒",
+          "amount": 50,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "椰子奶油（Coconut Cream）",
+          "amount": 30,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮鳳梨汁",
+          "amount": 50,
+          "unit": "ml",
+          "note": "可改用 4 片新鮮鳳梨",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料與冰塊放入果汁機攪打。",
+        "倒入大杯，附吸管飲用。"
+      ],
+      "glass": "hurricane",
+      "techniques": [
+        "blend"
+      ],
+      "garnish": "鳳梨片、雞尾酒櫻桃",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Pina Colada",
+        "url": "https://iba-world.com/iba-cocktail/pina-colada/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/pina-colada.webp",
+        "alt": "颶風杯盛裝奶油象牙色鳳梨可樂達，杯緣有鳳梨片和櫻桃",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "bloody-mary",
+      "nameEn": "Bloody Mary",
+      "nameZh": "血腥瑪麗",
+      "aliases": [
+        "血腥瑪莉"
+      ],
+      "ibaCategory": "contemporary",
+      "bases": [
+        "vodka"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "伏特加與番茄汁為底，加入香料調味，是少見的鹹鮮型經典。",
+      "flavorNote": "番茄的鮮味最先出現，檸檬提亮，胡椒與辣椒醬留下微辣尾韻。",
+      "taste": {
+        "sour": 2,
+        "sweet": 1,
+        "bitter": 0,
+        "spirit": 2
+      },
+      "aromas": [
+        "savory",
+        "spice"
+      ],
+      "drinkFormat": "long",
+      "carbonation": "still",
+      "mouthfeel": [
+        "rounded"
+      ],
+      "families": [
+        "savory"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [
+          "fish",
+          "gluten-grains"
+        ],
+        "notes": "伍斯特醬常含魚與大麥：Lea & Perrins 的成分表列有鯷魚與大麥麥芽醋。其他品牌請看標示。",
+        "sources": [
+          {
+            "title": "IBA — Bloody Mary",
+            "url": "https://iba-world.com/iba-cocktail/bloody-mary/",
+            "checkedAt": "2026-12-17"
+          },
+          {
+            "title": "Open Food Facts：Lea & Perrins Worcestershire Sauce",
+            "url": "https://world.openfoodfacts.org/product/5000111041836/worcestershire-sauce-lea-perrins",
+            "checkedAt": "2026-12-17"
+          },
+          {
+            "title": "衛生福利部食品藥物管理署：食品過敏原標示",
+            "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "檸檬汁約占 10%，另有番茄的酸，酸 2；只有番茄的自然甜味，甜 1；無苦味材料；伏特加占約三成且香氣中性，酒感 2。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "伏特加",
+          "amount": 45,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "番茄汁",
+          "amount": 90,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮檸檬汁",
+          "amount": 15,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "伍斯特醬",
+          "amount": 2,
+          "unit": "dash",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "塔巴斯科辣椒醬",
+          "amount": null,
+          "unit": null,
+          "note": "依口味適量",
+          "optional": false
+        },
+        {
+          "name": "芹鹽",
+          "amount": null,
+          "unit": null,
+          "note": "依口味適量",
+          "optional": false
+        },
+        {
+          "name": "胡椒",
+          "amount": null,
+          "unit": null,
+          "note": "依口味適量",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料放入加冰的調酒杯，輕輕攪拌。",
+        "倒入古典杯。"
+      ],
+      "glass": "old-fashioned",
+      "techniques": [
+        "stir"
+      ],
+      "garnish": "芹菜、檸檬角（可選）",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Bloody Mary",
+        "url": "https://iba-world.com/iba-cocktail/bloody-mary/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/bloody-mary.webp",
+        "alt": "古典杯盛裝番茄紅色血腥瑪麗，放有芹菜和檸檬片",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "espresso-martini",
+      "nameEn": "Espresso Martini",
+      "nameZh": "濃縮咖啡馬丁尼",
+      "aliases": [
+        "咖啡馬丁尼"
+      ],
+      "ibaCategory": "new-era",
+      "bases": [
+        "vodka"
+      ],
+      "collections": [
+        "coffee"
+      ],
+      "featuredRank": null,
+      "intro": "伏特加、咖啡利口酒與現萃濃縮咖啡搖盪而成，表面會形成細緻泡沫。",
+      "flavorNote": "咖啡的苦與利口酒的甜勢均力敵，酒感藏在咖啡香後面。",
+      "taste": {
+        "sour": 0,
+        "sweet": 3,
+        "bitter": 3,
+        "spirit": 3
+      },
+      "aromas": [
+        "coffee"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "foamy"
+      ],
+      "families": [
+        "coffee"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Espresso Martini",
+            "url": "https://iba-world.com/iba-cocktail/espresso-martini/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "無酸性果汁，酸 0（咖啡本身的微酸未計）；咖啡利口酒加糖漿，甜 3；濃縮咖啡的苦明顯但有甜味平衡，苦 3；伏特加 50 ml 被咖啡遮掩，酒感 3。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "伏特加",
+          "amount": 50,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "卡魯哇咖啡利口酒（Kahlúa）",
+          "amount": 30,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "糖漿",
+          "amount": 10,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "濃縮咖啡",
+          "amount": 1,
+          "unit": "shot",
+          "note": "濃烈的一份",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料放入雪克杯，加冰充分搖盪。",
+        "濾入冰鎮過的雞尾酒杯。"
+      ],
+      "glass": "coupe",
+      "techniques": [
+        "shake",
+        "strain"
+      ],
+      "garnish": "3 顆咖啡豆",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Espresso Martini",
+        "url": "https://iba-world.com/iba-cocktail/espresso-martini/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/espresso-martini.webp",
+        "alt": "淺口高腳杯盛裝深褐色濃縮咖啡馬丁尼，淺褐泡沫上有三顆咖啡豆",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "bramble",
+      "nameEn": "Bramble",
+      "nameZh": "荊棘",
+      "aliases": [
+        "黑莓荊棘"
+      ],
+      "ibaCategory": "new-era",
+      "bases": [
+        "gin"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "琴酒酸酒加上黑莓利口酒，碎冰讓深紫色慢慢往下暈開。",
+      "flavorNote": "檸檬酸味與黑莓甜香並行，越喝莓果味越明顯。",
+      "taste": {
+        "sour": 3,
+        "sweet": 3,
+        "bitter": 0,
+        "spirit": 3
+      },
+      "aromas": [
+        "berry",
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "light"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Bramble",
+            "url": "https://iba-world.com/iba-cocktail/bramble/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "檸檬汁約占 24%，但有碎冰稀釋與兩種甜味來源，酸 3；糖漿加黑莓利口酒，甜 3；無苦味材料；琴酒 50 ml 配碎冰，酒感 3。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "琴酒",
+          "amount": 50,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮檸檬汁",
+          "amount": 25,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "糖漿",
+          "amount": 12.5,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "黑莓利口酒（Crème de Mûre）",
+          "amount": 15,
+          "unit": "ml",
+          "note": "最後淋上",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將黑莓利口酒以外的材料放入雪克杯，加冰充分搖盪。",
+        "濾入裝滿碎冰、冰鎮過的古典杯。",
+        "以畫圈方式將黑莓利口酒慢慢淋在表面。"
+      ],
+      "glass": "old-fashioned",
+      "techniques": [
+        "shake",
+        "strain"
+      ],
+      "garnish": "檸檬片、黑莓（可選）",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Bramble",
+        "url": "https://iba-world.com/iba-cocktail/bramble/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/bramble.webp",
+        "alt": "古典杯裝滿碎冰，深紫紅色利口酒往下暈染，放有檸檬片和黑莓",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "gin-basil-smash",
+      "nameEn": "Gin Basil Smash",
+      "nameZh": "琴酒羅勒斯瑪旭",
+      "aliases": [
+        "羅勒琴酒",
+        "羅勒斯瑪旭"
+      ],
+      "ibaCategory": "new-era",
+      "bases": [
+        "gin"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "把新鮮羅勒葉和琴酒、檸檬一起搖盪，酒液呈現自然綠色。",
+      "flavorNote": "羅勒的青草香很鮮明，檸檬與糖漿比例相等，酸甜平衡。",
+      "taste": {
+        "sour": 3,
+        "sweet": 3,
+        "bitter": 0,
+        "spirit": 3
+      },
+      "aromas": [
+        "herbal",
+        "citrus"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "light"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Gin Basil Smash",
+            "url": "https://iba-world.com/iba-cocktail/gin-basil-smash/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "檸檬汁與糖漿各占約 21%，酸 3、甜 3；無苦味材料，苦 0；琴酒 60 ml 經用力搖盪，酒感 3。四軸與 Bramble 相同，靠香氣區分。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "琴酒",
+          "amount": 60,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "現榨檸檬汁",
+          "amount": 22.5,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "糖漿",
+          "amount": 22.5,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "義大利羅勒葉",
+          "amount": 10,
+          "unit": "piece",
+          "note": "",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "將所有材料放入加冰的雪克杯，用力搖盪。",
+        "倒入冰鎮過的雞尾酒杯。"
+      ],
+      "glass": "coupe",
+      "techniques": [
+        "shake"
+      ],
+      "garnish": "無",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Gin Basil Smash",
+        "url": "https://iba-world.com/iba-cocktail/gin-basil-smash/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/gin-basil-smash.webp",
+        "alt": "淺口高腳杯盛裝淡綠色琴酒羅勒斯瑪旭，沒有冰塊與裝飾",
+        "type": "illustration"
+      },
+      "status": "published"
+    },
+    {
+      "id": "penicillin",
+      "nameEn": "Penicillin",
+      "nameZh": "盤尼西林",
+      "aliases": [
+        "青黴素"
+      ],
+      "ibaCategory": "new-era",
+      "bases": [
+        "whiskey"
+      ],
+      "collections": [],
+      "featuredRank": null,
+      "intro": "蘇格蘭威士忌、檸檬、蜂蜜與薑，表面再漂浮一層煙燻威士忌。",
+      "flavorNote": "煙燻香先到，接著是蜂蜜檸檬的酸甜，薑帶來溫熱的辛香。",
+      "taste": {
+        "sour": 3,
+        "sweet": 3,
+        "bitter": 0,
+        "spirit": 4
+      },
+      "aromas": [
+        "smoky",
+        "citrus",
+        "spice"
+      ],
+      "drinkFormat": "short",
+      "carbonation": "still",
+      "mouthfeel": [
+        "rounded"
+      ],
+      "families": [
+        "sour"
+      ],
+      "allergens": {
+        "status": "reviewed",
+        "contains": [],
+        "check": [],
+        "notes": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+        "sources": [
+          {
+            "title": "IBA — Penicillin",
+            "url": "https://iba-world.com/iba-cocktail/penicillin/",
+            "checkedAt": "2026-12-17"
+          }
+        ]
+      },
+      "rating": {
+        "status": "calibrated",
+        "notes": "檸檬汁約占 20%，酸 3；蜂蜜糖漿等量，甜 3；薑屬辛香不計入苦，苦 0；威士忌合計 67.5 ml 且煙燻味突出，酒感 4。",
+        "method": "recipe-estimate",
+        "reviewedAt": "2026-12-18"
+      },
+      "ingredients": [
+        {
+          "name": "調和式蘇格蘭威士忌",
+          "amount": 60,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "艾雷島單一麥芽威士忌（Lagavulin 16 年）",
+          "amount": 7.5,
+          "unit": "ml",
+          "note": "最後漂浮於表面",
+          "optional": false
+        },
+        {
+          "name": "新鮮檸檬汁",
+          "amount": 22.5,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "蜂蜜糖漿",
+          "amount": 22.5,
+          "unit": "ml",
+          "note": "",
+          "optional": false
+        },
+        {
+          "name": "新鮮薑片",
+          "amount": null,
+          "unit": "piece",
+          "note": "2–3 片，約 25 美分硬幣大小",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "在雪克杯中搗壓薑片，再加入艾雷島威士忌以外的材料。",
+        "加滿冰塊搖盪。",
+        "細濾入裝有冰塊、冰鎮過的古典杯。",
+        "將艾雷島威士忌漂浮在表面。"
+      ],
+      "glass": "old-fashioned",
+      "techniques": [
+        "muddle",
+        "shake",
+        "strain"
+      ],
+      "garnish": "糖漬薑片",
+      "story": null,
+      "recipeSource": {
+        "title": "IBA — Penicillin",
+        "url": "https://iba-world.com/iba-cocktail/penicillin/",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "src": "images/cocktails/penicillin.webp",
+        "alt": "古典杯中的蜂蜜金色盤尼西林，有冰塊和糖漬薑片",
         "type": "illustration"
       },
       "status": "published"
