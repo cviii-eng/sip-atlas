@@ -12,7 +12,7 @@
 |---|---|---|---|
 | 導覽列 | 七頁都有 | 992px 以上橫向排列，以下收成選單鍵 | [index.html 18–47](../index.html#L18-L47)；`culture.html` 在 19–48 行，其餘五頁同樣是 18–47 行 |
 | 下拉式選單 | 七頁導覽列的「調酒圖鑑」 | 點開後選全部酒款或三個 IBA 分類 | [index.html 31–39](../index.html#L31-L39)；`culture.html` 在 32–40 行，其餘五頁同樣是 31–39 行 |
-| 輪播 | 首頁「精選酒款」 | 按左右鍵、圓點，或在手機左右滑；不自動播放 | 容器 [index.html 65](../index.html#L65)；產生 [js/home.js 31–77](../js/home.js#L31-L77)；樣式 [css/style.css 289–305](../css/style.css#L289-L305) |
+| 輪播 | 首頁「精選酒款」 | 按左右鍵、圓點，或在手機左右滑；不自動播放 | 容器 [index.html 65](../index.html#L65)；產生 [js/home.js 31–77](../js/home.js#L31-L77)；樣式 [css/style.css 289–307](../css/style.css#L289-L307) |
 | 面板（可收合） | 調酒知識 | 點詞條標題展開或收合，共 41 條 | 容器 [basics.html 67–86](../basics.html#L67-L86)；產生 [js/basics.js 38–61](../js/basics.js#L38-L61) |
 | 面板（側邊滑出） | 調酒圖鑑，992px 以下 | 按「篩選」滑出條件面板 | 面板 [library.html 67–77](../library.html#L67-L77)；按鈕 [library.html 82–85](../library.html#L82-L85) |
 | 頁籤 | 調酒文化 | 切換「影片」與「起源地圖」 | 頁籤 [culture.html 57–60](../culture.html#L57-L60)；內容 [culture.html 61–95](../culture.html#L61-L95) |
