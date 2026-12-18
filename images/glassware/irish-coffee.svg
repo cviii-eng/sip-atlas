@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="#B9A48C"/></pattern>
+  </defs>
+  <rect width="800" height="1000" fill="#FCF4E8"/>
+  <ellipse cx="490" cy="832" rx="170" ry="17" fill="url(#dots)" opacity=".65"/>
+  <g fill="none" stroke="#8A7466" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M275 815a125 24 0 0 0 250 0a125 24 0 0 0 -250 0z" fill="#E9E3DA" stroke="none" opacity=".75"/>
+    <ellipse cx="400" cy="815" rx="125" ry="24" stroke-dasharray="150 9 70 7 210 8"/>
+    <ellipse cx="400" cy="270" rx="132" ry="25" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M268 270C262 450 290 640 378 694C386 716 388 745 382 778C374 794 345 801 325 806" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M532 270C538 450 510 640 422 694C414 716 412 745 418 778C426 794 455 801 475 806" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M533 340C640 322 650 520 512 552" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M532 378C598 366 604 492 520 512" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+    <path d="M300 340C300 450 315 540 345 610" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+  </g>
+</svg>

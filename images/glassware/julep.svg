@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="#B9A48C"/></pattern>
+  </defs>
+  <rect width="800" height="1000" fill="#FCF4E8"/>
+  <ellipse cx="495" cy="832" rx="170" ry="17" fill="url(#dots)" opacity=".65"/>
+  <g fill="none" stroke="#8A7466" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M273 742L280 806Q400 846 520 806L527 742Q400 786 273 742z" fill="#E9E3DA" stroke="none" opacity=".75"/>
+    <ellipse cx="400" cy="390" rx="160" ry="30" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M240 390L280 806Q400 848 520 806L560 390" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M244 424Q400 474 556 424" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+    <path d="M276 782Q400 822 524 782" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+    <path d="M280 480L302 700" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+    <path d="M508 486L492 640" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+  </g>
+</svg>

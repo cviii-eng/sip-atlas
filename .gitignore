@@ -2,6 +2,7 @@ __pycache__/
 .DS_Store
 .vscode/
 ~$*.xlsx
+content/*.before-*.xlsx
 docs/references/prototype/*.zip
 docs/references/prototype/sip-atlas-handoff/screens/
 dist/

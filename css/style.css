@@ -378,6 +378,14 @@ main:focus { outline: none; }
 .video-cover:focus-visible { box-shadow: none; }
 .video-cover:focus-visible .play { box-shadow: var(--atlas-focus); }
 .video-info { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 16px; }
+.video-categories { display: flex; margin-bottom: 12px; }
+.video-categories .btn { --bs-btn-padding-x: .25rem; }
+.video-categories .btn.active { box-shadow: inset 0 -3px 0 var(--atlas-accent); }
+.video-categories .btn:focus-visible { z-index: 3; box-shadow: var(--atlas-focus); }
+.video-toggle { width: 100%; justify-content: space-between; }
+.video-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.video-panel.collapsing { transition: none; }
+.video-panel .video-list { margin-top: 12px; }
 .video-list { --bs-list-group-bg: var(--atlas-surface); --bs-list-group-border-radius: var(--atlas-radius); --bs-list-group-item-padding-x: 16px; --bs-list-group-item-padding-y: 6px; --bs-list-group-action-color: var(--atlas-text); --bs-list-group-action-hover-color: var(--atlas-ink); --bs-list-group-action-hover-bg: var(--atlas-soft-blue); --bs-list-group-action-active-color: var(--atlas-ink); --bs-list-group-action-active-bg: var(--atlas-soft-blue); --bs-list-group-active-color: var(--atlas-ink); --bs-list-group-active-bg: var(--atlas-soft-blue); --bs-list-group-active-border-color: var(--atlas-line); }
 .video-list .list-group-item { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .video-list .list-group-item.active { box-shadow: inset 3px 0 0 var(--atlas-accent); }
@@ -405,6 +413,8 @@ main:focus { outline: none; }
 .origin-place { font-weight: 500; color: var(--atlas-ink); }
 .origin-sources { margin-top: 40px; }
 @media (min-width: 768px) { .origin-map { height: 440px; } .video-cover .play { width: 72px; height: 72px; } }
+@media (min-width: 992px) { .video-panel .video-list { position: relative; height: 420px; margin-top: 0; overflow-y: auto; border: 1px solid var(--atlas-line); } .video-list .list-group-item { flex: none; border-inline: 0; } .video-list .list-group-item:first-child { border-top: 0; } .video-list .list-group-item:last-child { border-bottom: 0; } }
+@media (min-width: 1200px) { .video-panel .video-list { height: 480px; } }
 @media (min-width: 992px) { .origin-map { height: 560px; position: sticky; top: 24px; } }
 
 /* Accordion */

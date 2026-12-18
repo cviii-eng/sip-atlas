@@ -507,6 +507,178 @@
           "checkedAt": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "brandy",
+      "group": "bases",
+      "nameZh": "白蘭地",
+      "nameEn": "Brandy",
+      "summary": "以葡萄或其他水果發酵後蒸餾的烈酒，本站酒款多使用干邑。",
+      "relatedCocktailIds": [
+        "sidecar",
+        "alexander",
+        "sazerac",
+        "vieux-carre"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "pisco",
+      "group": "bases",
+      "nameZh": "皮斯可",
+      "nameEn": "Pisco",
+      "summary": "產於秘魯或智利的葡萄蒸餾酒。",
+      "relatedCocktailIds": [
+        "pisco-sour"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "cachaca",
+      "group": "bases",
+      "nameZh": "卡夏莎",
+      "nameEn": "Cachaça",
+      "summary": "巴西的甘蔗蒸餾酒，帶青草香，是 Caipirinha 的基酒。",
+      "relatedCocktailIds": [
+        "caipirinha"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mezcal",
+      "group": "bases",
+      "nameZh": "梅斯卡爾",
+      "nameEn": "Mezcal",
+      "summary": "墨西哥的龍舌蘭屬植物蒸餾酒，本站收錄的酒款帶煙燻香。",
+      "relatedCocktailIds": [
+        "naked-and-famous"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "wine",
+      "group": "bases",
+      "nameZh": "葡萄酒",
+      "nameEn": "Wine",
+      "summary": "本站把氣泡酒、香檳與雪莉酒都歸在葡萄酒類，這類酒款的酒感通常較低。",
+      "relatedCocktailIds": [
+        "bellini",
+        "spritz",
+        "french-75",
+        "sherry-cobbler"
+      ],
+      "sources": []
+    },
+    {
+      "id": "aperitif",
+      "group": "bases",
+      "nameZh": "開胃酒類",
+      "nameEn": "Aperitif",
+      "summary": "本站用來歸類以苦甜酒或香艾酒為主體、常在餐前飲用的酒款。",
+      "relatedCocktailIds": [
+        "americano",
+        "spritz"
+      ],
+      "sources": []
+    },
+    {
+      "id": "liqueur",
+      "group": "bases",
+      "nameZh": "利口酒",
+      "nameEn": "Liqueur",
+      "summary": "以烈酒加入香味材料與糖製成，帶有甜味。Grasshopper 就以利口酒為主體。",
+      "relatedCocktailIds": [
+        "grasshopper"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "flute",
+      "group": "glassware",
+      "nameZh": "笛形杯",
+      "nameEn": "Flute",
+      "summary": "杯身細長、有杯腳，本站用於香檳與氣泡酒類調酒。",
+      "relatedCocktailIds": [
+        "bellini",
+        "french-75"
+      ],
+      "sources": []
+    },
+    {
+      "id": "wine-glass",
+      "group": "glassware",
+      "nameZh": "葡萄酒杯",
+      "nameEn": "Wine glass",
+      "summary": "杯身較大、有杯腳，本站用於加冰的 Spritz，也用來呈現 Pisco Sour 的高腳杯。",
+      "relatedCocktailIds": [
+        "spritz",
+        "pisco-sour"
+      ],
+      "sources": []
+    },
+    {
+      "id": "irish-coffee",
+      "group": "glassware",
+      "nameZh": "愛爾蘭咖啡杯",
+      "nameEn": "Irish coffee glass",
+      "summary": "有把手的玻璃杯，適合盛裝熱飲，也看得到咖啡與奶油的分層。",
+      "relatedCocktailIds": [
+        "irish-coffee"
+      ],
+      "sources": []
+    },
+    {
+      "id": "mule-mug",
+      "group": "glassware",
+      "nameZh": "銅馬克杯",
+      "nameEn": "Copper mug",
+      "summary": "有把手的銅杯，IBA 配方稱為 Mule Cup，用於 Moscow Mule。",
+      "relatedCocktailIds": [
+        "moscow-mule"
+      ],
+      "sources": []
+    },
+    {
+      "id": "julep",
+      "group": "glassware",
+      "nameZh": "茱莉普杯",
+      "nameEn": "Julep cup",
+      "summary": "金屬直筒杯，裝滿碎裂冰塊攪拌後，杯壁會結霜。",
+      "relatedCocktailIds": [
+        "mint-julep",
+        "sherry-cobbler"
+      ],
+      "sources": []
     }
   ]
 }

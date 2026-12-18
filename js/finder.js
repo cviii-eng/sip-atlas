@@ -12,6 +12,7 @@ const AXES = {
 const START_VALUE = 3;
 const CHECK_ICON = "M4 12.5l5.5 5.5L20 6.5";
 const CHEVRON_ICON = "m6 9 6 6 6-6";
+const CHEVRON_UP_ICON = "m6 15 6-6 6 6";
 
 const $ = (id) => document.getElementById(id);
 const ui = {
@@ -210,7 +211,19 @@ function buildTies(items, open) {
     type: "button", className: "btn btn-outline-primary", "aria-expanded": String(open), "aria-controls": "ties",
     "data-bs-toggle": "collapse", "data-bs-target": "#ties",
   }, [text, icon(CHEVRON_ICON, 16, 2)]);
-  const panel = el("div", { id: "ties", className: open ? "collapse show" : "collapse" }, [buildCards(items, "pt-4")]);
+  const collapse = el("button", {
+    type: "button", className: "btn btn-outline-primary", "aria-expanded": String(open), "aria-controls": "ties",
+    "data-bs-toggle": "collapse", "data-bs-target": "#ties",
+  }, [el("span", { text: "收合" }), icon(CHEVRON_UP_ICON, 16, 2)]);
+  // 收合後這個按鈕會消失，先把焦點與畫面帶回清單上方。
+  collapse.addEventListener("click", () => {
+    toggle.focus({ preventScroll: true });
+    toggle.scrollIntoView({ block: "center", behavior: "instant" });
+  });
+  const panel = el("div", { id: "ties", className: open ? "collapse show" : "collapse" }, [
+    buildCards(items, "pt-4"),
+    el("div", { className: "d-flex justify-content-end pt-4" }, [collapse]),
+  ]);
   panel.addEventListener("show.bs.collapse", () => { text.textContent = "收合"; });
   panel.addEventListener("hide.bs.collapse", () => { text.textContent = "展開全部"; });
   for (const name of ["shown", "hidden"]) panel.addEventListener(`${name}.bs.collapse`, () => saveState());

@@ -191,6 +191,31 @@
       "id": "hurricane",
       "labelZh": "颶風杯",
       "labelEn": "Hurricane"
+    },
+    {
+      "id": "flute",
+      "labelZh": "笛形杯",
+      "labelEn": "Flute"
+    },
+    {
+      "id": "wine-glass",
+      "labelZh": "葡萄酒杯",
+      "labelEn": "Wine glass"
+    },
+    {
+      "id": "irish-coffee",
+      "labelZh": "愛爾蘭咖啡杯",
+      "labelEn": "Irish coffee glass"
+    },
+    {
+      "id": "mule-mug",
+      "labelZh": "銅馬克杯",
+      "labelEn": "Copper mug"
+    },
+    {
+      "id": "julep",
+      "labelZh": "茱莉普杯",
+      "labelEn": "Julep cup"
     }
   ],
   "techniques": [

@@ -1,0 +1,3513 @@
+{
+ "checkedAt": "2026-12-19",
+ "dictionary": [
+  [
+   "glassware",
+   "flute",
+   "笛形杯",
+   "Flute"
+  ],
+  [
+   "glassware",
+   "wine-glass",
+   "葡萄酒杯",
+   "Wine glass"
+  ],
+  [
+   "glassware",
+   "irish-coffee",
+   "愛爾蘭咖啡杯",
+   "Irish coffee glass"
+  ],
+  [
+   "glassware",
+   "mule-mug",
+   "銅馬克杯",
+   "Copper mug"
+  ],
+  [
+   "glassware",
+   "julep",
+   "茱莉普杯",
+   "Julep cup"
+  ]
+ ],
+ "glossary": [
+  {
+   "詞條 ID": "brandy",
+   "群組": "bases",
+   "中文名稱": "白蘭地",
+   "英文名稱": "Brandy",
+   "白話短介": "以葡萄或其他水果發酵後蒸餾的烈酒，本站酒款多使用干邑。",
+   "關聯酒款 IDs（| 分隔）": "sidecar|alexander|sazerac|vieux-carre",
+   "來源 URL（| 分隔）": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "pisco",
+   "群組": "bases",
+   "中文名稱": "皮斯可",
+   "英文名稱": "Pisco",
+   "白話短介": "產於秘魯或智利的葡萄蒸餾酒。",
+   "關聯酒款 IDs（| 分隔）": "pisco-sour",
+   "來源 URL（| 分隔）": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "cachaca",
+   "群組": "bases",
+   "中文名稱": "卡夏莎",
+   "英文名稱": "Cachaça",
+   "白話短介": "巴西的甘蔗蒸餾酒，帶青草香，是 Caipirinha 的基酒。",
+   "關聯酒款 IDs（| 分隔）": "caipirinha",
+   "來源 URL（| 分隔）": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "mezcal",
+   "群組": "bases",
+   "中文名稱": "梅斯卡爾",
+   "英文名稱": "Mezcal",
+   "白話短介": "墨西哥的龍舌蘭屬植物蒸餾酒，本站收錄的酒款帶煙燻香。",
+   "關聯酒款 IDs（| 分隔）": "naked-and-famous",
+   "來源 URL（| 分隔）": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "wine",
+   "群組": "bases",
+   "中文名稱": "葡萄酒",
+   "英文名稱": "Wine",
+   "白話短介": "本站把氣泡酒、香檳與雪莉酒都歸在葡萄酒類，這類酒款的酒感通常較低。",
+   "關聯酒款 IDs（| 分隔）": "bellini|spritz|french-75|sherry-cobbler",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "aperitif",
+   "群組": "bases",
+   "中文名稱": "開胃酒類",
+   "英文名稱": "Aperitif",
+   "白話短介": "本站用來歸類以苦甜酒或香艾酒為主體、常在餐前飲用的酒款。",
+   "關聯酒款 IDs（| 分隔）": "americano|spritz",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "liqueur",
+   "群組": "bases",
+   "中文名稱": "利口酒",
+   "英文名稱": "Liqueur",
+   "白話短介": "以烈酒加入香味材料與糖製成，帶有甜味。Grasshopper 就以利口酒為主體。",
+   "關聯酒款 IDs（| 分隔）": "grasshopper",
+   "來源 URL（| 分隔）": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "flute",
+   "群組": "glassware",
+   "中文名稱": "笛形杯",
+   "英文名稱": "Flute",
+   "白話短介": "杯身細長、有杯腳，本站用於香檳與氣泡酒類調酒。",
+   "關聯酒款 IDs（| 分隔）": "bellini|french-75",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "wine-glass",
+   "群組": "glassware",
+   "中文名稱": "葡萄酒杯",
+   "英文名稱": "Wine glass",
+   "白話短介": "杯身較大、有杯腳，本站用於加冰的 Spritz，也用來呈現 Pisco Sour 的高腳杯。",
+   "關聯酒款 IDs（| 分隔）": "spritz|pisco-sour",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "irish-coffee",
+   "群組": "glassware",
+   "中文名稱": "愛爾蘭咖啡杯",
+   "英文名稱": "Irish coffee glass",
+   "白話短介": "有把手的玻璃杯，適合盛裝熱飲，也看得到咖啡與奶油的分層。",
+   "關聯酒款 IDs（| 分隔）": "irish-coffee",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "mule-mug",
+   "群組": "glassware",
+   "中文名稱": "銅馬克杯",
+   "英文名稱": "Copper mug",
+   "白話短介": "有把手的銅杯，IBA 配方稱為 Mule Cup，用於 Moscow Mule。",
+   "關聯酒款 IDs（| 分隔）": "moscow-mule",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  },
+  {
+   "詞條 ID": "julep",
+   "群組": "glassware",
+   "中文名稱": "茱莉普杯",
+   "英文名稱": "Julep cup",
+   "白話短介": "金屬直筒杯，裝滿碎裂冰塊攪拌後，杯壁會結霜。",
+   "關聯酒款 IDs（| 分隔）": "mint-julep|sherry-cobbler",
+   "來源 URL（| 分隔）": null,
+   "複核狀態（不輸出）": "待複核"
+  }
+ ],
+ "drinks": [
+  {
+   "id": "manhattan",
+   "nameEn": "Manhattan",
+   "milestone": 30,
+   "row": {
+    "中文名": "曼哈頓",
+    "搜尋別名 IDs／文字": "曼哈坦",
+    "主要基酒": "whiskey",
+    "酸 0–5": 0,
+    "甜 0–5": 2,
+    "苦 0–5": 1,
+    "酒感 0–5": 4,
+    "香氣 IDs": "oak-vanilla|spice",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "silky",
+    "家族 IDs": "spirit-forward|aperitif",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/manhattan/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝深紅琥珀色曼哈頓，放有一顆櫻桃",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；甜味只來自約 28% 的甜香艾酒，甜 2；苦精僅 1 dash，苦 1；配方幾乎全為含酒精材料，但香艾酒比例高於馬丁尼，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "裸麥威士忌搭配甜紅香艾酒與少許苦精，攪拌後不帶冰塊飲用。",
+    "風味短介": "裸麥的木質與辛香在前，香艾酒帶來溫和甜味，尾端有苦精的香料感。",
+    "技法 IDs": "stir|strain",
+    "裝飾": "雞尾酒櫻桃",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "裸麥威士忌",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "甜紅香艾酒",
+     20,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "安格仕苦精（Angostura）",
+     1,
+     "dash",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料倒入裝有冰塊的調酒杯，充分攪拌。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "透明的深紅琥珀色",
+    "冰塊": "無",
+    "裝飾": "一顆雞尾酒櫻桃"
+   },
+   "video": "https://www.youtube.com/watch?v=pXI_OeayD2w",
+   "ibaOriginal": "50 ml Rye Whiskey; 20 ml Sweet Red Vermouth; 1 dash Angostura Bitters"
+  },
+  {
+   "id": "old-fashioned",
+   "nameEn": "Old Fashioned",
+   "milestone": 30,
+   "row": {
+    "中文名": "古典雞尾酒",
+    "搜尋別名 IDs／文字": "老時髦|古典酒",
+    "主要基酒": "whiskey",
+    "酸 0–5": 0,
+    "甜 0–5": 2,
+    "苦 0–5": 1,
+    "酒感 0–5": 5,
+    "香氣 IDs": "oak-vanilla|spice|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "spirit-forward",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/old-fashioned/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的琥珀色古典雞尾酒，有冰塊、柳橙片和一顆櫻桃",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；1 顆方糖，甜 2；苦精數 dash，苦 1；沒有其他材料稀釋威士忌，酒感 5。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "威士忌只加方糖、苦精與少許水，直接在杯中完成。",
+    "風味短介": "威士忌的木質與香草氣息很完整，方糖讓口感變圓，苦精補上香料味。",
+    "技法 IDs": "muddle|build|stir",
+    "裝飾": "柳橙片或柳橙皮、雞尾酒櫻桃",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "中文譯名不一，本站用「古典雞尾酒」，其他列為別名。插畫採柳橙片版本。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "波本或裸麥威士忌",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "方糖",
+     null,
+     null,
+     "1 顆",
+     "false"
+    ],
+    [
+     "安格仕苦精（Angostura）",
+     null,
+     "dash",
+     "數 dash",
+     "false"
+    ],
+    [
+     "清水",
+     null,
+     "dash",
+     "數 dash",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將方糖放入古典杯，以苦精浸濕，再加入少許清水。",
+    "搗壓到方糖溶解。",
+    "杯中裝滿冰塊，倒入威士忌，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透明的琥珀色",
+    "冰塊": "方冰塊",
+    "裝飾": "一片柳橙與一顆雞尾酒櫻桃"
+   },
+   "video": "https://www.youtube.com/watch?v=HVb0H2jd-8M",
+   "ibaOriginal": "45 ml Bourbon or Rye Whiskey; 1 Sugar Cube; Few Dashes Angostura Bitters; Few Dashes Plain Water"
+  },
+  {
+   "id": "clover-club",
+   "nameEn": "Clover Club",
+   "milestone": 30,
+   "row": {
+    "中文名": "三葉草俱樂部",
+    "搜尋別名 IDs／文字": "四葉草俱樂部",
+    "主要基酒": "gin",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "berry|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "foamy",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": "egg",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含蛋白。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/clover-club/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝粉紅色三葉草俱樂部，白色泡沫上有兩顆覆盆子",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 20%，酸 3；覆盆子糖漿與檸檬汁等量，甜 3；無苦味材料，苦 0；琴酒 45 ml 經搖盪，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒酸酒加入覆盆子糖漿與少量蛋白，呈現柔和的粉紅色。",
+    "風味短介": "覆盆子的果香與檸檬酸味並行，蛋白讓口感變得細緻。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "新鮮覆盆子",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "覆盆子糖漿",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蛋白",
+     null,
+     "drops",
+     "數滴",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "柔和的覆盆子粉紅色，表面有一層細白泡沫",
+    "冰塊": "無",
+    "裝飾": "兩顆新鮮覆盆子"
+   },
+   "video": "https://www.youtube.com/watch?v=oo9R082EgGs",
+   "ibaOriginal": "45 ml Gin; 15 ml Raspberry Syrup; 15 ml Fresh Lemon Juice; Few Drops of Egg White"
+  },
+  {
+   "id": "aviation",
+   "nameEn": "Aviation",
+   "milestone": 30,
+   "row": {
+    "中文名": "飛行",
+    "搜尋別名 IDs／文字": "航空|飛行雞尾酒",
+    "主要基酒": "gin",
+    "酸 0–5": 3,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 4,
+    "香氣 IDs": "floral|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/aviation/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡紫色飛行，放有一顆櫻桃",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 19%，酸 3；甜味來自 15 ml 櫻桃利口酒與 1 吧匙紫羅蘭利口酒，甜 2；無明顯苦味材料，苦 0；除檸檬汁外都是含酒精材料，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒與檸檬為底，以櫻桃利口酒增甜，再用一吧匙紫羅蘭利口酒帶出淡紫色。",
+    "風味短介": "檸檬酸味清楚，紫羅蘭的花香留在後段，甜度不高。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "瑪拉斯奇諾櫻桃（可選）",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 IBA 寫 cracked ice，譯為碎裂冰塊，和 crushed ice（碎冰）不同。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "瑪拉斯奇諾櫻桃利口酒（Luxardo）",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "紫羅蘭利口酒（Crème de Violette）",
+     1,
+     "barspoon",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯。",
+    "加入碎裂冰塊搖盪，濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡灰紫色，略混濁",
+    "冰塊": "無",
+    "裝飾": "一顆櫻桃"
+   },
+   "video": "https://www.youtube.com/watch?v=FfV4Ll7oNHE",
+   "ibaOriginal": "45 ml Gin; 15 ml Maraschino Luxardo; 15 ml Fresh Lemon Juice; 1 Bar Spoon Crème de Violette"
+  },
+  {
+   "id": "sidecar",
+   "nameEn": "Sidecar",
+   "milestone": 30,
+   "row": {
+    "中文名": "側車",
+    "搜尋別名 IDs／文字": "邊車|賽德卡",
+    "主要基酒": "brandy",
+    "酸 0–5": 3,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 4,
+    "香氣 IDs": "citrus|oak-vanilla",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/sidecar/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡金橙色側車，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 22%，酸 3；甜味只來自橙皮酒，甜 2；無苦味材料，苦 0；干邑加橙皮酒接近八成，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "干邑白蘭地、橙皮酒與檸檬汁三種材料組成的酸酒。",
+    "風味短介": "橙皮與檸檬的香氣明亮，干邑的木質感在後面托住酸味。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 IBA 沒有列糖口，插畫不畫糖口。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "干邑白蘭地",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "白橙皮酒（Triple Sec）",
+     20,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     20,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡金橙色，略混濁",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=9HvcVECK2YY",
+   "ibaOriginal": "50 ml Cognac; 20 ml Triple Sec; 20 ml Fresh Lemon Juice"
+  },
+  {
+   "id": "alexander",
+   "nameEn": "Alexander",
+   "milestone": 30,
+   "row": {
+    "中文名": "亞歷山大",
+    "搜尋別名 IDs／文字": "白蘭地亞歷山大|Brandy Alexander",
+    "主要基酒": "brandy",
+    "酸 0–5": 0,
+    "甜 0–5": 4,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "cocoa|spice",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "creamy",
+    "家族 IDs": "dessert",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": "dairy",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含鮮奶油。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/alexander/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淺可可色亞歷山大，表面撒有肉豆蔻粉",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；可可利口酒占三分之一又沒有酸味平衡，甜 4；可可利口酒以甜味為主，苦 0；鮮奶油占三分之一，酒精感被包住，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "干邑、可可利口酒與鮮奶油等比例搖盪，是甜點風格的短飲。",
+    "風味短介": "可可甜香與奶油質地最明顯，肉豆蔻帶出一點溫暖的辛香。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "表面撒上現磨肉豆蔻",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "干邑白蘭地",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "深色可可利口酒（Crème de Cacao Brown）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "鮮奶油",
+     30,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入裝滿冰塊的雪克杯。",
+    "搖盪後濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "不透明的淺可可米色",
+    "冰塊": "無",
+    "裝飾": "表面撒上少許肉豆蔻粉"
+   },
+   "video": "https://www.youtube.com/watch?v=pr5-AGgOozU",
+   "ibaOriginal": "30 ml Cognac; 30 ml Crème de Cacao (Brown); 30 ml Fresh Cream"
+  },
+  {
+   "id": "cosmopolitan",
+   "nameEn": "Cosmopolitan",
+   "milestone": 30,
+   "row": {
+    "中文名": "柯夢波丹",
+    "搜尋別名 IDs／文字": "大都會|Cosmo",
+    "主要基酒": "vodka",
+    "酸 0–5": 3,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|berry",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "sour",
+    "杯型 ID": "cocktail",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/cosmopolitan/",
+    "圖像類型": "glassware",
+    "圖像 alt": "V 形馬丁尼杯盛裝粉紅色柯夢波丹，放有一小條檸檬皮",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁占 15%，另有蔓越莓汁的酸，酸 3；甜味來自橙酒與蔓越莓汁，甜 2；無明顯苦味材料，苦 0；伏特加 40 ml 加橙酒，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "檸檬風味伏特加加上橙酒、萊姆與蔓越莓汁，酒色粉紅。",
+    "風味短介": "萊姆與蔓越莓的酸味輕快，橙香補上甜味，酒感不搶戲。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "檸檬皮捲",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 寫 large cocktail glass，本站用馬丁尼杯呈現。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "檸檬風味伏特加（Vodka Citron）",
+     40,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "君度橙酒（Cointreau）",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蔓越莓汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入裝滿冰塊的雪克杯。",
+    "充分搖盪後濾入大型雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的淡莓粉色",
+    "冰塊": "無",
+    "裝飾": "一小條檸檬皮捲"
+   },
+   "video": "https://www.youtube.com/watch?v=dKaPC677-iU",
+   "ibaOriginal": "40 ml Vodka Citron; 15 ml Cointreau; 15 ml Fresh Lime Juice; 30 ml Cranberry Juice"
+  },
+  {
+   "id": "mai-tai",
+   "nameEn": "Mai-Tai",
+   "milestone": 30,
+   "row": {
+    "中文名": "邁泰",
+    "搜尋別名 IDs／文字": "麥泰|Mai Tai",
+    "主要基酒": "rum",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|nutty",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour|tropical",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": "tree-nuts",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "杏仁糖漿（Orgeat）含杏仁。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/mai-tai/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的琥珀金色邁泰，有碎裂冰塊、鳳梨條、薄荷葉和萊姆皮",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁約占 24%，但有三種甜味來源，酸 3；橙皮酒、杏仁糖漿與糖漿合計 37.5 ml，甜 3；無苦味材料，苦 0；蘭姆酒共 60 ml，被果汁與糖漿分散，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "兩種蘭姆酒搭配萊姆、橙皮酒與杏仁糖漿，是 Tiki 風格的代表酒款。",
+    "風味短介": "萊姆酸味撐起骨架，杏仁的堅果甜香和蘭姆酒層次接著出現。",
+    "技法 IDs": "shake",
+    "裝飾": "鳳梨條、薄荷葉、萊姆皮",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 列雙份古典杯或高球杯，本站採古典杯。配方沒有鳳梨汁，所以香氣不標熱帶水果，鳳梨只是裝飾。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琥珀色牙買加蘭姆酒",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "馬丁尼克糖蜜蘭姆酒",
+     30,
+     "ml",
+     "IBA 註明不是農業型蘭姆酒",
+     "false"
+    ],
+    [
+     "橙皮酒（Orange Curaçao）",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "杏仁糖漿（Orgeat）",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "現榨萊姆汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     7.5,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入加冰的雪克杯。",
+    "搖盪後倒入雙份古典杯或高球杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡琥珀金色，略混濁",
+    "冰塊": "碎裂的小冰塊",
+    "裝飾": "一根鳳梨條、一小束薄荷葉與一段萊姆皮"
+   },
+   "video": "https://www.youtube.com/watch?v=TRv82F2rQlY",
+   "ibaOriginal": "30 ml Amber Jamaican Rum; 30 ml Martinique Molasses Rhum*; 15 ml Orange Curacao; 15 ml Orgeat Syrup (Almond); 30 ml Fresh Squeezed Lime Juice; 7.5 ml Simple Syrup"
+  },
+  {
+   "id": "moscow-mule",
+   "nameEn": "Moscow Mule",
+   "milestone": 30,
+   "row": {
+    "中文名": "莫斯科騾子",
+    "搜尋別名 IDs／文字": "莫斯科騾",
+    "主要基酒": "vodka",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "spice|citrus",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "highball",
+    "杯型 ID": "mule-mug",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原。薑汁啤酒的原料因品牌而異，仍請以實際標籤為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/moscow-mule/",
+    "圖像類型": "glassware",
+    "圖像 alt": "銅馬克杯盛裝莫斯科騾子，杯口有冰塊和一片萊姆",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁 10 ml 加在 120 ml 薑汁啤酒裡，酸 2；甜味來自薑汁啤酒，甜 3；無苦味材料，苦 0；伏特加 45 ml 配大量薑汁啤酒，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "伏特加、薑汁啤酒與萊姆汁直接調製，常以銅馬克杯盛裝。",
+    "風味短介": "薑的辛香與氣泡最先出現，萊姆讓甜味收得乾淨。",
+    "技法 IDs": "build|stir",
+    "裝飾": "萊姆片",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 步驟沒有寫加冰；插畫在杯口畫少量冰塊，屬呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "伏特加（IBA 指定 Smirnoff）",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "薑汁啤酒（Ginger Beer）",
+     120,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     10,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "在騾子杯或古典杯中倒入伏特加與薑汁啤酒。",
+    "加入萊姆汁，輕輕攪拌均勻。"
+   ],
+   "art": {
+    "酒液外觀": "杯口可見近透明、帶氣泡的淡色酒液",
+    "冰塊": "杯口露出少量方冰塊",
+    "裝飾": "一片萊姆"
+   },
+   "video": "https://www.youtube.com/watch?v=mCD3QBnDTHg",
+   "ibaOriginal": "45 ml Smirnoff Vodka; 120 ml Ginger Beer; 10 ml Fresh lime juice"
+  },
+  {
+   "id": "pisco-sour",
+   "nameEn": "Pisco Sour",
+   "milestone": 30,
+   "row": {
+    "中文名": "皮斯可酸酒",
+    "搜尋別名 IDs／文字": "皮斯科酸酒",
+    "主要基酒": "pisco",
+    "酸 0–5": 4,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|spice",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "foamy",
+    "家族 IDs": "sour",
+    "杯型 ID": "wine-glass",
+    "已知含有 IDs": "egg",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含生蛋白。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/pisco-sour/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "高腳杯盛裝淡黃色皮斯可酸酒，厚白泡沫上有三滴苦精",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 21%，且是糖漿的 1.5 倍，酸 4；糖漿 20 ml 分散在含蛋白的酒液中，甜 2；苦精只滴在表面增香，苦 0；皮斯可 60 ml 經搖盪，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "以皮斯可為基酒的酸酒，蛋白在表面形成厚實泡沫。",
+    "風味短介": "檸檬酸味直接，蛋白讓口感柔順，苦精的香料氣息停在泡沫上。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "表面滴上數 dash 阿瑪戈苦精（Amargo）增添香氣",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 寫 goblet（高腳杯），本站用葡萄酒杯呈現。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "皮斯可",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     20,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "生蛋白",
+     null,
+     null,
+     "1 顆份",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入加冰的雪克杯。",
+    "搖盪後濾入冰鎮過的高腳杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡檸檬黃，表面有厚白泡沫",
+    "冰塊": "無",
+    "裝飾": "泡沫上三點褐紅色苦精"
+   },
+   "video": "https://www.youtube.com/watch?v=fZXODSVdRd0",
+   "ibaOriginal": "60 ml Pisco; 30 ml Fresh Lemon Juice; 20 ml Simple Syrup; 1 Raw whole Egg White"
+  },
+  {
+   "id": "bellini",
+   "nameEn": "Bellini",
+   "milestone": 30,
+   "row": {
+    "中文名": "貝里尼",
+    "搜尋別名 IDs／文字": "貝利尼",
+    "主要基酒": "wine",
+    "酸 0–5": 1,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 1,
+    "香氣 IDs": "orchard-fruit",
+    "長短飲": "other",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "aperitif",
+    "杯型 ID": "flute",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "普羅賽克以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/bellini/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "笛形杯盛裝淡蜜桃色貝里尼，有細小氣泡，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "酸味只來自氣泡酒，酸 1；白桃果泥占三分之一，又少有酸味平衡，甜 3；無苦味材料，苦 0；基底是氣泡酒而非烈酒，酒感 1。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "普羅賽克氣泡酒與白桃果泥以 2:1 混合，材料只有兩種。",
+    "風味短介": "白桃香甜柔軟，氣泡讓口感輕快，酒感很低。",
+    "技法 IDs": "stir",
+    "裝飾": "無",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 另列三種變化：換成橘子汁是 Puccini、草莓泥是 Rossini、石榴汁是 Tintoretto。長短飲不易界定，列為其他。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "普羅賽克氣泡酒（Prosecco）",
+     100,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "白桃果泥",
+     50,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將白桃果泥倒入加冰的調酒杯，再加入普羅賽克。",
+    "輕輕攪拌，倒入冰鎮過的笛形杯。"
+   ],
+   "art": {
+    "酒液外觀": "柔和的淡蜜桃色，帶細氣泡",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=yIkvSw59V_E",
+   "ibaOriginal": "100 ml Prosecco; 50 ml White Peach Puree"
+  },
+  {
+   "id": "grasshopper",
+   "nameEn": "Grasshopper",
+   "milestone": 30,
+   "row": {
+    "中文名": "綠色蚱蜢",
+    "搜尋別名 IDs／文字": "綠草蜢|蚱蜢",
+    "主要基酒": "liqueur",
+    "酸 0–5": 0,
+    "甜 0–5": 5,
+    "苦 0–5": 0,
+    "酒感 0–5": 1,
+    "香氣 IDs": "herbal|cocoa",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "creamy",
+    "家族 IDs": "dessert",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": "dairy",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含鮮奶油。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/grasshopper/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡薄荷綠色綠色蚱蜢，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；三分之二是含糖利口酒，又沒有酸苦平衡，甜 5；無苦味材料，苦 0；沒有使用烈酒，酒感 1。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "白可可、綠薄荷兩種利口酒與鮮奶油等比例調成，顏色淡綠。",
+    "風味短介": "薄荷的涼感與可可甜香疊在一起，像薄荷巧克力。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無；可選薄荷葉",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "白可可利口酒（Crème de Cacao White）",
+     20,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "綠薄荷利口酒（Crème de Menthe Green）",
+     20,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "鮮奶油",
+     20,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入裝滿冰塊的雪克杯，快速搖盪數秒。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "不透明的淡薄荷綠",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=7Hfq2PxVOD0",
+   "ibaOriginal": "20 ml Crème de Cacao (White); 20 ml Crème de Menthe (Green); 20 ml Fresh Cream"
+  },
+  {
+   "id": "paloma",
+   "nameEn": "Paloma",
+   "milestone": 30,
+   "row": {
+    "中文名": "帕洛瑪",
+    "搜尋別名 IDs／文字": "鴿子",
+    "主要基酒": "tequila",
+    "酸 0–5": 2,
+    "甜 0–5": 2,
+    "苦 0–5": 1,
+    "酒感 0–5": 2,
+    "香氣 IDs": "citrus",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "highball",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/paloma/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯中的淡粉橙色帕洛瑪，有冰塊、氣泡和一片萊姆",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁只有 5 ml，加上葡萄柚的酸，酸 2；甜味來自汽水，又被葡萄柚與鹽平衡，甜 2；葡萄柚帶微苦，苦 1；龍舌蘭 50 ml 配 100 ml 汽水，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "龍舌蘭加粉紅葡萄柚汽水，再用一小撮鹽提味的長飲。",
+    "風味短介": "葡萄柚的酸與微苦很清爽，鹽讓果味更鮮明。",
+    "技法 IDs": "build|stir",
+    "裝飾": "萊姆片",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 酒款頁沒有影片連結。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "100% 龍舌蘭製龍舌蘭酒",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "鹽",
+     null,
+     null,
+     "1 小撮",
+     "false"
+    ],
+    [
+     "粉紅葡萄柚汽水",
+     100,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將龍舌蘭倒入高球杯，擠入萊姆汁。",
+    "加入冰塊與鹽，以粉紅葡萄柚汽水補滿，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透明的淡粉橙色，有氣泡",
+    "冰塊": "方冰塊",
+    "裝飾": "一片萊姆"
+   },
+   "video": null,
+   "ibaOriginal": "50 ml 100% Agave Tequila; 5 ml Fresh lime; A pinch of Salt; 100 ml Pink Grapefruit Soda"
+  },
+  {
+   "id": "jungle-bird",
+   "nameEn": "Jungle Bird",
+   "milestone": 30,
+   "row": {
+    "中文名": "叢林鳥",
+    "搜尋別名 IDs／文字": "叢林之鳥",
+    "主要基酒": "rum",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 3,
+    "酒感 0–5": 3,
+    "香氣 IDs": "tropical|caramel|herbal",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "tropical",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/jungle-bird/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的深琥珀紅色叢林鳥，有冰塊和一塊鳳梨角",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁約占 11%，加上鳳梨的果酸，酸 2；糖漿與鳳梨汁都帶甜，甜 3；金巴利約占 16%，苦味清楚但比 Negroni 低，苦 3；蘭姆酒 45 ml 加金巴利，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "深色蘭姆酒、鳳梨汁與金巴利的組合，是帶苦味的熱帶風格調酒。",
+    "風味短介": "鳳梨甜香先到，金巴利的苦在中段浮現，糖蜜香留在尾端。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "鳳梨角",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": null,
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "黑糖蜜蘭姆酒（Blackstrap Rum）",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "金巴利苦酒（Campari）",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "鳳梨汁",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "德麥拉拉糖漿（Demerara）",
+     15,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰搖盪。",
+    "濾入裝滿冰塊的古典杯。"
+   ],
+   "art": {
+    "酒液外觀": "混濁的深琥珀紅色",
+    "冰塊": "方冰塊",
+    "裝飾": "一塊帶皮鳳梨角"
+   },
+   "video": "https://www.youtube.com/watch?v=_aq8vPPBxiE",
+   "ibaOriginal": "45 ml Blackstrap Rum; 22.5 ml Campari; 45 ml Pineapple Juice; 15 ml Fresh Lime Juice; 15 ml Demerara Sugar Syrup"
+  },
+  {
+   "id": "paper-plane",
+   "nameEn": "Paper Plane",
+   "milestone": 30,
+   "row": {
+    "中文名": "紙飛機",
+    "搜尋別名 IDs／文字": null,
+    "主要基酒": "whiskey",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 2,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|herbal|oak-vanilla",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/paper-plane/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝橘珊瑚色紙飛機，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁占 25%，但有兩種甜味酒平衡，酸 3；苦甜酒與艾普羅合占一半，甜 3；兩者都帶溫和苦味，苦 2；只有 30 ml 是高濃度烈酒，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "波本、兩種義大利苦甜酒與檸檬汁四等份，比例很好記。",
+    "風味短介": "檸檬酸味與橙香在前，苦甜酒的草本味接著出現，波本收尾。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "波本威士忌",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "諾尼諾苦甜酒（Amaro Nonino）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "艾普羅（Aperol）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "略混濁的橘珊瑚色",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=8Mh7eE9aJgI",
+   "ibaOriginal": "30 ml Bourbon; 30 ml Amaro Nonino; 30 ml Aperol; 30 ml Fresh Lemon Juice"
+  },
+  {
+   "id": "spritz",
+   "nameEn": "Spritz",
+   "milestone": 30,
+   "row": {
+    "中文名": "斯普里茲",
+    "搜尋別名 IDs／文字": "艾普羅斯普里茲|Aperol Spritz|氣泡開胃酒",
+    "主要基酒": "wine|aperitif",
+    "酸 0–5": 1,
+    "甜 0–5": 3,
+    "苦 0–5": 2,
+    "酒感 0–5": 1,
+    "香氣 IDs": "citrus|herbal",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "aperitif",
+    "杯型 ID": "wine-glass",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "普羅賽克以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/spritz/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "葡萄酒杯中的亮橘色斯普里茲，有冰塊、氣泡和一片柳橙",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "酸味只來自氣泡酒，酸 1；艾普羅 60 ml 帶糖，甜 3；艾普羅的苦比金巴利溫和，苦 2；沒有使用烈酒，酒感 1。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "普羅賽克、艾普羅與少量蘇打水直接加冰調製，是餐前常見的開胃酒。",
+    "風味短介": "柳橙甜香明顯，苦味溫和，氣泡讓整體很輕。",
+    "技法 IDs": "build|stir",
+    "裝飾": "柳橙片",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 註明也有使用 Campari、Cynar 或 Select 的版本，本站採 Aperol 版。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "普羅賽克氣泡酒（Prosecco）",
+     90,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "艾普羅（Aperol）",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蘇打水",
+     null,
+     null,
+     "少量",
+     "false"
+    ]
+   ],
+   "steps": [
+    "在裝滿冰塊的葡萄酒杯中依序倒入所有材料。",
+    "輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的亮橘色，有氣泡",
+    "冰塊": "方冰塊",
+    "裝飾": "一片柳橙"
+   },
+   "video": "https://www.youtube.com/watch?v=CN-0_jiv2Bc",
+   "ibaOriginal": "90 ml Prosecco; 60 ml Aperol; Splash of Soda water"
+  },
+  {
+   "id": "bees-knees",
+   "nameEn": "Bee’s Knees",
+   "milestone": 30,
+   "row": {
+    "中文名": "蜂之膝",
+    "搜尋別名 IDs／文字": "蜜蜂膝蓋|Bees Knees|Bee's Knees",
+    "主要基酒": "gin",
+    "酸 0–5": 3,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|floral",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/bees-knees/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡蜂蜜金色蜂之膝，放有一小條檸檬皮",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 21%，酸 3；甜味來自 2 茶匙蜂蜜糖漿與柳橙汁，甜 2；無苦味材料，苦 0；琴酒 52.5 ml 經搖盪，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒、檸檬與柳橙汁，以蜂蜜取代一般糖漿。",
+    "風味短介": "檸檬與柳橙的果酸明亮，蜂蜜帶來柔和的花蜜香。",
+    "技法 IDs": "stir|shake|strain",
+    "裝飾": "檸檬皮或柳橙皮（可選）",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 花香指蜂蜜的花蜜香，是本站依材料的判斷。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "不甜琴酒（Dry Gin）",
+     52.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蜂蜜糖漿",
+     2,
+     "tsp",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮柳橙汁",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將蜂蜜糖漿與檸檬汁、柳橙汁攪拌到溶解。",
+    "加入琴酒，加冰搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡蜂蜜金色，略混濁",
+    "冰塊": "無",
+    "裝飾": "一小條檸檬皮"
+   },
+   "video": "https://www.youtube.com/watch?v=u7v_cI9gcy8",
+   "ibaOriginal": "52.5 ml Dry Gin; 2 teaspoons Honey Syrup; 22.5 ml Fresh Lemon Juice; 22.5 ml Fresh Orange Juice"
+  },
+  {
+   "id": "dark-n-stormy",
+   "nameEn": "Dark ‘N’ Stormy",
+   "milestone": 30,
+   "row": {
+    "中文名": "月黑風高",
+    "搜尋別名 IDs／文字": "黑色風暴|Dark n Stormy|Dark 'N' Stormy",
+    "主要基酒": "rum",
+    "酸 0–5": 1,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "spice|caramel",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "highball",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原。薑汁啤酒的原料因品牌而異，仍請以實際標籤為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/dark-n-stormy/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯中的月黑風高，深褐色蘭姆酒浮在淡金色薑汁啤酒上，有冰塊和萊姆角",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "配方沒有果汁，只有裝飾用的萊姆，酸 1；甜味來自薑汁啤酒，甜 3；無苦味材料，苦 0；蘭姆酒 60 ml 且浮在表面，入口酒味較明顯，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "深色蘭姆酒漂浮在薑汁啤酒上，形成深淺兩層。",
+    "風味短介": "深色蘭姆酒的焦糖香先到，接著是薑的辛香與氣泡。",
+    "技法 IDs": "build",
+    "裝飾": "萊姆角或萊姆片",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "插畫要看得出上深下淺的分層。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "高斯林蘭姆酒（Goslings Rum）",
+     60,
+     "ml",
+     "最後漂浮於表面",
+     "false"
+    ],
+    [
+     "薑汁啤酒（Ginger Beer）",
+     100,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "在裝滿冰塊的高球杯中倒入薑汁啤酒。",
+    "將蘭姆酒漂浮在表面。"
+   ],
+   "art": {
+    "酒液外觀": "下層淡金色帶氣泡，上層深褐色蘭姆酒",
+    "冰塊": "方冰塊",
+    "裝飾": "一塊萊姆角"
+   },
+   "video": "https://www.youtube.com/watch?v=Bys-Sa_ZiCM",
+   "ibaOriginal": "60 ml Goslings Rum; 100 ml Ginger Beer"
+  },
+  {
+   "id": "americano",
+   "nameEn": "Americano",
+   "milestone": 54,
+   "row": {
+    "中文名": "美國佬",
+    "搜尋別名 IDs／文字": "美式|阿美利卡諾",
+    "主要基酒": "aperitif",
+    "酸 0–5": 0,
+    "甜 0–5": 3,
+    "苦 0–5": 3,
+    "酒感 0–5": 2,
+    "香氣 IDs": "herbal|citrus",
+    "長短飲": "short",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "aperitif",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/americano/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的紅寶石色美國佬，有冰塊、半片柳橙和檸檬皮",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；兩種主要材料都帶糖，甜 3；金巴利占一半但有蘇打水稀釋，苦 3；沒有高濃度烈酒，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "金巴利與甜紅香艾酒等量，加入少量蘇打水，可看作沒有琴酒的 Negroni。",
+    "風味短介": "苦味與草本香仍在，但被蘇打水拉得比較輕，尾端帶柑橘。",
+    "技法 IDs": "build|stir",
+    "裝飾": "半片柳橙與檸檬皮",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "蘇打水只有少量，依本站規則列為短飲。和咖啡的「美式」同名，別名搜尋保留。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "金巴利苦酒（Campari）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "甜紅香艾酒",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蘇打水",
+     null,
+     null,
+     "少量",
+     "false"
+    ]
+   ],
+   "steps": [
+    "在裝滿冰塊的古典杯中直接倒入金巴利與香艾酒。",
+    "加入少量蘇打水，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透明的紅寶石色，有少量氣泡",
+    "冰塊": "方冰塊",
+    "裝飾": "半片柳橙與一小條檸檬皮"
+   },
+   "video": "https://www.youtube.com/watch?v=jICPm1fc72E",
+   "ibaOriginal": "30 ml Bitter Campari; 30 ml Sweet Red Vermouth; A splash of Soda Water"
+  },
+  {
+   "id": "boulevardier",
+   "nameEn": "Boulevardier",
+   "milestone": 54,
+   "row": {
+    "中文名": "花花公子",
+    "搜尋別名 IDs／文字": "布勒瓦迪耶",
+    "主要基酒": "whiskey",
+    "酸 0–5": 0,
+    "甜 0–5": 3,
+    "苦 0–5": 3,
+    "酒感 0–5": 4,
+    "香氣 IDs": "herbal|citrus|oak-vanilla",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "spirit-forward|aperitif",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/boulevardier/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝深紅琥珀色花花公子，放有一條柳橙皮",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；金巴利與甜香艾酒都帶糖，甜 3；金巴利約占 29%，略低於 Negroni，苦 3；全部為含酒精材料，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "把 Negroni 的琴酒換成威士忌，並提高基酒比例。",
+    "風味短介": "威士忌的木質香讓苦味變得圓潤，香艾酒的甜在後面延續。",
+    "技法 IDs": "stir|strain",
+    "裝飾": "柳橙皮；檸檬皮可選用",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "波本或裸麥威士忌",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "金巴利苦酒（Campari）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "甜紅香艾酒",
+     30,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料倒入裝有冰塊的調酒杯，充分攪拌。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "透明的深紅琥珀色",
+    "冰塊": "無",
+    "裝飾": "一條柳橙皮"
+   },
+   "video": "https://www.youtube.com/watch?v=tToFmEpsTsE",
+   "ibaOriginal": "45 ml Bourbon or Rye; 30 ml Bitter Campari; 30 ml Sweet Red Vermouth"
+  },
+  {
+   "id": "gin-fizz",
+   "nameEn": "Gin Fizz",
+   "milestone": 54,
+   "row": {
+    "中文名": "琴費士",
+    "搜尋別名 IDs／文字": "琴費茲",
+    "主要基酒": "gin",
+    "酸 0–5": 4,
+    "甜 0–5": 1,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "citrus",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "fizz-collins",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/gin-fizz/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯盛裝淡檸檬白色琴費士，有氣泡和一片檸檬，沒有冰塊",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁 30 ml 是糖漿的三倍，酸 4；糖漿只有 10 ml 又被酸味壓低，甜 1；無苦味材料，苦 0；琴酒 45 ml 加果汁與蘇打水，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒酸酒加上蘇打水的長飲，IBA 註明杯中不加冰塊。",
+    "風味短介": "檸檬酸味很直接，氣泡清爽，甜味只在邊緣。",
+    "技法 IDs": "shake",
+    "裝飾": "檸檬片；檸檬皮可選用",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 寫 thin tall Tumbler glass，本站用高球杯呈現。插畫不能畫冰塊。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     10,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蘇打水",
+     null,
+     null,
+     "少量",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將蘇打水以外的材料加冰搖盪。",
+    "倒入細長的平底高杯，加入少量蘇打水。",
+    "飲用時杯中不加冰塊。"
+   ],
+   "art": {
+    "酒液外觀": "淡檸檬白，略混濁，表面有少量細泡",
+    "冰塊": "無（杯中不放冰塊）",
+    "裝飾": "一片檸檬"
+   },
+   "video": "https://www.youtube.com/watch?v=ovziLbpas0E",
+   "ibaOriginal": "45 ml Gin; 30 ml Fresh Lemon Juice; 10 ml Simple Syrup; Splash of Soda Water"
+  },
+  {
+   "id": "last-word",
+   "nameEn": "Last Word",
+   "milestone": 54,
+   "row": {
+    "中文名": "臨別一語",
+    "搜尋別名 IDs／文字": "最後一句話|遺言",
+    "主要基酒": "gin",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 1,
+    "酒感 0–5": 4,
+    "香氣 IDs": "herbal|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/last-word/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡黃綠色臨別一語，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁占 25%，但兩種利口酒帶甜，酸 3；利口酒合占一半，甜 3；夏翠絲帶輕微草本苦韻，苦 1；除萊姆汁外都是含酒精材料，且夏翠絲濃度高，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒、綠色夏翠絲、櫻桃利口酒與萊姆汁四等份。",
+    "風味短介": "夏翠絲的草本香很濃，萊姆切開甜味，尾韻長而複雜。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "綠色夏翠絲（Green Chartreuse）",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "瑪拉斯奇諾櫻桃利口酒（Luxardo）",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯。",
+    "加冰搖盪，濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡黃綠色，略混濁",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=5mUFczY-csc",
+   "ibaOriginal": "22.5 ml Gin; 22.5 ml Green Chartreuse; 22.5 ml Maraschino Luxardo; 22.5 ml Fresh Lime Juice"
+  },
+  {
+   "id": "sazerac",
+   "nameEn": "Sazerac",
+   "milestone": 54,
+   "row": {
+    "中文名": "賽澤瑞克",
+    "搜尋別名 IDs／文字": "薩茲拉克",
+    "主要基酒": "brandy",
+    "酸 0–5": 0,
+    "甜 0–5": 2,
+    "苦 0–5": 1,
+    "酒感 0–5": 5,
+    "香氣 IDs": "herbal|spice",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "silky",
+    "家族 IDs": "spirit-forward",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/sazerac/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中約三分之一滿的紅琥珀色賽澤瑞克，放有一條檸檬皮，沒有冰塊",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；1 顆方糖，甜 2；苦精 2 dash，苦 1；沒有果汁或汽水稀釋，酒感 5。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "干邑白蘭地加方糖與苦精，杯子先用艾碧斯潤洗。IBA 註明後來也常改用裸麥威士忌。",
+    "風味短介": "茴香氣息先飄出來，接著是干邑的厚度與苦精的香料味。",
+    "技法 IDs": "stir|strain",
+    "裝飾": "檸檬皮",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "主基酒依 IBA 現行配方列干邑。IBA 備註：美國南北戰爭後干邑不易取得，才改用裸麥威士忌。杯中最後沒有冰塊。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "干邑白蘭地",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "艾碧斯（Absinthe）",
+     10,
+     "ml",
+     "潤杯用",
+     "false"
+    ],
+    [
+     "方糖",
+     null,
+     null,
+     "1 顆",
+     "false"
+    ],
+    [
+     "裴喬氏苦精（Peychaud’s）",
+     2,
+     "dash",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "以艾碧斯潤洗冰鎮過的古典杯，加入碎冰後放旁備用。",
+    "將其餘材料放入裝有冰塊的調酒杯攪拌。",
+    "倒掉古典杯中的冰塊與多餘艾碧斯，將酒液濾入杯中。"
+   ],
+   "art": {
+    "酒液外觀": "透明的紅琥珀色，液面較低",
+    "冰塊": "無",
+    "裝飾": "一條檸檬皮"
+   },
+   "video": "https://www.youtube.com/watch?v=YhX3pwiDyeU",
+   "ibaOriginal": "50 ml Cognac; 10 ml Absinthe; 1 Sugar Cube; 2 Dashes Peychaud's Bitters"
+  },
+  {
+   "id": "vieux-carre",
+   "nameEn": "Vieux Carré",
+   "milestone": 54,
+   "row": {
+    "中文名": "老廣場",
+    "搜尋別名 IDs／文字": "Vieux Carre|法國區",
+    "主要基酒": "whiskey|brandy",
+    "酸 0–5": 0,
+    "甜 0–5": 2,
+    "苦 0–5": 1,
+    "酒感 0–5": 4,
+    "香氣 IDs": "herbal|oak-vanilla|spice",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "silky",
+    "家族 IDs": "spirit-forward",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香艾酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/vieux-carre/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝深琥珀紅色老廣場，放有柳橙皮和一顆櫻桃",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；甜香艾酒占三成，加 1 吧匙班尼迪克汀，甜 2；苦精 2 dash，苦 1；兩種烈酒合計 60 ml，另有香艾酒，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "裸麥威士忌、干邑與甜香艾酒等量，再加草本利口酒與苦精。",
+    "風味短介": "層次豐富，木質、草本與香料輪流出現，甜味溫和。",
+    "技法 IDs": "stir|strain",
+    "裝飾": "柳橙皮、瑪拉斯奇諾櫻桃",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 兩種基酒等量，所以都列為主要基酒。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "裸麥威士忌",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "干邑白蘭地",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "甜香艾酒",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "班尼迪克汀（Bénédictine）",
+     1,
+     "barspoon",
+     null,
+     "false"
+    ],
+    [
+     "裴喬氏苦精（Peychaud’s）",
+     2,
+     "dash",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料倒入裝有冰塊的調酒杯，充分攪拌。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "透明的深琥珀紅色",
+    "冰塊": "無",
+    "裝飾": "一條柳橙皮與一顆櫻桃"
+   },
+   "video": "https://www.youtube.com/watch?v=xt0VCxOKims",
+   "ibaOriginal": "30 ml Rye; 30 ml Cognac; 30 ml Sweet Vermouth; 1 Bar Spoon Bénédictine; 2 Dashes Peychaud's Bitters"
+  },
+  {
+   "id": "white-lady",
+   "nameEn": "White Lady",
+   "milestone": 54,
+   "row": {
+    "中文名": "白色佳人",
+    "搜尋別名 IDs／文字": "白色淑女",
+    "主要基酒": "gin",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 4,
+    "香氣 IDs": "citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/white-lady/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝象牙白色白色佳人，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 22%，酸 3；橙皮酒占三分之一，比 Sidecar 高，甜 3；無苦味材料，苦 0；琴酒加橙皮酒接近八成，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒、橙皮酒與檸檬汁的酸酒，結構和 Sidecar 相近，基酒換成琴酒。",
+    "風味短介": "橙皮甜香明顯，檸檬讓它保持俐落，琴酒的草本味在後。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 IBA 配方沒有蛋白，插畫不畫泡沫。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     40,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "白橙皮酒（Triple Sec）",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     20,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡象牙白，略混濁",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=tpSNeD45HTY",
+   "ibaOriginal": "40 ml Gin; 30 ml Triple Sec; 20 ml Fresh Lemon Juice"
+  },
+  {
+   "id": "ramos-fizz",
+   "nameEn": "Ramos Fizz",
+   "milestone": 54,
+   "row": {
+    "中文名": "拉莫斯費士",
+    "搜尋別名 IDs／文字": "拉莫斯琴費士|Ramos Gin Fizz",
+    "主要基酒": "gin",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 1,
+    "香氣 IDs": "floral|citrus",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "creamy|foamy",
+    "家族 IDs": "fizz-collins",
+    "杯型 ID": "highball",
+    "已知含有 IDs": "dairy|egg",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含鮮奶油與蛋白。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/ramos-fizz/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯盛裝乳白色拉莫斯費士，厚白泡沫略高出杯口",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "兩種柑橘汁共 30 ml，但被鮮奶油與蘇打水緩和，酸 2；糖漿 30 ml，甜 3；無苦味材料，苦 0；琴酒 45 ml 分散在兩百多毫升酒液中，酒感 1。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒、鮮奶油、蛋白與橙花水長時間搖盪，泡沫綿密厚實。IBA 記載由 Henry Ramos 於 1888 年在紐奧良創作。",
+    "風味短介": "橙花香輕輕浮出，口感像奶昔，檸檬與萊姆讓甜味不膩。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "插畫要有高出杯口的白色泡沫，杯中不放冰塊。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "鮮奶油",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蛋白",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "橙花水",
+     3,
+     "dash",
+     null,
+     "false"
+    ],
+    [
+     "香草精",
+     2,
+     "drops",
+     null,
+     "false"
+    ],
+    [
+     "蘇打水",
+     null,
+     null,
+     "補滿",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將蘇打水以外的材料加冰搖盪 2 分鐘，雙重過濾到杯中。",
+    "倒回雪克杯，不加冰再搖盪 1 分鐘。",
+    "濾入高球杯，以蘇打水補滿。"
+   ],
+   "art": {
+    "酒液外觀": "不透明乳白色，上方有厚實白泡沫略高出杯口",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=2qt-8MLADkA",
+   "ibaOriginal": "45 ml Gin; 15 ml Fresh Lime Juice; 15 ml Fresh Lemon Juice; 30 ml Sugar Syrup; 60 ml Cream; 30 ml Egg White; 3 dashes Orange Flower Water; 2 drops Vanilla Extract; Soda Water to top"
+  },
+  {
+   "id": "caipirinha",
+   "nameEn": "Caipirinha",
+   "milestone": 54,
+   "row": {
+    "中文名": "卡琵莉亞",
+    "搜尋別名 IDs／文字": "卡琵莉尼亞|凱匹林納",
+    "主要基酒": "cachaca",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 4,
+    "香氣 IDs": "citrus|herbal",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/caipirinha/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的卡琵莉亞，碎裂冰塊之間有搗壓過的萊姆角",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "用上一整顆萊姆，但糖也多，酸 3；4 茶匙糖，甜 3；萊姆皮的苦很輕，苦 0；卡夏莎 60 ml 只靠冰塊稀釋，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "卡夏莎、整顆萊姆與糖直接在杯中搗壓完成。",
+    "風味短介": "萊姆連皮搗壓，酸味帶有皮油香，卡夏莎的青草味很鮮明。",
+    "技法 IDs": "muddle|build|stir",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 註明換成伏特加稱 Caipiroska、蘭姆酒稱 Caipirissima。草本指卡夏莎的青草香，是本站的判斷。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "卡夏莎（Cachaça）",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "萊姆",
+     null,
+     null,
+     "1 顆，切成小角",
+     "false"
+    ],
+    [
+     "白蔗糖",
+     4,
+     "tsp",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將萊姆與糖放入雙份古典杯，輕輕搗壓。",
+    "裝滿碎裂冰塊，倒入卡夏莎，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "近透明的淡綠白色",
+    "冰塊": "碎裂的小冰塊",
+    "裝飾": "無額外裝飾；杯中可見萊姆角"
+   },
+   "video": "https://www.youtube.com/watch?v=nil7VZJBoEU",
+   "ibaOriginal": "60 ml Cachaça; 1 Lime cut into small wedges; 4 Teaspoons White Cane Sugar"
+  },
+  {
+   "id": "cuba-libre",
+   "nameEn": "Cuba Libre",
+   "milestone": 54,
+   "row": {
+    "中文名": "自由古巴",
+    "搜尋別名 IDs／文字": "蘭姆可樂|Rum and Coke",
+    "主要基酒": "rum",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "caramel|citrus",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "highball",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/cuba-libre/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯中的可樂褐色自由古巴，有冰塊、氣泡和一塊萊姆角",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁 10 ml 加上可樂本身的酸，酸 2；可樂 120 ml 提供甜味，甜 3；無明顯苦味，苦 0；蘭姆酒 50 ml 配大量可樂，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "蘭姆酒、可樂與萊姆汁直接加冰，是最容易親手做的長飲之一。",
+    "風味短介": "可樂的焦糖甜味最明顯，萊姆讓它不膩，蘭姆酒感偏輕。",
+    "技法 IDs": "build",
+    "裝飾": "萊姆角",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": null,
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "白色蘭姆酒",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "可樂",
+     120,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     10,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "在裝滿冰塊的高球杯中直接倒入所有材料。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的可樂褐色，有氣泡",
+    "冰塊": "方冰塊",
+    "裝飾": "一塊萊姆角"
+   },
+   "video": "https://www.youtube.com/watch?v=oo49ybutqiQ",
+   "ibaOriginal": "50 ml White Rum; 120 ml Cola; 10 ml Fresh Lime Juice"
+  },
+  {
+   "id": "french-75",
+   "nameEn": "French 75",
+   "milestone": 54,
+   "row": {
+    "中文名": "法式 75",
+    "搜尋別名 IDs／文字": "法式75|法國75",
+    "主要基酒": "gin|wine",
+    "酸 0–5": 3,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "citrus",
+    "長短飲": "other",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "fizz-collins",
+    "杯型 ID": "flute",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香檳以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/french-75/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "笛形杯盛裝淡金色法式 75，有細小氣泡，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁 12.5%，加上香檳的酸，酸 3；糖漿 15 ml 與檸檬汁等量，甜 2；無苦味材料，苦 0；琴酒 30 ml 加香檳 60 ml，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒、檸檬與糖漿搖盪後，再以香檳補滿。",
+    "風味短介": "檸檬酸味配上細緻氣泡，入口輕快，琴酒香藏在後面。",
+    "技法 IDs": "shake|strain|stir",
+    "裝飾": "無",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "長短飲不易界定，列為其他。香檳占一半，所以葡萄酒也列為主要基酒。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "琴酒",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "香檳",
+     60,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將香檳以外的材料放入雪克杯，充分搖盪。",
+    "濾入香檳笛形杯。",
+    "以香檳補滿，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透明的淡金色，有細氣泡",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=lF9fAhkyATs",
+   "ibaOriginal": "30 ml Gin; 15 ml Fresh Lemon Juice; 15 ml Sugar Syrup; 60 ml Champagne"
+  },
+  {
+   "id": "irish-coffee",
+   "nameEn": "Irish Coffee",
+   "milestone": 54,
+   "row": {
+    "中文名": "愛爾蘭咖啡",
+    "搜尋別名 IDs／文字": null,
+    "主要基酒": "whiskey",
+    "酸 0–5": 0,
+    "甜 0–5": 1,
+    "苦 0–5": 3,
+    "酒感 0–5": 2,
+    "香氣 IDs": "coffee|oak-vanilla",
+    "長短飲": "other",
+    "氣泡": "still",
+    "口感 IDs": "creamy",
+    "家族 IDs": "coffee|dessert",
+    "杯型 ID": "irish-coffee",
+    "已知含有 IDs": "dairy",
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方含鮮奶油。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/irish-coffee/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "帶把玻璃咖啡杯中的愛爾蘭咖啡，深褐色咖啡上浮著一層白色鮮奶油",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "咖啡的微酸不計，酸 0；只有 1 茶匙糖，甜 1；黑咖啡為主體，苦味明顯但有奶油緩和，苦 3；威士忌 50 ml 加入 120 ml 咖啡，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "熱咖啡加愛爾蘭威士忌，上面浮一層冰鮮奶油，是少數的熱調酒。",
+    "風味短介": "先喝到冰涼奶油，再喝到熱咖啡的苦與威士忌的溫暖。",
+    "技法 IDs": "build|stir",
+    "裝飾": "無",
+    "主題選集 IDs": "coffee",
+    "複核備註（不輸出）": "熱飲，長短飲列為其他。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "愛爾蘭威士忌",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "熱咖啡",
+     120,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "冰鮮奶油",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖",
+     1,
+     "tsp",
+     "至少 1 茶匙，可改用糖漿",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將熱黑咖啡倒入預熱過的愛爾蘭咖啡杯。",
+    "加入威士忌與糖，攪拌到溶解。",
+    "將濃稠的冰鮮奶油沿湯匙背面慢慢倒入，讓它浮在咖啡表面。"
+   ],
+   "art": {
+    "酒液外觀": "下層深咖啡色，上層厚約一指的白色鮮奶油，界線清楚",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=MWLonPDIpTo",
+   "ibaOriginal": "50 ml Irish Whiskey; 120 ml Hot coffee; 50 ml Fresh cream (Chilled); 1 teaspoon Sugar"
+  },
+  {
+   "id": "black-russian",
+   "nameEn": "Black Russian",
+   "milestone": 54,
+   "row": {
+    "中文名": "黑色俄羅斯",
+    "搜尋別名 IDs／文字": "黑俄羅斯",
+    "主要基酒": "vodka",
+    "酸 0–5": 0,
+    "甜 0–5": 3,
+    "苦 0–5": 1,
+    "酒感 0–5": 4,
+    "香氣 IDs": "coffee",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "spirit-forward|coffee",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/black-russian/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的深咖啡色黑色俄羅斯，有冰塊，沒有裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；咖啡利口酒約占 29%，沒有酸味平衡，甜 3；咖啡利口酒帶輕微苦味，苦 1；全部為含酒精材料，但甜味會遮掩一部分，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "只有伏特加與咖啡利口酒，加冰直接攪拌。",
+    "風味短介": "咖啡甜香厚實，伏特加讓尾端乾淨，酒感明顯。",
+    "技法 IDs": "build|stir",
+    "裝飾": "無",
+    "主題選集 IDs": "coffee",
+    "複核備註（不輸出）": "IBA 步驟同時寫直接倒入與濾入古典杯，前後重複；本站整理成直接在杯中攪拌。加上漂浮鮮奶油就是 White Russian。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "伏特加",
+     50,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "咖啡利口酒",
+     20,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將材料倒入裝滿冰塊的古典杯，輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的深咖啡褐色",
+    "冰塊": "方冰塊",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=iOoBh4Qc6gs",
+   "ibaOriginal": "50 ml Vodka; 20 ml Coffee Liqueur"
+  },
+  {
+   "id": "long-island-iced-tea",
+   "nameEn": "Long Island Iced Tea",
+   "milestone": 54,
+   "row": {
+    "中文名": "長島冰茶",
+    "搜尋別名 IDs／文字": "長島",
+    "主要基酒": "vodka|tequila|rum|gin",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|caramel",
+    "長短飲": "long",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "highball",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/long-island-iced-tea/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯中的茶褐色長島冰茶，有冰塊和一片檸檬",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁 25 ml，被可樂與糖漿分散，酸 2；糖漿 30 ml 再加可樂，甜 3；無苦味材料，苦 0；五種含酒精材料共 75 ml，但被甜酸遮掩，感知酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "四種烈酒加橙酒、檸檬與可樂。名字有茶，配方裡沒有茶。",
+    "風味短介": "喝起來像檸檬可樂，甜酸味蓋過酒精，實際含酒量並不低。",
+    "技法 IDs": "build|stir",
+    "裝飾": "檸檬片（可選）",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "酒感是感知分數，不代表酒精量。四種烈酒等量，都列為主要基酒，所以在四種基酒的篩選裡都會出現。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "伏特加",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "龍舌蘭",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "白色蘭姆酒",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "琴酒",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "君度橙酒（Cointreau）",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "檸檬汁",
+     25,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "可樂",
+     null,
+     null,
+     "補滿",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料倒入裝滿冰塊的高球杯。",
+    "輕輕攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的淡茶褐色，有氣泡",
+    "冰塊": "方冰塊",
+    "裝飾": "一片檸檬"
+   },
+   "video": "https://www.youtube.com/watch?v=aND4ay7mQJ4",
+   "ibaOriginal": "15 ml Vodka; 15 ml Tequila; 15 ml White rum; 15 ml Gin; 15 ml Cointreau; 25 ml Lemon juice; 30 ml Simple syrup; Top with Cola"
+  },
+  {
+   "id": "mint-julep",
+   "nameEn": "Mint Julep",
+   "milestone": 54,
+   "row": {
+    "中文名": "薄荷茱莉普",
+    "搜尋別名 IDs／文字": "薄荷朱利普",
+    "主要基酒": "whiskey",
+    "酸 0–5": 0,
+    "甜 0–5": 1,
+    "苦 0–5": 0,
+    "酒感 0–5": 4,
+    "香氣 IDs": "herbal|oak-vanilla",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "spirit-forward",
+    "杯型 ID": "julep",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/mint-julep/",
+    "圖像類型": "glassware",
+    "圖像 alt": "結霜的銀色金屬杯盛裝薄荷茱莉普，杯口有碎裂冰塊和薄荷枝",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "無酸性材料，酸 0；糖粉只有 1 茶匙，甜 1；無苦味材料，苦 0；波本 60 ml 為主體，靠大量碎裂冰塊稀釋，酒感 4。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "波本威士忌與薄荷、少許糖，裝在結霜的金屬杯裡。",
+    "風味短介": "薄荷香最先出現，接著是波本的木質甜香，入口冰涼。",
+    "技法 IDs": "muddle|build|stir",
+    "裝飾": "薄荷枝",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": null,
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "波本威士忌",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮薄荷枝",
+     4,
+     "sprig",
+     null,
+     "false"
+    ],
+    [
+     "糖粉",
+     1,
+     "tsp",
+     null,
+     "false"
+    ],
+    [
+     "清水",
+     2,
+     "tsp",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "在不鏽鋼茱莉普杯中，將薄荷、糖與水輕輕搗壓。",
+    "裝滿碎裂冰塊，倒入波本，充分攪拌到杯壁結霜。"
+   ],
+   "art": {
+    "酒液外觀": "杯身不透明，看不到酒液",
+    "冰塊": "杯口堆起碎裂小冰塊",
+    "裝飾": "一大束薄荷枝"
+   },
+   "video": "https://www.youtube.com/watch?v=w9p3sedBLYk",
+   "ibaOriginal": "60 ml Bourbon Whiskey; 4 fresh Mint sprigs; 1 tsp Powdered Sugar; 2 tsp Water"
+  },
+  {
+   "id": "tequila-sunrise",
+   "nameEn": "Tequila Sunrise",
+   "milestone": 54,
+   "row": {
+    "中文名": "龍舌蘭日出",
+    "搜尋別名 IDs／文字": "特吉拉日出",
+    "主要基酒": "tequila",
+    "酸 0–5": 1,
+    "甜 0–5": 4,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "citrus|berry",
+    "長短飲": "long",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "tropical",
+    "杯型 ID": "highball",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+    "圖像類型": "glassware",
+    "圖像 alt": "高球杯中的龍舌蘭日出，由上方橙黃漸層到底部紅色，有冰塊和半片柳橙",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "酸味只來自柳橙汁，酸 1；柳橙汁 90 ml 加紅石榴糖漿，甜 4；無苦味材料，苦 0；龍舌蘭 45 ml 被果汁分散，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "柳橙汁與沉在杯底的紅石榴糖漿形成漸層，名字就來自這個顏色。",
+    "風味短介": "柳橙果甜明顯，越往杯底越甜，龍舌蘭只在後段出現。",
+    "技法 IDs": "build",
+    "裝飾": "半片柳橙或柳橙皮",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "莓果指紅石榴糖漿的紅色果香，是本站的歸類。插畫要看得出下紅上橙的漸層。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "龍舌蘭",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮柳橙汁",
+     90,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "紅石榴糖漿（Grenadine）",
+     15,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "在裝滿冰塊的高球杯中直接倒入龍舌蘭與柳橙汁。",
+    "加入紅石榴糖漿形成漸層，不要攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "上方橙黃、下方紅色的漸層",
+    "冰塊": "方冰塊",
+    "裝飾": "半片柳橙"
+   },
+   "video": "https://www.youtube.com/watch?v=rZr5O1_fMoM",
+   "ibaOriginal": "45 ml Tequila; 90 ml Fresh Orange Juice; 15 ml Grenadine Syrup"
+  },
+  {
+   "id": "new-york-sour",
+   "nameEn": "New York Sour",
+   "milestone": 54,
+   "row": {
+    "中文名": "紐約酸酒",
+    "搜尋別名 IDs／文字": "紐約沙瓦",
+    "主要基酒": "whiskey",
+    "酸 0–5": 4,
+    "甜 0–5": 3,
+    "苦 0–5": 1,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|oak-vanilla|berry",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": "egg",
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "配方含蛋白。紅酒的亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/new-york-sour/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的紐約酸酒，淡金色酒液上浮著一層紅酒，有冰塊、檸檬皮和一顆櫻桃",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 23%，比糖漿多，酸 4；糖漿 22.5 ml，甜 3；紅酒帶輕微澀感，苦 1；威士忌 60 ml 經搖盪，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "威士忌酸酒上面再漂浮一層紅酒，顏色分成兩層。",
+    "風味短介": "紅酒的果香與微澀先到，接著是威士忌酸酒的酸甜。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "檸檬皮或柳橙皮、櫻桃",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 步驟寫將所有材料放入雪克杯，但接著寫把紅酒漂浮在表面；本站寫成紅酒不進雪克杯。插畫採檸檬皮版本。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "裸麥或波本威士忌",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "蛋白",
+     null,
+     "drops",
+     "數滴",
+     "false"
+    ],
+    [
+     "紅酒（Shiraz 或 Malbec）",
+     15,
+     "ml",
+     "最後漂浮於表面",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將紅酒以外的材料放入雪克杯，加冰用力搖盪。",
+    "濾入裝滿冰塊、冰鎮過的古典杯。",
+    "將紅酒漂浮在表面。"
+   ],
+   "art": {
+    "酒液外觀": "下層淡金色，上層深紅色紅酒",
+    "冰塊": "方冰塊",
+    "裝飾": "一條檸檬皮與一顆櫻桃"
+   },
+   "video": "https://www.youtube.com/watch?v=JdQXePtlyk0",
+   "ibaOriginal": "60 ml Rye Whiskey or Bourbon; 22.5 ml Simple syrup; 30 ml Fresh lemon juice; Few Drops of Egg White; 15 ml Red wine (Shiraz or Malbech)"
+  },
+  {
+   "id": "naked-and-famous",
+   "nameEn": "Naked and Famous",
+   "milestone": 54,
+   "row": {
+    "中文名": "赤裸名流",
+    "搜尋別名 IDs／文字": "裸露與名氣",
+    "主要基酒": "mezcal",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 2,
+    "酒感 0–5": 3,
+    "香氣 IDs": "smoky|herbal|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/naked-and-famous/",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡橘粉色赤裸名流，沒有冰塊與裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁占 25%，但有兩種帶甜的酒平衡，酸 3；黃色夏翠絲與艾普羅合占一半，甜 3；艾普羅與草本酒都帶溫和苦味，苦 2；四種材料等量，烈酒只占四分之一，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "梅斯卡爾、黃色夏翠絲、艾普羅與萊姆汁四等份。",
+    "風味短介": "煙燻味先到，萊姆與橙香把它拉亮，草本甜味收尾。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "無",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 中文名是本站暫譯。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "梅斯卡爾",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "黃色夏翠絲（Yellow Chartreuse）",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "艾普羅（Aperol）",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡橘粉色，略混濁",
+    "冰塊": "無",
+    "裝飾": "無"
+   },
+   "video": "https://www.youtube.com/watch?v=9MoiuEUlp7o",
+   "ibaOriginal": "22.5 ml Mezcal; 22.5 ml Yellow Chartreuse; 22.5 ml Aperol; 22.5 ml Fresh Lime Juice"
+  },
+  {
+   "id": "old-cuban",
+   "nameEn": "Old Cuban",
+   "milestone": 54,
+   "row": {
+    "中文名": "老古巴人",
+    "搜尋別名 IDs／文字": "老古巴",
+    "主要基酒": "rum",
+    "酸 0–5": 3,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "herbal|citrus|spice",
+    "長短飲": "other",
+    "氣泡": "sparkling",
+    "口感 IDs": "light",
+    "家族 IDs": "fizz-collins",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "香檳與普羅賽克以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/old-cuban/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡琥珀金色老古巴人，有細氣泡和一枝薄荷",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁約占 14%，加上氣泡酒的酸，酸 3；糖漿 30 ml，甜 3；苦精只有 2 dash 且被糖蓋過，苦 0；蘭姆酒 45 ml 加氣泡酒補滿，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "陳年蘭姆酒、薄荷與萊姆，再以氣泡酒補滿，風味接近用香檳做的 Mojito。",
+    "風味短介": "薄荷與萊姆清新，陳年蘭姆酒帶來厚度，氣泡讓尾端輕盈。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "薄荷枝",
+    "主題選集 IDs": "sparkling",
+    "複核備註（不輸出）": "IBA 寫 elegant cocktail glass，淺口高腳杯是本站呈現選擇。長短飲不易界定，列為其他。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "薄荷葉",
+     null,
+     null,
+     "6–8 片",
+     "false"
+    ],
+    [
+     "陳年蘭姆酒",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     22.5,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "安格仕苦精（Angostura）",
+     2,
+     "dash",
+     null,
+     "false"
+    ],
+    [
+     "不甜香檳或普羅賽克",
+     60,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將氣泡酒以外的材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。",
+    "以氣泡酒補滿。"
+   ],
+   "art": {
+    "酒液外觀": "透亮的淡琥珀金色，有細氣泡",
+    "冰塊": "無",
+    "裝飾": "一枝薄荷"
+   },
+   "video": "https://www.youtube.com/watch?v=lsamLijmRwg",
+   "ibaOriginal": "6/8 pcs Mint Leaves; 45 ml Aged Rum; 22.5 ml Fresh Lime Juice; 30 ml Simple Syrup; 2 Dashes Angostura Bitters; 60 ml Brut Champagne or Prosecco"
+  },
+  {
+   "id": "tommys-margarita",
+   "nameEn": "Tommy’s Margarita",
+   "milestone": 54,
+   "row": {
+    "中文名": "湯米瑪格麗特",
+    "搜尋別名 IDs／文字": "Tommys Margarita|Tommy's Margarita",
+    "主要基酒": "tequila",
+    "酸 0–5": 3,
+    "甜 0–5": 4,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/tommys-margarita/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的淡黃綠色湯米瑪格麗特，有冰塊和一片萊姆",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁占 25%，但甜味也高，酸 3；龍舌蘭蜜與萊姆汁等量，含糖量高於一般糖漿，甜 4；無苦味材料，苦 0；龍舌蘭占一半，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "把 Margarita 的橙皮酒換成龍舌蘭蜜，材料更單純。",
+    "風味短介": "萊姆酸味配上圓潤的蜜甜，龍舌蘭的植物香更清楚。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "萊姆片",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 沒有列鹽口，插畫不畫鹽口。龍舌蘭蜜 30 ml 是 IBA 頁面的數字，比常見配方甜。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "100% 龍舌蘭製龍舌蘭酒",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "龍舌蘭蜜（Agave Nectar）",
+     30,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入裝滿冰塊、冰鎮過的古典杯。"
+   ],
+   "art": {
+    "酒液外觀": "淡黃綠色，略混濁",
+    "冰塊": "方冰塊",
+    "裝飾": "一片萊姆"
+   },
+   "video": "https://www.youtube.com/watch?v=-O_6Ae89RWU",
+   "ibaOriginal": "60 ml Tequila 100% agave; 30 ml Fresh Lime Juice; 30 ml Agave Nectar"
+  },
+  {
+   "id": "french-martini",
+   "nameEn": "French Martini",
+   "milestone": 54,
+   "row": {
+    "中文名": "法式馬丁尼",
+    "搜尋別名 IDs／文字": null,
+    "主要基酒": "vodka",
+    "酸 0–5": 1,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "berry|tropical",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "foamy",
+    "家族 IDs": null,
+    "杯型 ID": "cocktail",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/french-martini/",
+    "圖像類型": "glassware",
+    "圖像 alt": "V 形馬丁尼杯盛裝莓粉色法式馬丁尼，表面有薄泡沫，沒有裝飾",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "酸味只來自鳳梨汁，酸 1；覆盆子利口酒與鳳梨汁都帶甜，甜 3；無苦味材料，苦 0；伏特加占六成，但果甜會遮掩，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "伏特加、覆盆子利口酒與鳳梨汁搖盪而成，名字有馬丁尼但屬於果味酒款。",
+    "風味短介": "覆盆子與鳳梨果香甜潤，搖盪後表面有一層細泡沫。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "在酒面擠出檸檬皮油",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，本站用馬丁尼杯呈現。不屬於字典裡的任何家族，家族留空。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "伏特加",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "覆盆子利口酒",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮鳳梨汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪。",
+    "濾入冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "柔和的莓紅粉色，表面有薄細泡沫",
+    "冰塊": "無",
+    "裝飾": "無（檸檬皮只擠油，不放入杯中）"
+   },
+   "video": "https://www.youtube.com/watch?v=E1q3w_56jKs",
+   "ibaOriginal": "45 ml Vodka; 15 ml Raspberry Liqueur; 15 ml Fresh Pineapple Juice"
+  },
+  {
+   "id": "canchanchara",
+   "nameEn": "Canchanchara",
+   "milestone": 54,
+   "row": {
+    "中文名": "坎恰恰拉",
+    "搜尋別名 IDs／文字": "Canchánchara",
+    "主要基酒": "rum",
+    "酸 0–5": 2,
+    "甜 0–5": 3,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "citrus|floral",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "rounded",
+    "家族 IDs": "sour",
+    "杯型 ID": "old-fashioned",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": null,
+    "過敏原備註": "配方未明示表列過敏原，仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/canchanchara/",
+    "圖像類型": "glassware",
+    "圖像 alt": "古典杯中的淡蜂蜜黃色坎恰恰拉，有碎裂冰塊和一塊萊姆角",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "萊姆汁約占 11%，酸 2；生蜂蜜 15 ml，甜 3；無苦味材料，苦 0；烈酒 60 ml 加 50 ml 水稀釋，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "古巴蔗糖烈酒加蜂蜜、萊姆與水，直接在杯中攪拌。",
+    "風味短介": "蜂蜜香氣溫和，萊姆提供清爽的酸，蔗糖烈酒的味道直接。",
+    "技法 IDs": "build|stir",
+    "裝飾": "萊姆角",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 材料寫 Cuban Aguardiente，步驟又稱 rum，所以基酒歸在蘭姆酒。IBA 未指定杯型，古典杯是本站呈現選擇。中文名是本站暫譯。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "古巴蔗糖烈酒（Cuban Aguardiente）",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮萊姆汁",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "生蜂蜜",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "清水",
+     50,
+     "ml",
+     null,
+     "false"
+    ]
+   ],
+   "steps": [
+    "將蜂蜜、水與萊姆汁混合，抹在杯底與杯壁。",
+    "加入碎裂冰塊，再倒入烈酒。",
+    "由下往上用力攪拌。"
+   ],
+   "art": {
+    "酒液外觀": "淡蜂蜜黃色，略混濁",
+    "冰塊": "碎裂的小冰塊",
+    "裝飾": "一塊萊姆角"
+   },
+   "video": "https://www.youtube.com/watch?v=pK0MRwpLC94",
+   "ibaOriginal": "60 ml Cuban Aguardiente; 15 ml Fresh Lime Juice; 15 ml Raw Honey; 50 ml Water"
+  },
+  {
+   "id": "sherry-cobbler",
+   "nameEn": "Sherry Cobbler",
+   "milestone": 54,
+   "row": {
+    "中文名": "雪莉酷伯樂",
+    "搜尋別名 IDs／文字": "雪莉可布樂",
+    "主要基酒": "wine",
+    "酸 0–5": 1,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 2,
+    "香氣 IDs": "nutty|citrus|berry",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "aperitif",
+    "杯型 ID": "julep",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "sulfites",
+    "過敏原備註": "雪莉酒以葡萄酒為基底，亞硫酸鹽是否達標示門檻需看實際品牌。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/sherry-cobbler/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "銀色金屬杯盛裝雪莉酷伯樂，碎冰上有莓果、柳橙片、檸檬片和吸管",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "酸味只來自搖盪時的柳橙與檸檬片，酸 1；糖 1 茶匙，甜 2；無苦味材料，苦 0；基底是雪莉酒而非烈酒，酒感 2。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "以兩種雪莉酒為基底，不用烈酒，加上水果與碎冰。",
+    "風味短介": "雪莉酒的堅果香明顯，柑橘與莓果讓口感清爽，酒感不高。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "新鮮莓果、柳橙與檸檬各四分之一片",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "兩種雪莉酒都偏不甜。插畫需畫碎冰與水果，酒液看不到。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "阿蒙提亞多雪莉酒（Amontillado）",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "帕羅科塔多雪莉酒（Palo Cortado）",
+     45,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "特細砂糖",
+     1,
+     "tsp",
+     "也可用一般砂糖",
+     "false"
+    ],
+    [
+     "柳橙圓片",
+     null,
+     null,
+     "半片",
+     "false"
+    ],
+    [
+     "檸檬圓片",
+     null,
+     null,
+     "半片",
+     "false"
+    ]
+   ],
+   "steps": [
+    "將雪莉酒、糖、柳橙片與檸檬片加冰搖盪。",
+    "濾入裝滿碎冰的茱莉普杯，附吸管飲用。"
+   ],
+   "art": {
+    "酒液外觀": "杯身不透明，看不到酒液",
+    "冰塊": "杯口堆起碎冰",
+    "裝飾": "幾顆莓果、四分之一片柳橙與四分之一片檸檬、一根吸管"
+   },
+   "video": "https://www.youtube.com/watch?v=yfKDXsfmWlU",
+   "ibaOriginal": "45 ml Amontillado Sherry; 45 ml Palo Cortado; 1 tsp superfine (or granulated) sugar; 1/2 orange wheel; 1/2 lemon wheel"
+  },
+  {
+   "id": "south-side",
+   "nameEn": "South Side",
+   "milestone": 54,
+   "row": {
+    "中文名": "南區",
+    "搜尋別名 IDs／文字": "南方|Southside",
+    "主要基酒": "gin",
+    "酸 0–5": 4,
+    "甜 0–5": 2,
+    "苦 0–5": 0,
+    "酒感 0–5": 3,
+    "香氣 IDs": "herbal|citrus",
+    "長短飲": "short",
+    "氣泡": "still",
+    "口感 IDs": "light",
+    "家族 IDs": "sour",
+    "杯型 ID": "coupe",
+    "已知含有 IDs": null,
+    "選用／需確認 IDs": "egg",
+    "過敏原備註": "蛋白為選用材料，採用時才含蛋。其他材料仍請以實際原料標籤及製作環境為準。",
+    "過敏原來源 URL": "https://iba-world.com/iba-cocktail/south-side/|https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622859",
+    "圖像類型": "glassware",
+    "圖像 alt": "淺口高腳杯盛裝淡黃綠色南區，放有一枝薄荷",
+    "配方核對日期": "2026-12-19",
+    "四軸評分依據": "檸檬汁約占 29%，是糖漿的兩倍，酸 4；糖漿 15 ml，甜 2；無苦味材料，苦 0；琴酒 60 ml 經搖盪，酒感 3。",
+    "評分方式": "recipe-estimate",
+    "酒款簡介": "琴酒酸酒加入薄荷葉一起搖盪，像不加蘇打水的琴酒版 Mojito。",
+    "風味短介": "檸檬酸味突出，薄荷清涼，琴酒的草本香和它很合。",
+    "技法 IDs": "shake|strain",
+    "裝飾": "薄荷枝",
+    "主題選集 IDs": null,
+    "複核備註（不輸出）": "IBA 只寫冰鎮雞尾酒杯，淺口高腳杯是本站呈現選擇。 中文名是本站暫譯。插畫採不加蛋白的版本。",
+    "配方校對": "待複核",
+    "風味校準": "待複核",
+    "短介校對": "待複核",
+    "過敏原審核": "待複核"
+   },
+   "ingredients": [
+    [
+     "倫敦不甜琴酒",
+     60,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "新鮮檸檬汁",
+     30,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "糖漿",
+     15,
+     "ml",
+     null,
+     "false"
+    ],
+    [
+     "薄荷葉",
+     null,
+     null,
+     "5–6 片",
+     "false"
+    ],
+    [
+     "蛋白",
+     null,
+     "drops",
+     "數滴",
+     "true"
+    ]
+   ],
+   "steps": [
+    "將所有材料放入雪克杯，加冰充分搖盪；若加蛋白，搖得更用力。",
+    "雙重過濾到冰鎮過的雞尾酒杯。"
+   ],
+   "art": {
+    "酒液外觀": "極淡的黃綠色，略混濁",
+    "冰塊": "無",
+    "裝飾": "一枝薄荷"
+   },
+   "video": "https://www.youtube.com/watch?v=7fJLXevYNq0",
+   "ibaOriginal": "60 ml London dry Gin; 30 ml Fresh Lemon Juice; 15 ml Simple syrup; 5/6 Mint leaves; Few drops Egg white (Optional)"
+  }
+ ]
+}

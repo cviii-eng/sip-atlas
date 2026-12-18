@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="#B9A48C"/></pattern>
+  </defs>
+  <rect width="800" height="1000" fill="#FCF4E8"/>
+  <ellipse cx="510" cy="832" rx="200" ry="17" fill="url(#dots)" opacity=".65"/>
+  <g fill="none" stroke="#8A7466" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M262 740Q276 780 300 806Q400 836 500 806Q524 780 538 740Q400 782 262 740z" fill="#E9E3DA" stroke="none" opacity=".75"/>
+    <ellipse cx="400" cy="430" rx="160" ry="32" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M240 430C206 560 226 742 300 806Q400 838 500 806C574 742 594 560 560 430" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M568 500C690 478 700 690 560 716" stroke-dasharray="150 9 70 7 210 8"/>
+    <path d="M574 540C644 526 648 660 566 678" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+    <path d="M256 520C246 600 262 690 296 750" stroke="#B9A899" stroke-width="3" stroke-dasharray="60 14 110 12"/>
+  </g>
+</svg>

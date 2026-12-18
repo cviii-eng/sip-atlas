@@ -5,7 +5,9 @@ import { getFavorites, onFavoritesChange, restoreFavorite, toggleFavorite } from
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const HEART = "M12 20.2C5.6 15.6 3 12.4 3 8.9 3 6.2 5 4.3 7.5 4.3c1.9 0 3.5 1 4.5 2.8 1-1.8 2.6-2.8 4.5-2.8C19 4.3 21 6.2 21 8.9c0 3.5-2.6 6.7-9 11.3Z";
-const GLASS_SVGS = new Set(["cocktail", "coupe", "highball", "hurricane", "old-fashioned"]);
+const GLASS_SVGS = new Set([
+  "cocktail", "coupe", "flute", "highball", "hurricane", "irish-coffee", "julep", "mule-mug", "old-fashioned", "wine-glass",
+]);
 const IMAGE_PATH = /^images\/[a-z0-9/_.-]+\.(webp|svg|png|jpg)$/;
 
 export function el(tag, attrs = {}, children = []) {

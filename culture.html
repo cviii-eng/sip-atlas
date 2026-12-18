@@ -66,7 +66,14 @@
                   <div id="video-info" class="video-info" aria-live="polite"></div>
                 </div>
                 <div class="col-lg-4">
-                  <div id="playlist" class="list-group video-list" role="group" aria-label="播放清單"></div>
+                  <div id="video-categories" class="btn-group video-categories" role="group" aria-label="IBA 分類"></div>
+                  <button type="button" id="playlist-toggle" class="btn btn-outline-primary video-toggle d-lg-none collapsed" data-bs-toggle="collapse" data-bs-target="#playlist-panel" aria-controls="playlist-panel" aria-expanded="false">
+                    <span id="playlist-toggle-text"></span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  <div id="playlist-panel" class="collapse d-lg-block video-panel">
+                    <div id="playlist" class="list-group video-list" role="group" aria-label="播放清單"></div>
+                  </div>
                 </div>
               </div>
             </div>

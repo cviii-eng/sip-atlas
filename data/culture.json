@@ -72,6 +72,252 @@
       "youtubeId": "crswfLbasVE",
       "ibaUrl": "https://iba-world.com/iba-cocktail/penicillin/",
       "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "manhattan",
+      "youtubeId": "pXI_OeayD2w",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/manhattan/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "old-fashioned",
+      "youtubeId": "HVb0H2jd-8M",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/old-fashioned/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "clover-club",
+      "youtubeId": "oo9R082EgGs",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/clover-club/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "aviation",
+      "youtubeId": "FfV4Ll7oNHE",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/aviation/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "sidecar",
+      "youtubeId": "9HvcVECK2YY",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/sidecar/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "alexander",
+      "youtubeId": "pr5-AGgOozU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/alexander/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "cosmopolitan",
+      "youtubeId": "dKaPC677-iU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/cosmopolitan/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "mai-tai",
+      "youtubeId": "TRv82F2rQlY",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/mai-tai/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "moscow-mule",
+      "youtubeId": "mCD3QBnDTHg",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/moscow-mule/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "pisco-sour",
+      "youtubeId": "fZXODSVdRd0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/pisco-sour/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "bellini",
+      "youtubeId": "yIkvSw59V_E",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/bellini/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "grasshopper",
+      "youtubeId": "7Hfq2PxVOD0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/grasshopper/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "jungle-bird",
+      "youtubeId": "_aq8vPPBxiE",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/jungle-bird/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "paper-plane",
+      "youtubeId": "8Mh7eE9aJgI",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/paper-plane/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "spritz",
+      "youtubeId": "CN-0_jiv2Bc",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/spritz/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "bees-knees",
+      "youtubeId": "u7v_cI9gcy8",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/bees-knees/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "dark-n-stormy",
+      "youtubeId": "Bys-Sa_ZiCM",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/dark-n-stormy/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "americano",
+      "youtubeId": "jICPm1fc72E",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/americano/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "boulevardier",
+      "youtubeId": "tToFmEpsTsE",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/boulevardier/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "gin-fizz",
+      "youtubeId": "ovziLbpas0E",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/gin-fizz/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "last-word",
+      "youtubeId": "5mUFczY-csc",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/last-word/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "sazerac",
+      "youtubeId": "YhX3pwiDyeU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/sazerac/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "vieux-carre",
+      "youtubeId": "xt0VCxOKims",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/vieux-carre/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "white-lady",
+      "youtubeId": "tpSNeD45HTY",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/white-lady/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "ramos-fizz",
+      "youtubeId": "2qt-8MLADkA",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/ramos-fizz/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "caipirinha",
+      "youtubeId": "nil7VZJBoEU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/caipirinha/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "cuba-libre",
+      "youtubeId": "oo49ybutqiQ",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/cuba-libre/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "french-75",
+      "youtubeId": "lF9fAhkyATs",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/french-75/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "irish-coffee",
+      "youtubeId": "MWLonPDIpTo",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/irish-coffee/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "black-russian",
+      "youtubeId": "iOoBh4Qc6gs",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/black-russian/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "long-island-iced-tea",
+      "youtubeId": "aND4ay7mQJ4",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/long-island-iced-tea/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "mint-julep",
+      "youtubeId": "w9p3sedBLYk",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/mint-julep/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "tequila-sunrise",
+      "youtubeId": "rZr5O1_fMoM",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "new-york-sour",
+      "youtubeId": "JdQXePtlyk0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/new-york-sour/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "naked-and-famous",
+      "youtubeId": "9MoiuEUlp7o",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/naked-and-famous/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "old-cuban",
+      "youtubeId": "lsamLijmRwg",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/old-cuban/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "tommys-margarita",
+      "youtubeId": "-O_6Ae89RWU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/tommys-margarita/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "french-martini",
+      "youtubeId": "E1q3w_56jKs",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/french-martini/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "canchanchara",
+      "youtubeId": "pK0MRwpLC94",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/canchanchara/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "sherry-cobbler",
+      "youtubeId": "yfKDXsfmWlU",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/sherry-cobbler/",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "cocktailId": "south-side",
+      "youtubeId": "7fJLXevYNq0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/south-side/",
+      "checkedAt": "2026-12-19"
     }
   ],
   "origins": [

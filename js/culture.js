@@ -3,12 +3,14 @@ import { cocktailImage, cocktailUrl, el, errorAlert, icon } from "./cards.js";
 
 const ui = Object.fromEntries([
   ["status", "culture-status"], ["content", "culture-content"], ["player", "player"], ["info", "video-info"],
-  ["playlist", "playlist"], ["mapStatus", "map-status"], ["map", "map"], ["origins", "origin-list"],
+  ["categories", "video-categories"], ["toggle", "playlist-toggle"], ["toggleText", "playlist-toggle-text"],
+  ["panel", "playlist-panel"], ["playlist", "playlist"], ["mapStatus", "map-status"], ["map", "map"], ["origins", "origin-list"],
   ["sources", "origin-sources"], ["videoTab", "tab-videos"], ["mapTab", "tab-origins"],
 ].map(([key, id]) => [key, document.getElementById(id)]));
 
 let data;
 let origins = [];
+let videos = [];
 let current = null;
 let map = null;
 
@@ -50,26 +52,67 @@ function selectVideo(video) {
       href: `https://www.youtube.com/watch?v=${encodeURIComponent(video.youtubeId)}`, text: "在 YouTube 觀看",
     }),
   );
-  for (const item of ui.playlist.children) {
-    const active = item.dataset.id === video.cocktail.id;
-    item.classList.toggle("active", active);
-    item.setAttribute("aria-pressed", String(active));
+  markCurrent();
+}
+
+function setPressed(button, pressed) {
+  button.classList.toggle("active", pressed);
+  button.setAttribute("aria-pressed", String(pressed));
+}
+
+function markCurrent() {
+  for (const item of ui.playlist.children) setPressed(item, item.dataset.id === current?.cocktail.id);
+}
+
+const isMobileList = () => getComputedStyle(ui.toggle).display !== "none";
+const listPanel = () => window.bootstrap.Collapse.getOrCreateInstance(ui.panel, { toggle: false });
+
+// 清單收合後原本的按鈕會消失，所以把焦點移到播放鍵。
+function returnToPlayer() {
+  if (isMobileList()) {
+    ui.panel.addEventListener("hidden.bs.collapse", () => {
+      ui.player.querySelector("button")?.focus({ preventScroll: true });
+      ui.player.scrollIntoView({ block: "nearest" });
+    }, { once: true });
+    listPanel().hide();
+  } else {
+    ui.player.scrollIntoView({ block: "nearest" });
   }
 }
 
-function renderVideos(videos) {
-  ui.playlist.replaceChildren(...videos.map((video) => {
+function showCategory(category) {
+  const listed = videos.filter(({ cocktail }) => cocktail.ibaCategory === category.id);
+  for (const button of ui.categories.children) setPressed(button, button.dataset.id === category.id);
+  ui.toggleText.textContent = `${category.labelZh}清單（${listed.length} 款）`;
+  ui.playlist.replaceChildren(...listed.map((video) => {
     const item = el("button", { type: "button", className: "list-group-item list-group-item-action", "data-id": video.cocktail.id }, [
       el("span", { className: "cocktail-name-en", lang: "en", text: video.cocktail.nameEn }),
       el("span", { className: "cocktail-name-zh", text: video.cocktail.nameZh }),
     ]);
     item.addEventListener("click", () => {
       selectVideo(video);
-      ui.player.scrollIntoView({ block: "nearest" });
+      returnToPlayer();
     });
     return item;
   }));
-  if (videos.length > 0) selectVideo(videos[0]);
+  markCurrent();
+  ui.playlist.scrollTop = ui.playlist.querySelector(".active")?.offsetTop ?? 0;
+}
+
+function renderVideos() {
+  if (videos.length === 0) return;
+  ui.categories.replaceChildren(...data.taxonomy.categories
+    .filter(({ id }) => videos.some(({ cocktail }) => cocktail.ibaCategory === id))
+    .map((category) => {
+      const button = el("button", { type: "button", className: "btn btn-outline-primary", "data-id": category.id, text: category.labelZh });
+      button.addEventListener("click", () => {
+        showCategory(category);
+        if (isMobileList()) listPanel().show();
+      });
+      return button;
+    }));
+  selectVideo(videos[0]);
+  showCategory(data.taxonomy.categories.find(({ id }) => id === current.cocktail.ibaCategory));
 }
 
 // ---------- 起源地圖 ----------
@@ -153,7 +196,8 @@ async function start(retry = false) {
       .map((entry) => ({ ...entry, cocktail: data.byId.get(entry.cocktailId) }))
       .filter(({ cocktail }) => cocktail);
     origins = withCocktail(culture.origins);
-    renderVideos(withCocktail(culture.videos));
+    videos = withCocktail(culture.videos);
+    renderVideos();
     renderOrigins();
   } catch {
     ui.status.replaceChildren(errorAlert("影片與地點資料讀取失敗，請檢查網路後重試。", () => start(true)));

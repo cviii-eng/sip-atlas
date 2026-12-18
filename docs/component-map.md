@@ -129,6 +129,8 @@
 |---|---|---|---|---|
 | 頁籤 | 文化 | `.nav.nav-tabs.atlas-tabs`、`.tab-pane` | accent、line、ink | Bootstrap Tab |
 | 播放區 | 文化 | `.ratio.ratio-16x9.video-player`、`.video-cover` | art-paper、ink、focus | `culture.js` |
+| 影片分類 | 文化 | `.btn-group.video-categories > .btn-outline-primary` | ink、soft-blue、accent | `culture.js` |
+| 清單展開鍵（992px 以下） | 文化 | `.video-toggle`、`.collapse.video-panel` | ink、surface | Bootstrap Collapse＋`culture.js` |
 | 播放清單 | 文化 | `.list-group.video-list > button.list-group-item-action` | surface、soft-blue、accent | `culture.js` |
 | 起源地圖 | 文化 | Leaflet 1.9.4，`.origin-map`、`.map-pin` | accent、surface、line | `culture.js` |
 | 地點清單、來源 | 文化 | `.origin-list`、`.source-list` | line、ink | `culture.js` |
@@ -188,11 +190,11 @@
 | 10 | 篩選側欄寬 | 250px |
 | 11 | 寫死色值 | 見上表 |
 | 12 | 首頁主標與主按鈕 | 主標改為「Flavors & Classic Recipes」，字級與主按鈕照原型，主標下加一句「探索調酒的風味與酒譜。」；分類不放短描述 |
-| 13 | 知識頁 | 版面照原型，條目、文字、來源用工作簿的 29 條；加「關於本站」 |
+| 13 | 知識頁 | 版面照原型，條目、文字、來源用工作簿的詞條（目前 41 條）；加「關於本站」 |
 
 ## 資料與素材缺口（只回報，不補造）
 
 - 三款種子 `story` 都是 null：「文化與故事」整段省略，資料來源改全寬。原型的 Negroni 故事不搬。
-- 12 款插畫已審核（2026-12-18），工作簿改為 illustration；已發佈的 12 款都顯示插畫，載入失敗時改用杯型圖。
-- `data/glossary.json` 有 29 條。家族的開胃型、氣泡長飲類、熱帶、咖啡、鹹鮮沒有詞條，詳情頁只顯示文字。白蘭地沒有詞條，已發佈酒款也沒用到。
-- `images/glassware/` 沒有 collins、unknown 的 SVG；現有 12 款用不到。
+- 已發佈的 54 款都使用 illustration 插畫，載入失敗時改用杯型圖。
+- `data/glossary.json` 有 41 條。家族的開胃型、氣泡長飲類、熱帶、咖啡、鹹鮮沒有詞條，詳情頁只顯示文字。白蘭地已有詞條。
+- `images/glassware/` 沒有 collins、unknown 的 SVG；已發佈的 54 款用不到。

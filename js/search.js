@@ -1,6 +1,6 @@
 // 圖鑑的搜尋、篩選、排序、分頁與網址參數。不操作 DOM。
 
-export const PAGE_SIZE = 6;
+export const PAGE_SIZE = 12;
 export const SORTS = ["az", "za", "featured"];
 export const FILTER_GROUPS = ["category", "base", "aroma", "format", "carbonation"];
 
