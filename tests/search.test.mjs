@@ -7,6 +7,7 @@ import {
   buildAllowed,
   countOptions,
   filterCocktails,
+  inputText,
   matchesQuery,
   normalize,
   paginate,
@@ -74,6 +75,14 @@ test("同組聯集、不同組交集", () => {
   assert.deepEqual(ids(filterCocktails(list, state({ base: ["gin"], aroma: ["citrus"] }))), ["alpha"]);
   assert.deepEqual(ids(filterCocktails(list, state({ format: "long", carbonation: "sparkling" }))), ["beta"]);
   assert.deepEqual(ids(filterCocktails(list, state({ category: "new-era", base: ["gin"] }))), []);
+});
+
+test("搜尋停頓時輸入框保留空格，條件改變時才更新", () => {
+  assert.equal(inputText("pina ", "pina"), "pina ");
+  assert.equal(inputText(" pina  colada ", "pina  colada"), " pina  colada ");
+  assert.equal(inputText("  ", ""), "  ");
+  assert.equal(inputText("pina ", ""), "");
+  assert.equal(inputText("", "negroni"), "negroni");
 });
 
 test("排序：A–Z、Z–A 不分大小寫，精選優先後再依英文名", () => {

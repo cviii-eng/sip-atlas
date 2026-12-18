@@ -38,3 +38,4 @@
 - 推薦測試：`node --test tests/recommend.test.mjs`
 - 搜尋測試：`node --test tests/search.test.mjs`
 - 詞條連結測試：`node --test tests/glossary.test.mjs`
+- 探索頁還原測試：`node --test tests/finder-state.test.mjs`

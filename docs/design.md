@@ -145,7 +145,7 @@ Bootstrap 5.3 標準斷點：sm 576、md 768、lg 992、xl 1200、xxl 1400px。�
 常用 class 套用：
 - 導覽 .navbar .navbar-expand-lg，行動版 .collapse。
 - 圖鑑 .row .row-cols-1 .row-cols-md-2 .row-cols-xl-3 .g-3 .g-lg-4。lg (992–1199px) 兩欄，xl (>=1200px) 三欄；側欄保持可操作。以 992 與 1024px 實測卡片長名與按鈕不擠迫。
-- .offcanvas-lg 保持同一個篩選 DOM，lg 以下顯示開啟鍵。抽屜有標題、套用及關閉入口，按鈕與焦點返回正常；大於 lg 無側板遮罩。
+- .offcanvas-lg 保持同一個篩選 DOM，lg 以下顯示開啟鍵。篩選與排序列在 lg 以下固定於頂端，手機橫向（高度 500px 以下）不固定。抽屜有標題、套用及關閉入口，按鈕與焦點返回正常；大於 lg 無側板遮罩。
 - 字級、圖片比例、按鈕寬大致一致，手機主要 CTA 可滿寬，桌機可用 auto 寬度。
 - 頁面間距與位置由 Bootstrap grid 及自訂 token 結合。保持 360px 無橫向捲動；試看 390、768、1024、1440 與橫向、200% 縮放。
 

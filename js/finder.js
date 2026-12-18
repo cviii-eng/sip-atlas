@@ -1,5 +1,6 @@
 import { loadData } from "./data.js";
 import { el, errorAlert, icon, renderCard } from "./cards.js";
+import { FINDER_KEY, parseFinderState, shouldRestore } from "./finder-state.js";
 import { TASTE_AXES, getAromaCounts, rankCocktails } from "./recommend.js";
 
 const AXES = {
@@ -133,8 +134,47 @@ function updateAromaCounts({ base, aromas }) {
     : "";
 }
 
+// 存不了時只是無法還原，不影響推薦。
+function saveState(preference = readPreference()) {
+  const tiesOpen = $("ties")?.classList.contains("show") ?? false;
+  try {
+    window.sessionStorage.setItem(FINDER_KEY, JSON.stringify({ current: preference, submitted, tiesOpen, scrollY: window.scrollY }));
+  } catch {}
+}
+
+function readSavedState() {
+  const [navigation] = performance.getEntriesByType("navigation");
+  if (!shouldRestore(navigation?.type, document.referrer, location.href)) return null;
+  try {
+    const saved = parseFinderState(window.sessionStorage.getItem(FINDER_KEY), {
+      bases: [...ui.base.options].map((option) => option.value).filter(Boolean),
+      aromas: aromaIds,
+    });
+    // 從導覽列進來是新的瀏覽，停在頁首。
+    return saved && navigation?.type === "navigate" ? { ...saved, scrollY: 0 } : saved;
+  } catch {
+    return null;
+  }
+}
+
+function applyPreference({ base, taste, aromas }) {
+  ui.base.value = base ?? "";
+  for (const axis of TASTE_AXES) setAxis(axis, taste[axis]);
+  for (const input of ui.aromas.querySelectorAll("input")) input.checked = aromas.includes(input.value);
+}
+
+function restoreState(saved) {
+  applyPreference(saved.current);
+  if (saved.submitted) {
+    submitted = saved.submitted;
+    renderResult(rankCocktails(data.cocktails, submitted), submitted, saved.tiesOpen);
+  }
+  onPreferenceChange();
+}
+
 function onPreferenceChange() {
   const preference = readPreference();
+  saveState(preference);
   updateAromaCounts(preference);
   const isDirty = submitted !== null && JSON.stringify(preference) !== JSON.stringify(submitted);
   if (isDirty === ui.dirty.hasChildNodes()) return;
@@ -164,15 +204,16 @@ function buildCards(items, className = "") {
     items.map((item) => renderCard(item.cocktail, data, { row: true, reason: buildReason(item) })));
 }
 
-function buildTies(items) {
-  const text = el("span", { text: "展開全部" });
+function buildTies(items, open) {
+  const text = el("span", { text: open ? "收合" : "展開全部" });
   const toggle = el("button", {
-    type: "button", className: "btn btn-outline-primary", "aria-expanded": "false", "aria-controls": "ties",
+    type: "button", className: "btn btn-outline-primary", "aria-expanded": String(open), "aria-controls": "ties",
     "data-bs-toggle": "collapse", "data-bs-target": "#ties",
   }, [text, icon(CHEVRON_ICON, 16, 2)]);
-  const panel = el("div", { id: "ties", className: "collapse" }, [buildCards(items, "pt-4")]);
+  const panel = el("div", { id: "ties", className: open ? "collapse show" : "collapse" }, [buildCards(items, "pt-4")]);
   panel.addEventListener("show.bs.collapse", () => { text.textContent = "收合"; });
   panel.addEventListener("hide.bs.collapse", () => { text.textContent = "展開全部"; });
+  for (const name of ["shown", "hidden"]) panel.addEventListener(`${name}.bs.collapse`, () => saveState());
   return [
     el("div", { className: "tie-bar mt-4" }, [
       el("span", {}, ["另有 ", el("b", { className: "num", text: String(items.length) }), " 款同樣接近"]),
@@ -216,7 +257,7 @@ function buildEmpty(mode, { base, aromas }) {
   };
 }
 
-function renderResult(result, preference) {
+function renderResult(result, preference, tiesOpen = false) {
   if (result.primary.length === 0) {
     const { message, node } = buildEmpty(result.mode, preference);
     ui.title.textContent = "沒有符合的酒款";
@@ -228,7 +269,7 @@ function renderResult(result, preference) {
   const names = result.primary.map((item) => item.cocktail.nameEn).join("、");
   const ties = result.boundaryTies;
   ui.announce.textContent = ties.length > 0 ? `${names}。另有 ${ties.length} 款同樣接近` : names;
-  ui.results.replaceChildren(buildCards(result.primary), ...(ties.length > 0 ? buildTies(ties) : []));
+  ui.results.replaceChildren(buildCards(result.primary), ...(ties.length > 0 ? buildTies(ties, tiesOpen) : []));
 }
 
 function renderInitial() {
@@ -248,9 +289,7 @@ function submit() {
 }
 
 function reset() {
-  ui.base.value = "";
-  for (const axis of TASTE_AXES) setAxis(axis, null);
-  for (const input of ui.aromas.querySelectorAll("input")) input.checked = false;
+  applyPreference({ base: null, taste: Object.fromEntries(TASTE_AXES.map((axis) => [axis, null])), aromas: [] });
   renderInitial();
   onPreferenceChange();
 }
@@ -286,8 +325,13 @@ async function start(retry = false) {
   buildBases();
   buildAromas();
   bindEvents();
+  const saved = readSavedState();
   reset();
+  if (saved) restoreState(saved);
   ui.fields.disabled = false;
+  // 瀏覽器還原捲動時結果還沒出現，位置會被截短，所以自己捲一次。
+  if (saved?.scrollY) window.scrollTo({ top: saved.scrollY, behavior: "instant" });
+  window.addEventListener("pagehide", () => saveState());
   if (retry) ui.title.focus();
 }
 

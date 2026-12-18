@@ -10,7 +10,7 @@
 1. 安裝 VS Code、Python 3、Node.js、Git
 2. 用 VS Code 開啟這個資料夾，安裝 Claude Code 擴充功能
 3. 在終端機執行 `python -m pip install -r requirements.txt`
-4. 執行下方「測試」的四組指令，應全部通過
+4. 執行下方「測試」的五組指令，應全部通過
 5. 從 `docs/tasks/00-overview.md` 開始
 
 ## 測試
@@ -20,8 +20,9 @@
 | 推薦 | `node --test tests/recommend.test.mjs` |
 | 搜尋 | `node --test tests/search.test.mjs` |
 | 知識詞條連結 | `node --test tests/glossary.test.mjs` |
+| 探索頁還原 | `node --test tests/finder-state.test.mjs` |
 
-三組 JS 測試也可用 `npm test` 一次執行。
+四組 JS 測試也可用 `npm test` 一次執行。
 
 ## 本機預覽
 `python -m http.server 8000`，再開 http://localhost:8000/

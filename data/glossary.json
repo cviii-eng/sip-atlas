@@ -136,7 +136,7 @@
       "group": "glassware",
       "nameZh": "淺口高腳杯",
       "nameEn": "Coupe",
-      "summary": "杯身寬而淺，靠近杯口處較直。常用來盛裝加冰調製、濾掉冰塊後飲用的酒款。",
+      "summary": "杯身寬而淺。常用來盛裝加冰調製、濾掉冰塊後飲用的酒款。",
       "relatedCocktailIds": [
         "daiquiri",
         "margarita",
@@ -145,8 +145,8 @@
       ],
       "sources": [
         {
-          "title": "Riedel：What is a coupe glass",
-          "url": "https://www.riedel.com/fr/blog/education/what-is-a-coupe-glass",
+          "title": "The Manual：Coupe glass",
+          "url": "https://themanual.com/food-and-drink/coupe-glass",
           "checkedAt": "2026-12-18"
         }
       ]

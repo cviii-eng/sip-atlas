@@ -1,7 +1,7 @@
 import { loadData } from "./data.js";
 import { el, errorAlert, icon, loadingGrid, renderCardGrid } from "./cards.js";
 import {
-  DEFAULT_STATE, activeFilterCount, buildAllowed, countOptions, filterCocktails,
+  DEFAULT_STATE, activeFilterCount, buildAllowed, countOptions, filterCocktails, inputText,
   paginate, parseState, serializeState, sortCocktails,
 } from "./search.js";
 
@@ -31,8 +31,16 @@ let searchTimer = null;
 
 const label = (group, value) => data.label(GROUPS.find((g) => g.key === group).dict, value);
 
+// 停止輸入前就改其他條件時，帶上還沒套用的搜尋文字。
+const currentQuery = () => (searchTimer === null ? state.q : ui.q.value.trim());
+
+function stopSearchTimer() {
+  clearTimeout(searchTimer);
+  searchTimer = null;
+}
+
 function cloneState(overrides = {}) {
-  return { ...state, base: [...state.base], aroma: [...state.aroma], ...overrides };
+  return { ...state, q: currentQuery(), base: [...state.base], aroma: [...state.aroma], ...overrides };
 }
 
 function writeUrl(mode) {
@@ -42,6 +50,7 @@ function writeUrl(mode) {
 }
 
 function commit(next, mode = "push") {
+  stopSearchTimer();
   state = next;
   writeUrl(mode);
   render();
@@ -81,7 +90,8 @@ function readFilters() {
 }
 
 function syncControls() {
-  ui.q.value = state.q;
+  const text = inputText(ui.q.value, state.q);
+  if (ui.q.value !== text) ui.q.value = text;
   ui.qClear.disabled = ui.q.value === "";
   ui.sort.value = state.sort;
   for (const input of ui.filterBody.querySelectorAll("input")) {
@@ -216,11 +226,11 @@ function render({ fromHistory = false } = {}) {
 
 function bindEvents() {
   ui.filterBody.addEventListener("change", () => commit(readFilters()));
-  ui.clearFilters.addEventListener("click", () => commit(cloneState({ ...clearedState(), q: state.q })));
+  ui.clearFilters.addEventListener("click", () => commit(cloneState({ ...clearedState(), q: currentQuery() })));
   ui.sort.addEventListener("change", () => commit(cloneState({ sort: ui.sort.value, page: 1 })));
 
   const applySearch = (mode) => {
-    clearTimeout(searchTimer);
+    stopSearchTimer();
     const q = ui.q.value.trim();
     if (q !== state.q) commit(cloneState({ q, page: 1 }), mode);
   };
@@ -234,12 +244,13 @@ function bindEvents() {
   });
   ui.qClear.addEventListener("click", () => {
     ui.q.value = "";
+    ui.qClear.disabled = true;
     applySearch("push");
     ui.q.focus();
   });
 
   window.addEventListener("popstate", () => {
-    clearTimeout(searchTimer);
+    stopSearchTimer();
     state = parseState(location.search, allowed);
     render({ fromHistory: true });
   });

@@ -131,6 +131,7 @@
 | `js/search.js` | 7.1 正規化與搜尋、篩選、排序、網址參數 parse／serialize | 否 |
 | `js/cards.js` | `renderCard(cocktail, options)`、收藏鍵綁定、`showToast` | 是 |
 | `js/recommend.js` | 7.3 推薦排名與香氣款數 | 否 |
+| `js/finder-state.js` | 探索頁偏好的解析與還原時機 | 否 |
 | `js/glossary.js` | 酒款欄位對應知識詞條錨點 | 否 |
 | `js/home.js`、`js/basics.js`、`js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
 

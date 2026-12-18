@@ -38,8 +38,19 @@ export function getFavorites() {
   return memory ? [...memory] : readStored();
 }
 
+// 收藏頁不會先寫入，所以用測試值確認能不能儲存。
+function canWrite() {
+  try {
+    window.localStorage.setItem(`${KEY}:test`, "1");
+    window.localStorage.removeItem(`${KEY}:test`);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function isPersistent() {
-  return memory === null;
+  return memory === null && canWrite();
 }
 
 export function isFavorite(id) {

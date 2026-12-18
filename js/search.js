@@ -29,6 +29,12 @@ export function normalize(text) {
     .trim();
 }
 
+// 搜尋詞是去掉前後空白的版本。輸入框內容已對應目前搜尋詞時保持原樣，
+// 否則使用者打到一半的空格會被吃掉。
+export function inputText(current, query) {
+  return current.trim() === query ? current : query;
+}
+
 export function matchesQuery(cocktail, query) {
   const terms = normalize(query).split(" ").filter(Boolean);
   if (terms.length === 0) return true;

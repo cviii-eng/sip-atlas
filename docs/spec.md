@@ -94,7 +94,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 結果：預設前三款；有與第 3 款總分相同的未顯示酒款時，在結果下方呈現「另有 N 款同樣接近」可展開所有截止同分酒。順位/同分以未四捨五入總分計算，理由只列使用者有設定的項目，顯示味覺差異、命中與未命中的香氣，保持一到兩行，例如「酸 4（低 1 格）・甜 2（符合）・柑橘符合・未命中草本」，不拘的軸不列；收藏及詳情連結、aria-live="polite"；手機／鍵盤提交後可將焦點移到結果標題（tabindex="-1"）。全不拘的精選不顯示同分。
 - 無合適基酒候選／只選香氣零命中：清楚說明，可清除該組條件重新計算；不暗中改變篩選。全不拘用「本站精選」標題。若不足 3 款按實際數量顯示。
 - 本頁不放本站評分標示；評分說明只放在 basics.html#about。
-- 推薦偏好可在載入時採預設即可；首版收藏需要持久化，偏好持久化為可選。若加，獨立儲存並提供重設。
+- 推薦偏好載入時採預設。從詳情頁返回（瀏覽器上一頁或導覽列）與重新整理時，還原偏好、推薦結果與同分展開狀態，上一頁與重新整理另外還原捲動位置；存在 sessionStorage 的 sip-atlas:finder:v1，只在同一分頁有效，「清除偏好」會重設。
 
 ### 3.3 調酒圖鑑 library.html
 
@@ -112,7 +112,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - example: library.html?q=gin&category=unforgettables&base=gin&aroma=citrus&aroma=herbal&format=long&carbonation=sparkling&sort=az&page=2
 - 缺省為 q 空、category 全、base/aroma 空、format/carbonation 不限、sort=az、page=1。
 - 複選使用同名重複 query parameters，encode/decode 用 URLSearchParams。
-- 初次載入、直接進入連結、瀏覽器上一頁/下一頁均由網址還原條件與頁次；非法分類/排序等回到預設；不合法 page 夾到有效範圍。搜尋輸入可用 replaceState（debounce 約 150–250ms），明確套用、分頁等用 pushState。popstate 只同步 UI 與結果，避免再寫入 history。
+- 初次載入、直接進入連結、瀏覽器上一頁/下一頁均由網址還原條件與頁次；非法分類/排序等回到預設；不合法 page 夾到有效範圍。搜尋輸入可用 replaceState（debounce 約 150–250ms），套用搜尋時不改動輸入框的文字與空格，明確套用、分頁等用 pushState。popstate 只同步 UI 與結果，避免再寫入 history。
 - 由列表開詳情可依正常瀏覽器返回；詳情有返回圖鑑連結，可傳入受驗證的同站 library.html query，不接受任意外部 return URL；直接進詳情時回圖鑑預設。
 
 ### 3.4 酒款詳情 cocktail.html?id=...
@@ -155,7 +155,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 空狀態含「到圖鑑找酒」「探索我的風味」連結。取消最後一款後進空狀態。
 - 收藏鍵採 button 與 aria-pressed；可讀文字如「收藏 Negroni」或「取消收藏 Negroni」，視覺圖示與狀態一致。Toast 顯示收藏動作及在儲存失敗時的實際狀況；取消收藏的 Toast 提供「復原」，復原後回到原本順序。
 - localStorage key: sip-atlas:favorites:v1，儲存 JSON array of unique cocktail ids（最新先）；舊／損毀值、無效 id 安全讀取而不破壞頁面，未發佈的 id 不顯示。切換收藏頁時以最新狀態重新讀取，監聽同源 storage 事件或 pageshow 同步跨分頁與返回快取。
-- localStorage 不能使用時支援當前頁面暫存並如實顯示「此瀏覽器目前無法儲存，重新整理可能遺失」。沒有帳號及跨裝置同步。
+- localStorage 不能使用時支援當前頁面暫存並如實顯示「此瀏覽器目前無法儲存，重新整理可能遺失」；收藏頁載入時就檢查能否儲存，不能時說明可能遺失與可能的原因。沒有帳號及跨裝置同步。
 
 ## 4. Bootstrap 及前端技術
 
@@ -207,6 +207,7 @@ sip-atlas/
 │   ├── cards.js           # 共用酒卡
 │   ├── storage.js         # 收藏
 │   ├── recommend.js       # 推薦計算，不操作 DOM
+│   ├── finder-state.js    # 探索頁偏好的暫存與還原
 │   ├── glossary.js        # 酒款欄位對應知識詞條
 │   └── home.js、finder.js、library.js、detail.js、basics.js、favorites.js
 ├── images/

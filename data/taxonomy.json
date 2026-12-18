@@ -238,7 +238,7 @@
     },
     {
       "id": "dash",
-      "labelZh": "少量滴注",
+      "labelZh": "dash",
       "labelEn": "dash"
     },
     {
@@ -248,7 +248,7 @@
     },
     {
       "id": "piece",
-      "labelZh": "個／片",
+      "labelZh": "片",
       "labelEn": "piece"
     },
     {

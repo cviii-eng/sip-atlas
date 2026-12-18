@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/recommend.test.mjs tests/search.test.mjs tests/glossary.test.mjs"
+    "test": "node --test tests/recommend.test.mjs tests/search.test.mjs tests/glossary.test.mjs tests/finder-state.test.mjs"
   }
 }
