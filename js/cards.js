@@ -170,7 +170,8 @@ export function showToast(message, { action = null, autohide = true } = {}) {
   instance.show();
 }
 
-export function renderCard(cocktail, data, { headingLevel = 3 } = {}) {
+// row：768px 起改橫式；reason：風味探索的推薦理由節點。
+export function renderCard(cocktail, data, { headingLevel = 3, row = false, reason = null } = {}) {
   const tags = el("div", { className: "tags" }, [
     categoryBadge(cocktail, data),
     ...cocktail.bases.map((id) => flavorBadge(data.label("bases", id))),
@@ -184,7 +185,7 @@ export function renderCard(cocktail, data, { headingLevel = 3 } = {}) {
     text: "看酒譜",
   });
 
-  const article = el("article", { className: "card atlas-card" }, [
+  const article = el("article", { className: row ? "card atlas-card atlas-card-row" : "card atlas-card" }, [
     el("div", { className: "art-frame" }, [cocktailImage(cocktail, data)]),
     el("div", { className: "card-body" }, [
       el("div", {}, [
@@ -192,6 +193,7 @@ export function renderCard(cocktail, data, { headingLevel = 3 } = {}) {
         el("p", { className: "cocktail-name-zh mb-0", text: cocktail.nameZh }),
       ]),
       tags,
+      reason,
       el("div", { className: "card-actions" }, [link, favoriteButton(cocktail)]),
     ]),
   ]);

@@ -39,7 +39,42 @@
       <div class="container page-foot-gap">
         <div class="page-head">
           <h1 class="mb-3">風味探索</h1>
-          <p class="mb-0">製作中</p>
+          <p class="mb-0">選你在意的風味，找接近偏好的經典。</p>
+        </div>
+        <div id="finder-error"></div>
+        <div id="finder-layout" class="row g-4 g-xl-5">
+          <div class="col-12 col-lg-5 col-xxl-4">
+            <form id="finder-form" class="finder-form" aria-label="風味偏好" autocomplete="off">
+              <fieldset id="finder-fields" disabled>
+                <div class="mb-4">
+                  <label class="form-label" for="base">基酒</label>
+                  <select id="base" class="form-select">
+                    <option value="">不限</option>
+                  </select>
+                </div>
+                <fieldset class="mb-4">
+                  <legend class="form-legend">風味強度</legend>
+                  <div id="axes" class="axes"></div>
+                  <a class="d-inline-block py-2" href="basics.html#flavors">認識風味</a>
+                </fieldset>
+                <fieldset class="mb-4">
+                  <legend class="form-legend">香氣</legend>
+                  <div id="aromas" class="aroma-set"></div>
+                  <p id="aroma-note" class="aroma-note label-sm" role="status"></p>
+                </fieldset>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">看推薦</button>
+                  <button type="button" id="reset" class="btn btn-outline-primary">清除偏好</button>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+          <section class="col-12 col-lg-7 col-xxl-8" aria-labelledby="result-title">
+            <h2 id="result-title" class="result-title mb-4" tabindex="-1">推薦結果</h2>
+            <p id="announce" class="visually-hidden" aria-live="polite"></p>
+            <div id="dirty" role="status"></div>
+            <div id="results"></div>
+          </section>
         </div>
       </div>
     </main>
@@ -57,5 +92,6 @@
     </footer>
     <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/finder.js"></script>
   </body>
 </html>

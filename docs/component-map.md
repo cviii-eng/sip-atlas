@@ -1,7 +1,7 @@
 # 元件對照表（任務 02）
 
 來源：`docs/references/prototype/sip-atlas-handoff/`（Bootstrap 5.3.9，定稿 2026-12-18）。
-範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。首頁、探索、知識頁的元件留到各自任務再補。
+範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。任務 04 補上 `finder.html`。首頁、知識頁的元件留到任務 05 再補。
 
 原型只取版面與樣式。class 名稱沿用原型，CSS 重寫進 `css/style.css`，不複製原型的內嵌 `style`、假資料或 `states/` 的 HTML。
 
@@ -86,6 +86,22 @@
 | 取消收藏 Toast | 收藏 | `.toast`＋`.btn-toast` 復原 | ink | `favorites.js`＋`cards.js` |
 | 空收藏 | 收藏 | `.empty` h2「還沒有收藏的酒款」＋「到圖鑑找酒」「探索我的風味」 | 同空狀態 | `favorites.js` |
 
+## 風味探索 finder.html（任務 04）
+
+| 原型元件 | 使用頁面 | Bootstrap 元件與 class | `--atlas-*` 變數 | 負責 JS |
+|---|---|---|---|---|
+| 版面 | 探索 | `.row.g-4.g-xl-5`，表單 `.col-lg-5.col-xxl-4`、結果 `.col-lg-7.col-xxl-8` | 無 | 無 |
+| 偏好表單 | 探索 | `form.finder-form`、`.form-select`、`.form-actions` | surface、line、radius | `finder.js` |
+| 四軸滑桿 | 探索 | `.axis > .form-range`＋`.form-check`「不拘」；不拘時加 `.is-any`（較淡，不 disabled），`aria-valuetext` 讀出「不拘」或數值 | 四軸色、line、soft-sand、control-line、ink、focus | `finder.js` |
+| 香氣複選 | 探索 | `.btn-check`＋`.btn.btn-aroma`，只列已發佈酒款用到的香氣；零款加 `.zero` | soft-blue、ink、control-line、muted | `finder.js`（款數取自 `recommend.js`） |
+| 橫式酒卡 | 探索 | `.atlas-card.atlas-card-row`，768px 起橫式 | 同酒卡 | `cards.js`（`row` 選項） |
+| 推薦理由 | 探索 | `p.match`，一到兩行，只列有設定的項目 | line | `finder.js`，由 `cards.js` 的 `reason` 選項放入 |
+| 偏好已變更 | 探索 | `.alert.alert-info` | soft-blue、ink | `finder.js` |
+| 同分展開 | 探索 | `.tie-bar`＋`.collapse#ties`（Bootstrap Collapse） | line | `finder.js` |
+| 無結果 | 探索 | `.empty`＋清除該組條件的按鈕 | 同空狀態 | `finder.js` |
+
+原型的初始主視覺 `hero-plate.webp` 未放，等任務 05 轉出首頁主圖再決定。
+
 ## JS 分工
 
 | 檔案 | 內容 | 碰 DOM |
@@ -94,7 +110,8 @@
 | `js/storage.js` | `sip-atlas:favorites:v1` 讀寫、損毀值與無效 id 處理、寫入失敗改頁面暫存、storage／pageshow 同步 | 否 |
 | `js/search.js` | 7.1 正規化與搜尋、篩選、排序、網址參數 parse／serialize | 否 |
 | `js/cards.js` | `renderCard(cocktail, options)`、收藏鍵綁定、`showToast` | 是 |
-| `js/library.js`、`js/detail.js`、`js/favorites.js` | 各頁組裝 | 是 |
+| `js/recommend.js` | 7.3 推薦排名與香氣款數 | 否 |
+| `js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
 
 `search.js` 不在任務清單，但規格 7.1 要求搜尋可單獨驗證，所以拆出。
 
@@ -116,7 +133,7 @@
 | #E5ECDD、#37502B | 成功 Alert | 本任務不用，不搬 |
 | #fff | Toast、跳至主要內容的字 | surface |
 | rgba(40,59,85,.35)、rgba(29,45,66,.22) | 輸入框焦點、Toast 陰影 | `color-mix()` 混 ink／ink-strong |
-| #DDD5C6、#E6DFD1 | 探索頁滑桿 | 任務 04 處理，預定 soft-sand |
+| #DDD5C6、#E6DFD1 | 探索頁滑桿 | 一般用 line，不拘用 soft-sand |
 
 `--bs-primary-rgb: 40, 59, 85` 是 Bootstrap 要求的 RGB 三元組，數值同 `--atlas-ink`，屬覆寫寫法，不另立色票。
 
@@ -128,7 +145,7 @@
 |---|---|---|
 | 1 | 杯型示意 | 卡片與詳情頁都不顯示文字，只在圖片 alt 寫「古典杯示意圖」等 |
 | 2 | 過敏原 | 照 spec：含有、可能含有都列，以「；」分隔 |
-| 3 | 本站編輯評分 | 詳情頁不顯示（2026-12-18 修訂，原為風味輪廓下一行連結）；評分說明在 basics.html#flavors、#about |
+| 3 | 本站編輯評分 | 詳情頁不顯示（2026-12-18 修訂，原為風味輪廓下一行連結）；評分說明只放在 basics.html#about |
 | 4 | 頁尾 | 照原型，加「關於本站」連到 `basics.html#about`；資料來源、評分方式、AI 插畫說明在任務 05 寫進該段 |
 | 5 | 取消收藏可復原 | 做，Toast 附「復原」，回到原本順序 |
 | 6 | 導覽列收藏款數 | 不做 |
