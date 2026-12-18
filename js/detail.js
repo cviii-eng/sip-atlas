@@ -1,7 +1,8 @@
-import { loadData } from "./data.js";
+import { loadData, loadGlossary } from "./data.js";
 import {
   categoryBadge, cocktailImage, el, errorAlert, favoriteButton, flavorBadge, icon, renderCardGrid,
 } from "./cards.js";
+import { termHref } from "./glossary.js";
 import { buildAllowed, parseState, serializeState } from "./search.js";
 
 const root = document.getElementById("detail");
@@ -102,12 +103,12 @@ function linkList(items) {
   return dd;
 }
 
-function facts(cocktail, data) {
+function facts(cocktail, data, glossary) {
   const rows = [];
   const add = (term, items) => {
     if (items.length > 0) rows.push(el("dt", { text: term }), linkList(items));
   };
-  const terms = (group, ids) => ids.filter(Boolean).map((id) => ({ text: data.label(group, id), href: "basics.html" }));
+  const terms = (group, ids) => ids.filter(Boolean).map((id) => ({ text: data.label(group, id), href: termHref(glossary, group, id) }));
 
   if (cocktail.drinkFormat) {
     add("長短飲", [{ text: data.label("drinkFormats", cocktail.drinkFormat), href: `library.html?format=${encodeURIComponent(cocktail.drinkFormat)}` }]);
@@ -202,7 +203,7 @@ function related(cocktail, data) {
   ]);
 }
 
-function renderCocktail(cocktail, data) {
+function renderCocktail(cocktail, data, glossary) {
   document.title = `${cocktail.nameEn} ${cocktail.nameZh}｜Sip Atlas`;
   const backHref = libraryHref(data);
   const storySection = story(cocktail);
@@ -215,7 +216,7 @@ function renderCocktail(cocktail, data) {
           el("div", { className: "art-frame detail-art" }, [cocktailImage(cocktail, data, { lazy: false })]),
         ]),
         profile(cocktail),
-        facts(cocktail, data),
+        facts(cocktail, data, glossary),
         recipe(cocktail, data),
       ]),
       el("div", { className: "row g-4 g-lg-5 mt-4" }, [storySection, sources(cocktail, Boolean(storySection))]),
@@ -242,8 +243,9 @@ async function start(retry = false) {
     ]),
   );
   let data;
+  let glossary;
   try {
-    data = await loadData();
+    [data, glossary] = await Promise.all([loadData(), loadGlossary().catch(() => [])]);
   } catch {
     root.replaceChildren(
       el("div", { className: "page-head" }, [el("h1", { className: "mb-0", text: "酒款詳情" })]),
@@ -254,7 +256,7 @@ async function start(retry = false) {
   }
   const id = new URLSearchParams(location.search).get("id") ?? "";
   const cocktail = ID_PATTERN.test(id) ? data.byId.get(id) : null;
-  if (cocktail) renderCocktail(cocktail, data);
+  if (cocktail) renderCocktail(cocktail, data, glossary);
   else renderMissing();
 }
 

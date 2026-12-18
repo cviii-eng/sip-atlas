@@ -37,10 +37,30 @@
     </header>
     <main id="main" tabindex="-1">
       <div class="container page-foot-gap">
-        <div class="page-head">
-          <h1 class="mb-3">首頁</h1>
-          <p class="mb-0">製作中</p>
-        </div>
+        <section class="home-hero" aria-labelledby="home-title">
+          <div>
+            <p class="home-sub">經典調酒風味圖鑑</p>
+            <h1 id="home-title" class="home-title" lang="en">Flavors &amp; Classic Recipes</h1>
+            <p class="home-lead">探索調酒的風味與酒譜。</p>
+            <div class="home-cta">
+              <a class="btn btn-primary" href="finder.html">風味探索</a>
+              <a class="btn btn-outline-primary" href="library.html">瀏覽調酒圖鑑</a>
+            </div>
+          </div>
+          <div class="home-art">
+            <img src="images/brand/hero-plate.webp" alt="Negroni、Mojito 與 Daiquiri 三杯調酒的手繪插畫" width="1200" height="743" />
+          </div>
+        </section>
+        <div id="home-data"></div>
+        <section class="home-section home-flavor" aria-labelledby="home-flavor">
+          <h2 id="home-flavor" class="mb-0">認識風味</h2>
+          <ul class="flavor-links">
+            <li><a href="basics.html#sour"><span>酸、甜、苦</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+            <li><a href="basics.html#spirit"><span>酒感</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+            <li><a href="basics.html#aroma"><span>香氣與味覺</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+            <li><a href="basics.html#short-long"><span>短飲與長飲</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          </ul>
+        </section>
       </div>
     </main>
     <footer class="atlas-footer">
@@ -57,5 +77,6 @@
     </footer>
     <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/home.js"></script>
   </body>
 </html>

@@ -32,8 +32,9 @@
 - 本機預覽：`python -m http.server 8000`，開 http://localhost:8000/
 - 輸出資料：`python scripts/export-workbook.py`
 - 驗證資料：`python scripts/validate-data.py`
-- 轉換插畫：`python scripts/optimize-images.py`
+- 轉換插畫：`python scripts/optimize-images.py`（首頁主圖加 `--hero`）
 - 產生繳交資料夾：`python scripts/build-submission.py`（輸出 `dist/project/`）
 - 資料流程測試：`python -m unittest tests/test_data_pipeline.py -v`
 - 推薦測試：`node --test tests/recommend.test.mjs`
 - 搜尋測試：`node --test tests/search.test.mjs`
+- 詞條連結測試：`node --test tests/glossary.test.mjs`

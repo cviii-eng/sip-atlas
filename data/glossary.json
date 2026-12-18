@@ -1,4 +1,512 @@
 {
   "schemaVersion": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "gin",
+      "group": "bases",
+      "nameZh": "琴酒",
+      "nameEn": "Gin",
+      "summary": "以杜松子為主要香氣的烈酒，常搭配其他草本與香料，適合調製清爽或草本風格的酒款。",
+      "relatedCocktailIds": [
+        "negroni",
+        "dry-martini",
+        "bramble",
+        "gin-basil-smash"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "rum",
+      "group": "bases",
+      "nameZh": "蘭姆酒",
+      "nameEn": "Rum",
+      "summary": "用甘蔗汁、糖漿或糖蜜等甘蔗原料發酵後蒸餾而成。白色蘭姆酒常見於酸甜或熱帶風格的調酒。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "mojito",
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "whiskey",
+      "group": "bases",
+      "nameZh": "威士忌",
+      "nameEn": "Whiskey / Whisky",
+      "summary": "以穀物發酵、蒸餾，多半在橡木桶中陳放。依美國規定，波本至少要用 51% 玉米，並使用內壁燒烤過的全新橡木桶。",
+      "relatedCocktailIds": [
+        "whiskey-sour",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "vodka",
+      "group": "bases",
+      "nameZh": "伏特加",
+      "nameEn": "Vodka",
+      "summary": "蒸餾到很高純度的中性烈酒，本身香氣不明顯，與材料相容彈性大。",
+      "relatedCocktailIds": [
+        "bloody-mary",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "tequila",
+      "group": "bases",
+      "nameZh": "龍舌蘭",
+      "nameEn": "Tequila",
+      "summary": "以龍舌蘭屬植物為原料的烈酒，必須在墨西哥依當地法規生產。",
+      "relatedCocktailIds": [
+        "margarita"
+      ],
+      "sources": [
+        {
+          "title": "美國聯邦法規 27 CFR Part 5 Subpart I（GovRegs）",
+          "url": "https://www.govregs.com/regulations/expand/title27_chapterI_part5_subpartI_section5.147",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "old-fashioned",
+      "group": "glassware",
+      "nameZh": "古典杯",
+      "nameEn": "Old fashioned glass",
+      "summary": "杯身矮、杯口寬、杯底厚，也叫 rocks glass。適合加冰飲用，也方便直接在杯中調製。",
+      "relatedCocktailIds": [
+        "negroni",
+        "whiskey-sour",
+        "bramble",
+        "penicillin",
+        "bloody-mary"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Old fashioned glass",
+          "url": "https://en.wikipedia.org/wiki/Old_fashioned_glass",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "highball",
+      "group": "glassware",
+      "nameZh": "高球杯",
+      "nameEn": "Highball glass",
+      "summary": "比古典杯高的直筒杯，容量約 240–350 毫升，適合加冰並以氣泡水等材料補滿的長飲。",
+      "relatedCocktailIds": [
+        "mojito"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Highball glass",
+          "url": "https://en.wikipedia.org/wiki/Highball_glass",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "coupe",
+      "group": "glassware",
+      "nameZh": "淺口高腳杯",
+      "nameEn": "Coupe",
+      "summary": "杯身寬而淺，靠近杯口處較直。常用來盛裝加冰調製、濾掉冰塊後飲用的酒款。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "margarita",
+        "espresso-martini",
+        "gin-basil-smash"
+      ],
+      "sources": [
+        {
+          "title": "Riedel：What is a coupe glass",
+          "url": "https://www.riedel.com/fr/blog/education/what-is-a-coupe-glass",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "cocktail",
+      "group": "glassware",
+      "nameZh": "馬丁尼杯",
+      "nameEn": "Cocktail glass",
+      "summary": "倒錐形的高腳杯。拿著杯腳可以避免手溫讓酒變熱，寬杯口則方便聞到香氣。",
+      "relatedCocktailIds": [
+        "dry-martini"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Cocktail glass",
+          "url": "https://en.wikipedia.org/wiki/Cocktail_glass",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "group": "glassware",
+      "nameZh": "颶風杯",
+      "nameEn": "Hurricane glass",
+      "summary": "形狀像花瓶或防風燈罩，容量大。名稱來自紐奧良的颶風調酒。",
+      "relatedCocktailIds": [
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Hurricane glass",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_glass",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "shake",
+      "group": "techniques",
+      "nameZh": "搖盪",
+      "nameEn": "Shake",
+      "summary": "把材料和冰塊放進雪克杯用力搖。含果汁、鮮奶油或蛋白的酒款通常用這個方法混合。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "whiskey-sour",
+        "margarita",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "Cook's Illustrated：Home Bartending 101",
+          "url": "https://cooksillustrated.com/articles/2593-home-bartending-101",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "stir",
+      "group": "techniques",
+      "nameZh": "攪拌",
+      "nameEn": "Stir",
+      "summary": "用長匙在冰塊中輕輕攪拌。材料幾乎都是酒時通常選擇攪拌，酒液會比較清澈。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "negroni"
+      ],
+      "sources": [
+        {
+          "title": "Cook's Illustrated：Home Bartending 101",
+          "url": "https://cooksillustrated.com/articles/2593-home-bartending-101",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "group": "techniques",
+      "nameZh": "直接調製",
+      "nameEn": "Build",
+      "summary": "不經過雪克杯，依序把冰塊和材料加進飲用的杯子裡。",
+      "relatedCocktailIds": [
+        "negroni",
+        "mojito"
+      ],
+      "sources": [
+        {
+          "title": "FashionBeans：Every Cocktail Technique You Need To Know",
+          "url": "https://www.fashionbeans.com/2016/every-cocktail-technique-you-need-to-know/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "muddle",
+      "group": "techniques",
+      "nameZh": "搗壓",
+      "nameEn": "Muddle",
+      "summary": "用搗棒壓擠杯底的水果、香草或薑，讓汁液和香氣釋放出來。",
+      "relatedCocktailIds": [
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "Cook's Illustrated：Home Bartending 101",
+          "url": "https://cooksillustrated.com/articles/2593-home-bartending-101",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "group": "techniques",
+      "nameZh": "過濾",
+      "nameEn": "Strain",
+      "summary": "倒酒時用濾器擋住冰塊、碎冰或材料碎屑。再多加一層細網就是細濾。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "daiquiri",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "MasterClass：Bartending Techniques",
+          "url": "https://www.masterclass.com/articles/bartending-techniques-for-making-perfect-cocktails",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "group": "techniques",
+      "nameZh": "攪打",
+      "nameEn": "Blend",
+      "summary": "把材料和冰塊放進果汁機，打到質地均勻滑順。",
+      "relatedCocktailIds": [
+        "pina-colada"
+      ],
+      "sources": [
+        {
+          "title": "Difford's Guide：Basic techniques",
+          "url": "https://www.diffordsguide.com/g/1150/how-to-make-cocktails/basic-techniques",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sour",
+      "group": "flavors",
+      "nameZh": "酸",
+      "nameEn": "Sour",
+      "summary": "五種基本味覺之一。本站以萊姆汁、檸檬汁等酸性材料的比例和稀釋程度評估，0 是幾乎沒有，5 是主導。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "whiskey-sour"
+      ],
+      "sources": [
+        {
+          "title": "美國國家耳聾與其他溝通障礙研究所（NIDCD）：Taste Disorders",
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sweet",
+      "group": "flavors",
+      "nameZh": "甜",
+      "nameEn": "Sweet",
+      "summary": "五種基本味覺之一。本站看糖、糖漿、利口酒和果汁帶來的整體甜感，不只看加了多少糖。",
+      "relatedCocktailIds": [
+        "pina-colada",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "美國國家耳聾與其他溝通障礙研究所（NIDCD）：Taste Disorders",
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "bitter",
+      "group": "flavors",
+      "nameZh": "苦",
+      "nameEn": "Bitter",
+      "summary": "五種基本味覺之一，常來自苦味酒、咖啡或草本材料。薑的辛辣和煙燻香不算苦。",
+      "relatedCocktailIds": [
+        "negroni",
+        "espresso-martini"
+      ],
+      "sources": [
+        {
+          "title": "美國國家耳聾與其他溝通障礙研究所（NIDCD）：Taste Disorders",
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "spirit",
+      "group": "flavors",
+      "nameZh": "酒感",
+      "nameEn": "Spirit presence",
+      "summary": "表示喝起來感受到多少烈酒存在感。不是酒精濃度，酒感低的酒仍然含有酒精。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "negroni"
+      ],
+      "sources": []
+    },
+    {
+      "id": "dry",
+      "group": "flavors",
+      "nameZh": "Dry／偏乾",
+      "nameEn": "Dry",
+      "summary": "表示甜度低。用在馬丁尼時，現在通常是指香艾酒加得少。",
+      "relatedCocktailIds": [
+        "dry-martini"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Martini (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "aroma",
+      "group": "flavors",
+      "nameZh": "香氣與味覺",
+      "nameEn": "Aroma and taste",
+      "summary": "舌頭嚐到的是酸、甜、苦、鹹、鮮；柑橘、咖啡、煙燻等香氣則由鼻子感受。兩者加上溫度與口感，合起來才是風味。",
+      "relatedCocktailIds": [
+        "penicillin",
+        "bramble"
+      ],
+      "sources": [
+        {
+          "title": "美國國家耳聾與其他溝通障礙研究所（NIDCD）：Taste Disorders",
+          "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "short-long",
+      "group": "flavors",
+      "nameZh": "短飲與長飲",
+      "nameEn": "Short and long drinks",
+      "summary": "依實際份量和稀釋方式分類。短飲份量較少、味道集中；長飲加入較多果汁、氣泡水或冰，喝起來較舒緩。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "mojito"
+      ],
+      "sources": []
+    },
+    {
+      "id": "carbonation",
+      "group": "flavors",
+      "nameZh": "氣泡",
+      "nameEn": "Carbonation",
+      "summary": "來自蘇打水、可樂、氣泡酒等材料。",
+      "relatedCocktailIds": [
+        "mojito"
+      ],
+      "sources": []
+    },
+    {
+      "id": "mouthfeel",
+      "group": "flavors",
+      "nameZh": "口感",
+      "nameEn": "Mouthfeel",
+      "summary": "酒液在口中的觸感，例如輕盈、圓潤、絲滑、奶油感或泡沫感。奶油感不代表一定含有乳製品。",
+      "relatedCocktailIds": [
+        "pina-colada",
+        "espresso-martini"
+      ],
+      "sources": []
+    },
+    {
+      "id": "sour-family",
+      "group": "flavors",
+      "nameZh": "酸酒類",
+      "nameEn": "Sour family",
+      "summary": "由基酒、檸檬或萊姆汁、甜味材料三部分組成，有些版本會加蛋白。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "whiskey-sour",
+        "margarita"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia：Sour (cocktail)",
+          "url": "https://en.wikipedia.org/wiki/Sour_(cocktail)",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "spirit-forward",
+      "group": "flavors",
+      "nameZh": "烈酒主導型",
+      "nameEn": "Spirit-forward",
+      "summary": "材料大多是酒，果汁很少或完全沒有，所以酒香集中、酒感明顯。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "negroni"
+      ],
+      "sources": []
+    },
+    {
+      "id": "iba-list",
+      "group": "culture",
+      "nameZh": "IBA 官方酒單",
+      "nameEn": "IBA official cocktail list",
+      "summary": "國際調酒師協會在 1960 年提議整理一份各國通用的酒單，1961 年在挪威通過第一版，共 50 款。之後持續修訂，常作為調酒師的共同參考。",
+      "relatedCocktailIds": [
+        "daiquiri",
+        "negroni"
+      ],
+      "sources": [
+        {
+          "title": "IBA：IBA Official Cocktail List",
+          "url": "https://iba-world.com/?p=97",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "iba-categories",
+      "group": "culture",
+      "nameZh": "IBA 三大分類",
+      "nameEn": "IBA categories",
+      "summary": "IBA 把官方酒款分成 The Unforgettables、Contemporary Classics、New Era Drinks 三類。",
+      "relatedCocktailIds": [
+        "dry-martini",
+        "margarita",
+        "penicillin"
+      ],
+      "sources": [
+        {
+          "title": "IBA：The Unforgettables",
+          "url": "https://iba-world.com/cocktails/the-unforgettables/",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "title": "IBA：The Contemporary",
+          "url": "https://iba-world.com/cocktails/the-contemporary/",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "title": "IBA：The New Era",
+          "url": "https://iba-world.com/cocktails/the-new-era/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    }
+  ]
 }

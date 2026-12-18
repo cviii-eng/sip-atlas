@@ -54,11 +54,12 @@ export function categoryBadge(cocktail, data) {
 export const flavorBadge = (text) => el("span", { className: "badge badge-flavor", text });
 
 // 插畫載入失敗時換成杯型圖；杯型圖本身失敗就移除圖片，只留圖框。
-export function cocktailImage(cocktail, data, { lazy = true } = {}) {
+// decorative：旁邊已有酒名時 alt 留空，避免重複朗讀。
+export function cocktailImage(cocktail, data, { lazy = true, decorative = false } = {}) {
   const { src, alt, type } = cocktail.image ?? {};
   const img = el("img", {
     src: IMAGE_PATH.test(src ?? "") ? assetUrl(src) : null,
-    alt: alt ?? "",
+    alt: decorative ? "" : alt ?? "",
     width: 800,
     height: 1000,
     loading: lazy ? "lazy" : null,
@@ -68,7 +69,7 @@ export function cocktailImage(cocktail, data, { lazy = true } = {}) {
     if (type === "illustration" && GLASS_SVGS.has(cocktail.glass) && !img.dataset.fallback) {
       img.dataset.fallback = "1";
       img.src = assetUrl(`images/glassware/${cocktail.glass}.svg`);
-      img.alt = `${data.label("glassware", cocktail.glass)}示意圖`;
+      if (!decorative) img.alt = `${data.label("glassware", cocktail.glass)}示意圖`;
     } else {
       img.remove();
     }

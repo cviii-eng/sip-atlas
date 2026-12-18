@@ -38,15 +38,58 @@
     <main id="main" tabindex="-1">
       <div class="container page-foot-gap">
         <div class="page-head">
-          <h1 class="mb-3">調酒知識</h1>
-          <p class="mb-0">製作中</p>
+          <h1 class="mb-0">調酒知識</h1>
         </div>
-        <section id="flavors" aria-labelledby="h-flavors">
-          <h2 id="h-flavors">風味</h2>
-        </section>
-        <section id="about" class="mt-5" aria-labelledby="h-about">
-          <h2 id="h-about">關於本站</h2>
-        </section>
+        <div class="basics-layout">
+          <nav id="toc" class="basics-toc" aria-label="章節導覽">
+            <ul class="nav">
+              <li class="nav-item"><a class="nav-link" href="#bases">基酒</a></li>
+              <li class="nav-item"><a class="nav-link" href="#glassware">杯型</a></li>
+              <li class="nav-item"><a class="nav-link" href="#techniques">技法</a></li>
+              <li class="nav-item"><a class="nav-link" href="#flavors">風味</a></li>
+              <li class="nav-item"><a class="nav-link" href="#culture">文化</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">關於本站</a></li>
+            </ul>
+          </nav>
+          <div>
+            <div id="basics-status"></div>
+            <section class="basics-chapter" id="bases" aria-labelledby="h-bases">
+              <h2 id="h-bases">基酒</h2>
+              <div class="accordion accordion-flush" data-group="bases"></div>
+            </section>
+            <section class="basics-chapter" id="glassware" aria-labelledby="h-glassware">
+              <h2 id="h-glassware">杯型</h2>
+              <div class="accordion accordion-flush" data-group="glassware"></div>
+            </section>
+            <section class="basics-chapter" id="techniques" aria-labelledby="h-techniques">
+              <h2 id="h-techniques">技法</h2>
+              <div class="accordion accordion-flush" data-group="techniques"></div>
+            </section>
+            <section class="basics-chapter" id="flavors" aria-labelledby="h-flavors">
+              <h2 id="h-flavors">風味</h2>
+              <div class="accordion accordion-flush" data-group="flavors"></div>
+            </section>
+            <section class="basics-chapter" id="culture" aria-labelledby="h-culture">
+              <h2 id="h-culture">文化</h2>
+              <div class="accordion accordion-flush" data-group="culture"></div>
+            </section>
+            <section class="basics-chapter" id="about" aria-labelledby="h-about">
+              <h2 id="h-about">關於本站</h2>
+              <dl class="about-list measure">
+                <dt>資料來源</dt>
+                <dd>酒譜與分類參考 IBA（國際調酒師協會）官方公開資料。</dd>
+                <dt>風味評分</dt>
+                <dd>酸、甜、苦、酒感的分數是本站編輯依配方估計，非 IBA 評分，也不是實測數值。0 幾乎沒有、1 輕微、2 可辨識、3 明顯、4 強烈、5 主導。</dd>
+                <dt>插畫</dt>
+                <dd>本站插畫由 AI 生成，用來呈現杯型、酒色與裝飾，實際成品可能不同。</dd>
+              </dl>
+            </section>
+            <section id="basics-sources" class="basics-chapter" aria-labelledby="h-sources" hidden>
+              <h2 id="h-sources" class="h3">詞條資料來源</h2>
+              <ul class="source-list"></ul>
+            </section>
+          </div>
+        </div>
       </div>
     </main>
     <footer class="atlas-footer">
@@ -63,5 +106,6 @@
     </footer>
     <div class="toast-container position-fixed bottom-0" aria-live="polite" aria-atomic="true"></div>
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/basics.js"></script>
   </body>
 </html>

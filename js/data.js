@@ -33,6 +33,11 @@ export async function loadData() {
   return { cocktails, byId, taxonomy, label, ids };
 }
 
+// 與酒款分開載入，詳情頁讀不到詞條時仍能顯示酒譜。
+export async function loadGlossary() {
+  return (await fetchJson("glossary.json")).entries ?? [];
+}
+
 export function assetUrl(path) {
   return new URL(`../${path}`, import.meta.url).href;
 }

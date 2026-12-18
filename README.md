@@ -3,14 +3,14 @@
 結合風味推薦、IBA 經典調酒圖鑑、調酒知識與收藏的靜態網站。
 
 ## 目前狀態
-已有：規格、設計規範、54 款製作清單、29 條知識詞條草稿、資料轉換與驗證腳本、推薦與搜尋模組及測試、5 個杯型示意圖、12 款插畫 WebP、圖鑑、詳情、收藏、風味探索四頁。網站已發佈 12 款，三個 IBA 分類各 4 款。
-尚未完成：首頁、調酒知識兩頁（目前是「製作中」）、上傳到老師的個人空間。
+已有：規格、設計規範、54 款製作清單、29 條已複核的知識詞條、資料轉換與驗證腳本、推薦與搜尋模組及測試、5 個杯型示意圖、12 款插畫 WebP、六頁網站。網站已發佈 12 款，三個 IBA 分類各 4 款。
+尚未完成：上傳到老師的個人空間。
 
 ## 第一次使用
 1. 安裝 VS Code、Python 3、Node.js、Git
 2. 用 VS Code 開啟這個資料夾，安裝 Claude Code 擴充功能
 3. 在終端機執行 `python -m pip install -r requirements.txt`
-4. 執行下方「測試」的三組指令，應全部通過
+4. 執行下方「測試」的四組指令，應全部通過
 5. 從 `docs/tasks/00-overview.md` 開始
 
 ## 測試
@@ -19,8 +19,9 @@
 | 資料流程（工作簿 → JSON → 驗證） | `python -m unittest tests/test_data_pipeline.py -v` |
 | 推薦 | `node --test tests/recommend.test.mjs` |
 | 搜尋 | `node --test tests/search.test.mjs` |
+| 知識詞條連結 | `node --test tests/glossary.test.mjs` |
 
-兩組 JS 測試也可用 `npm test` 一次執行。
+三組 JS 測試也可用 `npm test` 一次執行。
 
 ## 本機預覽
 `python -m http.server 8000`，再開 http://localhost:8000/

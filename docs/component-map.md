@@ -1,7 +1,7 @@
 # 元件對照表（任務 02）
 
 來源：`docs/references/prototype/sip-atlas-handoff/`（Bootstrap 5.3.9，定稿 2026-12-18）。
-範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。任務 04 補上 `finder.html`。首頁、知識頁的元件留到任務 05 再補。
+範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。任務 04 補上 `finder.html`。任務 05 補上 `index.html` 與 `basics.html`。
 
 原型只取版面與樣式。class 名稱沿用原型，CSS 重寫進 `css/style.css`，不複製原型的內嵌 `style`、假資料或 `states/` 的 HTML。
 
@@ -100,7 +100,27 @@
 | 同分展開 | 探索 | `.tie-bar`＋`.collapse#ties`（Bootstrap Collapse） | line | `finder.js` |
 | 無結果 | 探索 | `.empty`＋清除該組條件的按鈕 | 同空狀態 | `finder.js` |
 
-原型的初始主視覺 `hero-plate.webp` 未放，等任務 05 轉出首頁主圖再決定。
+探索頁沒有放原型的初始主視覺 `hero-plate.webp`。標題下的說明句在任務 05 刪除。
+
+## 首頁 index.html（任務 05）
+
+| 原型元件 | 使用頁面 | Bootstrap 元件與 class | `--atlas-*` 變數 | 負責 JS |
+|---|---|---|---|---|
+| 主視覺 | 首頁 | `.home-hero`、`.home-title`、`.home-cta`＋`.btn` | display-font、heading-zh、muted | 無（靜態 HTML） |
+| 分類入口 | 首頁 | `.row.row-cols-lg-3`、`.cat-entry`＋`.stretched-link` | surface、line、art-paper、control-line、focus | `home.js` |
+| 精選酒款 | 首頁 | 共用酒卡網格；順序取自 `recommend.js` 的精選模式 | 同酒卡 | `home.js`＋`cards.js` |
+| 認識風味 | 首頁 | `.flavor-links` | line | 無（靜態 HTML） |
+| 讀取中、失敗 | 首頁 | 同圖鑑 | 同圖鑑 | `home.js` |
+
+## 調酒知識 basics.html（任務 05）
+
+| 原型元件 | 使用頁面 | Bootstrap 元件與 class | `--atlas-*` 變數 | 負責 JS |
+|---|---|---|---|---|
+| 章節導覽 | 知識 | `.nav.basics-toc`，六項（原型五項加「關於本站」） | soft-blue、ink、accent、control-line | `basics.js`（目前章節） |
+| 詞條 | 知識 | `.accordion.accordion-flush`、`.collapse` | line、ink、muted、focus | `basics.js` |
+| 相關酒款 | 知識 | `.term-drinks`，最多 3 款 | art-paper、line | `basics.js`＋`cards.js` |
+| 關於本站 | 知識 | `#about`、`dl.about-list` | ink | 無（靜態 HTML） |
+| 詞條資料來源 | 知識 | `.source-list` | 無 | `basics.js` |
 
 ## JS 分工
 
@@ -111,7 +131,8 @@
 | `js/search.js` | 7.1 正規化與搜尋、篩選、排序、網址參數 parse／serialize | 否 |
 | `js/cards.js` | `renderCard(cocktail, options)`、收藏鍵綁定、`showToast` | 是 |
 | `js/recommend.js` | 7.3 推薦排名與香氣款數 | 否 |
-| `js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
+| `js/glossary.js` | 酒款欄位對應知識詞條錨點 | 否 |
+| `js/home.js`、`js/basics.js`、`js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
 
 `search.js` 不在任務清單，但規格 7.1 要求搜尋可單獨驗證，所以拆出。
 
@@ -146,7 +167,7 @@
 | 1 | 杯型示意 | 卡片與詳情頁都不顯示文字，只在圖片 alt 寫「古典杯示意圖」等 |
 | 2 | 過敏原 | 照 spec：含有、可能含有都列，以「；」分隔 |
 | 3 | 本站編輯評分 | 詳情頁不顯示（2026-12-18 修訂，原為風味輪廓下一行連結）；評分說明只放在 basics.html#about |
-| 4 | 頁尾 | 照原型，加「關於本站」連到 `basics.html#about`；資料來源、評分方式、AI 插畫說明在任務 05 寫進該段 |
+| 4 | 頁尾 | 照原型，加「關於本站」連到 `basics.html#about`；資料來源、評分方式、AI 插畫說明寫在該段 |
 | 5 | 取消收藏可復原 | 做，Toast 附「復原」，回到原本順序 |
 | 6 | 導覽列收藏款數 | 不做 |
 | 7 | 酒名主從 | 英文在上、中文在下 |
@@ -154,10 +175,12 @@
 | 9 | 杯型、技法、裝飾 | 放在「飲用型態與口感」 |
 | 10 | 篩選側欄寬 | 250px |
 | 11 | 寫死色值 | 見上表 |
+| 12 | 首頁主標與主按鈕 | 主標改為「Flavors & Classic Recipes」，字級與主按鈕照原型，主標下加一句「探索調酒的風味與酒譜。」；分類不放短描述 |
+| 13 | 知識頁 | 版面照原型，條目、文字、來源用工作簿的 29 條；加「關於本站」 |
 
 ## 資料與素材缺口（只回報，不補造）
 
 - 三款種子 `story` 都是 null：「文化與故事」整段省略，資料來源改全寬。原型的 Negroni 故事不搬。
 - 12 款插畫已審核（2026-12-18），工作簿改為 illustration；已發佈的 12 款都顯示插畫，載入失敗時改用杯型圖。
-- 網站 `data/glossary.json` 為 0 筆，basics.html 本任務是「製作中」頁；詳情頁連往知識詞條的連結先指向 `basics.html`。
+- `data/glossary.json` 有 29 條。家族的開胃型、氣泡長飲類、熱帶、咖啡、鹹鮮沒有詞條，詳情頁只顯示文字。白蘭地沒有詞條，已發佈酒款也沒用到。
 - `images/glassware/` 沒有 collins、unknown 的 SVG；現有 12 款用不到。

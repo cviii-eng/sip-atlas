@@ -6,6 +6,8 @@
 透明背景或其他比例的原圖使用預設高度。
 貼上時保留主體（杯子、裝飾、接觸陰影與其包住的範圍），周圍紙面漸層淡入 #FCF4E8，
 並檢查貼上範圍邊緣內外的色差。
+
+--hero 另外把母圖轉成首頁主圖 images/brand/hero-plate.webp，底色換成頁面紙色 #F7F2E7。
 """
 import argparse
 import math
@@ -19,6 +21,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "art" / "originals"
 TARGET = ROOT / "images" / "cocktails"
 PAPER = (0xFC, 0xF4, 0xE8)
+HERO_SOURCE = ROOT / "docs" / "references" / "illustration-reference.png"
+HERO_TARGET = ROOT / "images" / "brand" / "hero-plate.webp"
+HERO_PAPER = (0xF7, 0xF2, 0xE7)  # --atlas-paper，主圖直接放在頁面上、沒有圖框
+HERO_WIDTH = 1200
+HERO_MARGIN = 0.03     # 內容四周留白占裁切寬度
 SIZE = (800, 1000)
 MAX_SHIFT = 14
 
@@ -42,10 +49,10 @@ def corner_colour(image):
     return tuple(sorted(c[i] for c in corners)[2] for i in range(3))
 
 
-def match_paper(image, paper):
+def match_paper(image, paper, target=PAPER):
     table = []
     for channel in range(3):
-        gain = PAPER[channel] / paper[channel]
+        gain = target[channel] / paper[channel]
         table += [min(255, round(v * gain)) for v in range(256)]
     return image.point(table)
 
@@ -296,6 +303,24 @@ def convert(path, quality, height_fraction):
     return output, mode, warnings, seam
 
 
+def convert_hero(quality):
+    with Image.open(HERO_SOURCE) as opened:
+        image = opened.convert("RGB")
+    image = match_paper(image, corner_colour(image))
+    box, _ = subject_box(ink_mask(image))
+    if box is None:
+        sys.exit("母圖找不到內容")
+    margin = round((box[2] - box[0]) * HERO_MARGIN)
+    image = image.crop((max(0, box[0] - margin), max(0, box[1] - margin),
+                        min(image.width, box[2] + margin), min(image.height, box[3] + margin)))
+    image = image.resize((HERO_WIDTH, round(image.height * HERO_WIDTH / image.width)), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB", image.size, PAPER)
+    canvas.paste(image, (0, 0), fade_alpha(keep_mask(image)))
+    HERO_TARGET.parent.mkdir(parents=True, exist_ok=True)
+    match_paper(canvas, PAPER, HERO_PAPER).save(HERO_TARGET, "WEBP", quality=quality, method=6)
+    print(f"{HERO_TARGET.relative_to(ROOT)}  {HERO_TARGET.stat().st_size // 1024} KB  {image.width}×{image.height}")
+
+
 def parse_heights(values):
     heights = {}
     for value in values:
@@ -315,7 +340,11 @@ def main():
     parser.add_argument("--quality", type=int, default=86)
     parser.add_argument("--height", action="append", default=[], metavar="ID=比例",
                         help="裁切重排時，該張內容占畫布高度的比例，可重複指定")
+    parser.add_argument("--hero", action="store_true", help="只轉換首頁主圖，不處理酒款插畫")
     args = parser.parse_args()
+    if args.hero:
+        convert_hero(args.quality)
+        return
     heights = parse_heights(args.height)
 
     files = sorted(p for p in SOURCE.glob("*") if p.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"})
