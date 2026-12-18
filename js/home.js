@@ -1,13 +1,12 @@
 import { loadData } from "./data.js";
-import { cocktailImage, el, errorAlert, loadingGrid, renderCardGrid } from "./cards.js";
-import { rankCocktails } from "./recommend.js";
+import { cocktailImage, cocktailUrl, el, errorAlert, icon, loadingGrid } from "./cards.js";
+import { sortCocktails } from "./search.js";
 
 const root = document.getElementById("home-data");
 const GRID = "row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4";
-const NO_PREFERENCE = { base: null, taste: { sour: null, sweet: null, bitter: null, spirit: null }, aromas: [] };
+const CAROUSEL_ID = "featured";
 
-// 全不拘時 rankCocktails 依精選順序回傳，並排除未校準的酒款。
-const featured = (cocktails) => rankCocktails(cocktails, NO_PREFERENCE).primary.map(({ cocktail }) => cocktail);
+const featured = (cocktails) => sortCocktails(cocktails.filter((c) => Number.isInteger(c.featuredRank)), "featured");
 
 function categoryEntry(category, data) {
   const drinks = data.cocktails.filter((c) => c.ibaCategory === category.id);
@@ -29,6 +28,54 @@ function categoryEntry(category, data) {
   ]);
 }
 
+function slide(cocktail, index, total, data) {
+  return el("div", {
+    className: index === 0 ? "carousel-item active" : "carousel-item",
+    role: "group", "aria-label": `第 ${index + 1} 款，共 ${total} 款`,
+  }, [
+    el("article", { className: "feature-slide" }, [
+      el("div", { className: "art-frame" }, [cocktailImage(cocktail, data)]),
+      el("div", { className: "feature-body" }, [
+        el("div", {}, [
+          el("h3", { className: "cocktail-name-en feature-en mb-1", lang: "en", text: cocktail.nameEn }),
+          el("p", { className: "cocktail-name-zh mb-0", text: cocktail.nameZh }),
+        ]),
+        el("p", { className: "mb-0", text: cocktail.intro }),
+        el("a", {
+          className: "btn btn-outline-primary", href: cocktailUrl(cocktail.id),
+          "aria-label": `看 ${cocktail.nameZh} ${cocktail.nameEn} 的酒譜`, text: "看酒譜",
+        }),
+      ]),
+    ]),
+  ]);
+}
+
+function carouselButton(direction, label, path) {
+  return el("button", {
+    type: "button", className: "btn btn-outline-primary feature-step", "aria-label": label,
+    "data-bs-target": `#${CAROUSEL_ID}`, "data-bs-slide": direction,
+  }, [icon(path)]);
+}
+
+function renderCarousel(cocktails, data) {
+  const carousel = el("div", { id: CAROUSEL_ID, className: "carousel slide", "data-bs-interval": "false" }, [
+    el("div", { className: "carousel-inner", "aria-live": "polite" },
+      cocktails.map((c, index) => slide(c, index, cocktails.length, data))),
+    el("div", { className: "feature-controls" }, [
+      carouselButton("prev", "上一款", "M15 5l-7 7 7 7"),
+      el("div", { className: "carousel-indicators" }, cocktails.map((c, index) => el("button", {
+        type: "button", className: index === 0 ? "active" : null, "aria-current": index === 0 ? "true" : null,
+        "aria-label": `第 ${index + 1} 款 ${c.nameEn}`,
+        "data-bs-target": `#${CAROUSEL_ID}`, "data-bs-slide-to": index,
+      }))),
+      carouselButton("next", "下一款", "M9 5l7 7-7 7"),
+    ]),
+  ]);
+  // 內容是載入後才插入，要先建立實例才能左右滑。
+  window.bootstrap.Carousel.getOrCreateInstance(carousel, { interval: false, ride: false, touch: true });
+  return carousel;
+}
+
 function render(data) {
   root.replaceChildren(
     el("section", { className: "home-section", "aria-labelledby": "home-cats" }, [
@@ -41,7 +88,7 @@ function render(data) {
         el("h2", { id: "home-feat", className: "mb-0", text: "精選酒款" }),
         el("a", { className: "d-inline-block py-2", href: "library.html", text: `看全部 ${data.cocktails.length} 款` }),
       ]),
-      renderCardGrid(featured(data.cocktails), data, { className: GRID }),
+      renderCarousel(featured(data.cocktails), data),
     ]),
   );
 }

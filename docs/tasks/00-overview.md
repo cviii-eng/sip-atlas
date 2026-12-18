@@ -16,7 +16,8 @@
 | 8 | 你、GPT | 複核其餘 9 款與插畫 | 12 款通過審核 |
 | 9 | CC | `06-twelve-drinks.md` | 12 款上線 |
 | 10 | Codex 或新的 CC 對話 | `07-review.md` | 問題已修正並重測 |
-| 11 | CC | `08-delivery.md` | 可以繳交 |
+| 11 | CC | `09-course-components.md` | 課程要求的元件、影片與地圖可用 |
+| 12 | CC | `08-delivery.md` | 可以繳交 |
 
 完成 12 款後，有時間再以同樣方式擴充到 30、54 款。
 

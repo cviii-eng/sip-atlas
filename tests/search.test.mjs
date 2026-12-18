@@ -91,13 +91,13 @@ test("排序：A–Z、Z–A 不分大小寫，精選優先後再依英文名", 
   assert.deepEqual(ids(sortCocktails(list, "featured")), ["beta", "alpha", "piña", "tommys"]);
 });
 
-test("分頁每頁 12 款，頁碼夾到有效範圍", () => {
+test("分頁每頁 6 款，頁碼夾到有效範圍", () => {
   const many = Array.from({ length: 30 }, (_, i) => i);
-  assert.deepEqual(paginate(many, 3), { page: 3, pageCount: 3, items: many.slice(24) });
-  assert.equal(paginate(many, 99).page, 3);
+  assert.deepEqual(paginate(many, 5), { page: 5, pageCount: 5, items: many.slice(24) });
+  assert.equal(paginate(many, 99).page, 5);
   assert.equal(paginate(many, 0).page, 1);
   assert.deepEqual(paginate([], 2), { page: 1, pageCount: 1, items: [] });
-  assert.equal(paginate(Array.from({ length: 54 }), 1).pageCount, 5);
+  assert.equal(paginate(Array.from({ length: 54 }), 1).pageCount, 9);
 });
 
 test("款數只套用其他組條件", () => {

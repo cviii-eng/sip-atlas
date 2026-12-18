@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "videos": [
+    {
+      "cocktailId": "daiquiri",
+      "youtubeId": "Vyi1YUSRyk4",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/daiquiri/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "negroni",
+      "youtubeId": "_bcC-cRWP4I",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/negroni/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "dry-martini",
+      "youtubeId": "e9A5YX6BUzM",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/dry-martini/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "whiskey-sour",
+      "youtubeId": "TAtL-m4iQw0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/whiskey-sour/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "margarita",
+      "youtubeId": "cKqcp0NORK0",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/margarita/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "mojito",
+      "youtubeId": "Mgw_nE1ZQsE",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/mojito/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "pina-colada",
+      "youtubeId": "Q60iH34gBRw",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/pina-colada/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "bloody-mary",
+      "youtubeId": "SLj0vs3Hu2E",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/bloody-mary/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "espresso-martini",
+      "youtubeId": "P9znTX7DrRk",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/espresso-martini/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "bramble",
+      "youtubeId": "N0SBJ_Oe54I",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/bramble/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "gin-basil-smash",
+      "youtubeId": "3T0zb0pXTfg",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/gin-basil-smash/",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "cocktailId": "penicillin",
+      "youtubeId": "crswfLbasVE",
+      "ibaUrl": "https://iba-world.com/iba-cocktail/penicillin/",
+      "checkedAt": "2026-12-18"
+    }
+  ],
+  "origins": [
+    {
+      "cocktailId": "daiquiri",
+      "place": "古巴",
+      "note": "1898 年前後，一般認為由工程師 Jennings Cox 調製",
+      "lat": 21.52,
+      "lng": -77.78,
+      "sources": [
+        {
+          "title": "Wikipedia：Daiquiri",
+          "url": "https://en.wikipedia.org/wiki/Daiquiri",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "mojito",
+      "place": "古巴哈瓦那",
+      "note": "確切來歷仍有不同說法",
+      "lat": 23.11,
+      "lng": -82.37,
+      "sources": [
+        {
+          "title": "Wikipedia：Mojito",
+          "url": "https://en.wikipedia.org/wiki/Mojito",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "negroni",
+      "place": "義大利佛羅倫斯",
+      "note": "最常見的說法是 1919 年誕生於 Caffè Casoni，但仍有爭議",
+      "lat": 43.77,
+      "lng": 11.26,
+      "sources": [
+        {
+          "title": "Wikipedia：Negroni",
+          "url": "https://en.wikipedia.org/wiki/Negroni",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "pina-colada",
+      "place": "波多黎各聖胡安",
+      "note": "發明者有多種說法",
+      "lat": 18.47,
+      "lng": -66.11,
+      "sources": [
+        {
+          "title": "Wikipedia：Piña colada",
+          "url": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "bramble",
+      "place": "倫敦 Soho",
+      "note": "1980 年代中期，Dick Bradsell，Fred's Club",
+      "lat": 51.51,
+      "lng": -0.14,
+      "sources": [
+        {
+          "title": "The Spirits Business：Top 10 modern classic cocktails",
+          "url": "https://www.thespiritsbusiness.com/2017/05/top-10-modern-classic-cocktails/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "espresso-martini",
+      "place": "倫敦 Soho",
+      "note": "1980 年代，Dick Bradsell",
+      "lat": 51.51,
+      "lng": -0.14,
+      "sources": [
+        {
+          "title": "The Spirits Business：Top 10 modern classic cocktails",
+          "url": "https://www.thespiritsbusiness.com/2017/05/top-10-modern-classic-cocktails/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "gin-basil-smash",
+      "place": "德國漢堡",
+      "note": "2008 年，Joerg Meyer，Le Lion",
+      "lat": 53.55,
+      "lng": 9.99,
+      "sources": [
+        {
+          "title": "The Spirits Business：Top 10 modern classic cocktails",
+          "url": "https://www.thespiritsbusiness.com/2017/05/top-10-modern-classic-cocktails/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "cocktailId": "penicillin",
+      "place": "美國紐約",
+      "note": "2005 年，Sam Ross，Milk & Honey",
+      "lat": 40.71,
+      "lng": -74.01,
+      "sources": [
+        {
+          "title": "The Spirits Business：Top 10 modern classic cocktails",
+          "url": "https://www.thespiritsbusiness.com/2017/05/top-10-modern-classic-cocktails/",
+          "checkedAt": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

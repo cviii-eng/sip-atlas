@@ -28,7 +28,7 @@ STATUS_COLUMNS = [
 def validate_data_dir(data_dir: Path) -> int:
     report = sw.Report()
     docs = {}
-    for name in ("cocktails.json", "taxonomy.json", "glossary.json"):
+    for name in ("cocktails.json", "taxonomy.json", "glossary.json", "culture.json"):
         path = data_dir / name
         try:
             docs[name] = json.loads(path.read_text(encoding="utf-8"))
@@ -37,7 +37,8 @@ def validate_data_dir(data_dir: Path) -> int:
         except json.JSONDecodeError as exc:
             report.error(name, "檔案", f"JSON 格式錯誤：{exc}")
     if not report.errors:
-        sw.check_dataset(docs["cocktails.json"], docs["taxonomy.json"], docs["glossary.json"], sw.ROOT, report)
+        sw.check_dataset(docs["cocktails.json"], docs["taxonomy.json"], docs["glossary.json"], docs["culture.json"],
+                         sw.ROOT, report)
     report.print()
     return 1 if report.errors else 0
 
@@ -55,6 +56,9 @@ def validate_workbook(path: Path, milestone: int) -> int:
             if cid not in ctx["known_ids"]:
                 workbook_report.error(eid, "知識詞條.關聯酒款", f"「{cid}」不在 54款製作清單")
         ctx["resolver"].resolve_many(row.get("來源 URL（| 分隔）"), eid, "知識詞條.來源")
+
+    culture = sw.build_culture(workbook, ctx, ctx["known_ids"])
+    sw.check_culture(culture, ctx["known_ids"], workbook_report)
 
     drafts = [r for r in workbook["list"] if (sw.to_int_or_raw(r.get("累計里程碑")) or 0) <= milestone]
     print(f"檢查工作簿 {path.name}：累計里程碑 {milestone} 以內的 {len(drafts)} 款")

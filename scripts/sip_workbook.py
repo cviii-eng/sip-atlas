@@ -17,6 +17,7 @@ DEFAULT_DATA_DIR = ROOT / "data"
 SCHEMA_VERSION = 2
 TAXONOMY_SCHEMA_VERSION = 1
 GLOSSARY_SCHEMA_VERSION = 1
+CULTURE_SCHEMA_VERSION = 1
 
 TAXONOMY_GROUPS = [
     "categories", "bases", "aromas", "glassware", "techniques", "units", "collections",
@@ -33,6 +34,8 @@ PUBLISHED = "已發佈"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+YOUTUBE_URL_RE = re.compile(r"^https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})$")
+YOUTUBE_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 IBA_RECIPE_RE = re.compile(r"^https://iba-world\.com/iba-cocktail/[^/]+/?$")
 
 SHEET_LIST = "54款製作清單"
@@ -41,6 +44,8 @@ SHEET_STEPS = "調製步驟"
 SHEET_TAXONOMY = "詞彙字典"
 SHEET_GLOSSARY = "知識詞條"
 SHEET_SOURCES = "來源清單"
+SHEET_VIDEOS = "影片"
+SHEET_ORIGINS = "起源地"
 
 
 def use_utf8_output() -> None:
@@ -117,6 +122,8 @@ def load_workbook(path: Path, report: Report) -> dict:
             "taxonomy": read_sheet(wb, SHEET_TAXONOMY, report),
             "glossary": read_sheet(wb, SHEET_GLOSSARY, report),
             "sources": read_sheet(wb, SHEET_SOURCES, report),
+            "videos": read_sheet(wb, SHEET_VIDEOS, report),
+            "origins": read_sheet(wb, SHEET_ORIGINS, report),
         }
     finally:
         wb.close()
@@ -427,6 +434,46 @@ def build_glossary(workbook: dict, ctx: dict, published_ids: set) -> dict:
     return {"schemaVersion": GLOSSARY_SCHEMA_VERSION, "entries": entries}
 
 
+def build_culture(workbook: dict, ctx: dict, published_ids: set) -> dict:
+    report: Report = ctx["report"]
+    skipped = 0
+
+    def rows(sheet: str, key: str):
+        nonlocal skipped
+        for row in workbook[key]:
+            cid = to_text(row.get("酒款 ID"))
+            if cid not in ctx["known_ids"]:
+                report.error(str(cid), f"{sheet}.酒款 ID", f"第 {row['_row']} 列不在 54款製作清單")
+            elif cid in published_ids:
+                yield cid, row
+            else:
+                skipped += 1
+
+    videos = []
+    for cid, row in rows(SHEET_VIDEOS, "videos"):
+        url = to_text(row.get("YouTube 網址"))
+        match = YOUTUBE_URL_RE.match(url or "")
+        if not match:
+            report.error(cid, f"{SHEET_VIDEOS}.YouTube 網址", f"必須是 https://www.youtube.com/watch?v=<影片 id>：{url}")
+        videos.append({
+            "cocktailId": cid,
+            "youtubeId": match.group(1) if match else None,
+            "ibaUrl": to_text(row.get("IBA 原頁")),
+            "checkedAt": to_date(row.get("核對日期")),
+        })
+    origins = [{
+        "cocktailId": cid,
+        "place": to_text(row.get("地點")),
+        "note": to_text(row.get("說明")),
+        "lat": to_number_or_raw(row.get("緯度")),
+        "lng": to_number_or_raw(row.get("經度")),
+        "sources": ctx["resolver"].resolve_many(row.get("來源 URL（| 分隔）"), cid, f"{SHEET_ORIGINS}.來源"),
+    } for cid, row in rows(SHEET_ORIGINS, "origins")]
+    if skipped:
+        report.info(f"影片與起源地略過 {skipped} 筆未發佈酒款")
+    return {"schemaVersion": CULTURE_SCHEMA_VERSION, "videos": videos, "origins": origins}
+
+
 # ---------- 驗證（spec 6.2） ----------
 
 def is_int(value) -> bool:
@@ -643,7 +690,7 @@ def check_cocktail(c: dict, tx: dict[str, set], root: Path, report: Report, requ
             report.error(cid, "glass", f"後備杯型 SVG不存在：{fallback}")
 
 
-def check_dataset(cocktails_doc, taxonomy: dict, glossary: dict, root: Path, report: Report) -> None:
+def check_dataset(cocktails_doc, taxonomy: dict, glossary: dict, culture: dict, root: Path, report: Report) -> None:
     check_taxonomy(taxonomy, report)
     tx = taxonomy_ids(taxonomy)
 
@@ -671,6 +718,7 @@ def check_dataset(cocktails_doc, taxonomy: dict, glossary: dict, root: Path, rep
             ranks.setdefault(rank, cid)
 
     check_glossary(glossary, seen_ids, report)
+    check_culture(culture, seen_ids, report)
     check_milestone(cocktails, tx, report)
 
 
@@ -695,6 +743,56 @@ def check_glossary(glossary: dict, published_ids: set, report: Report) -> None:
                 report.error(str(eid), "relatedCocktailIds", f"「{cid}」不是已發佈酒款")
         for i, source in enumerate(entry.get("sources") or []):
             check_source(source, str(eid), f"sources[{i}]", report)
+
+
+def check_culture(culture: dict, published_ids: set, report: Report) -> None:
+    if not isinstance(culture, dict) or culture.get("schemaVersion") != CULTURE_SCHEMA_VERSION:
+        report.error("culture.json", "schemaVersion", f"必須是 {CULTURE_SCHEMA_VERSION}")
+        return
+    for key in ("videos", "origins"):
+        entries = culture.get(key)
+        if not isinstance(entries, list):
+            report.error("culture.json", key, "必須是陣列")
+            continue
+        seen = set()
+        for entry in entries:
+            cid = str(entry.get("cocktailId"))
+            if cid not in published_ids:
+                report.error(cid, f"{key}.cocktailId", "不是已發佈酒款")
+            if cid in seen:
+                report.error(cid, f"{key}.cocktailId", "同一款重複")
+            seen.add(cid)
+            if key == "videos":
+                check_video(entry, cid, report)
+            else:
+                check_origin(entry, cid, report)
+
+
+def check_video(entry: dict, cid: str, report: Report) -> None:
+    youtube_id = entry.get("youtubeId")
+    if not isinstance(youtube_id, str) or not YOUTUBE_ID_RE.match(youtube_id):
+        report.error(cid, "videos.youtubeId", f"不是有效的 YouTube 影片 id：{youtube_id}")
+    iba_url = entry.get("ibaUrl")
+    if not isinstance(iba_url, str) or not IBA_RECIPE_RE.match(iba_url):
+        report.error(cid, "videos.ibaUrl", f"不是 IBA 酒譜頁：{iba_url}")
+    if not is_iso_date(entry.get("checkedAt")):
+        report.error(cid, "videos.checkedAt", f"缺核對日期或不是 YYYY-MM-DD：{entry.get('checkedAt')}")
+
+
+def check_origin(entry: dict, cid: str, report: Report) -> None:
+    for field in ("place", "note"):
+        if not is_nonempty_str(entry.get(field)):
+            report.error(cid, f"origins.{field}", "必填，不可空白")
+    for field, limit in (("lat", 90), ("lng", 180)):
+        value = entry.get(field)
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or abs(value) > limit:
+            report.error(cid, f"origins.{field}", f"必須是 -{limit} 到 {limit} 的數字：{value}")
+    sources = entry.get("sources")
+    if not isinstance(sources, list) or not sources:
+        report.error(cid, "origins.sources", "至少一個來源")
+        return
+    for i, source in enumerate(sources):
+        check_source(source, cid, f"origins.sources[{i}]", report)
 
 
 def check_milestone(cocktails: list, tx: dict[str, set], report: Report) -> None:

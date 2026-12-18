@@ -1,4 +1,4 @@
-"""從 content/sip-atlas.xlsx 產生 data/cocktails.json、taxonomy.json、glossary.json。
+"""從 content/sip-atlas.xlsx 產生 data/cocktails.json、taxonomy.json、glossary.json、culture.json。
 
 只輸出「發佈＝已發佈」的酒款。任何錯誤都不寫檔，避免留下一半更新的資料。
 用法：python scripts/export-workbook.py [--workbook 路徑] [--out 資料夾]
@@ -55,8 +55,9 @@ def main() -> int:
 
     published_ids = {c["id"] for c in cocktails}
     glossary = sw.build_glossary(workbook, ctx, published_ids)
+    culture = sw.build_culture(workbook, ctx, published_ids)
     cocktails_doc = {"schemaVersion": sw.SCHEMA_VERSION, "cocktails": cocktails}
-    sw.check_dataset(cocktails_doc, ctx["taxonomy"], glossary, sw.ROOT, report)
+    sw.check_dataset(cocktails_doc, ctx["taxonomy"], glossary, culture, sw.ROOT, report)
 
     if not cocktails:
         report.info("工作簿沒有「發佈＝已發佈」的酒款，cocktails.json 輸出空陣列")
@@ -70,8 +71,9 @@ def main() -> int:
         "cocktails.json": cocktails_doc,
         "taxonomy.json": ctx["taxonomy"],
         "glossary.json": glossary,
+        "culture.json": culture,
     })
-    print(f"已輸出 {len(cocktails)} 款酒、{len(glossary['entries'])} 筆知識詞條到 {args.out}")
+    print(f"已輸出 {len(cocktails)} 款酒、{len(glossary['entries'])} 筆知識詞條、{len(culture['videos'])} 支影片、{len(culture['origins'])} 個起源地到 {args.out}")
     return 0
 
 

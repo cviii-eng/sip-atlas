@@ -62,4 +62,19 @@
 - 詞彙字典 → `data/taxonomy.json`
 - 知識詞條 → `data/glossary.json`，只輸出「複核狀態（不輸出）」為「已完成」的詞條
 - 詞條的來源可以空白，代表本站自訂說明，輸出 `sources: []`
+- 影片、起源地 → `data/culture.json`，見下表
 - `relatedCocktailIds` 先確認 id 存在於工作簿，輸出時只保留已發佈的酒款，略過的數量列為提示
+
+## 影片、起源地 → culture.json
+
+| 工作表 | 工作簿欄位 | JSON |
+|---|---|---|
+| 影片 | 酒款 ID | `videos[].cocktailId` |
+| 影片 | YouTube 網址（`https://www.youtube.com/watch?v=<影片 id>`） | `videos[].youtubeId` |
+| 影片 | IBA 原頁、核對日期 | `videos[].ibaUrl`、`videos[].checkedAt` |
+| 起源地 | 酒款 ID | `origins[].cocktailId` |
+| 起源地 | 地點、說明 | `origins[].place`、`origins[].note` |
+| 起源地 | 緯度、經度 | `origins[].lat`、`origins[].lng` |
+| 起源地 | 來源 URL | `origins[].sources[]`，規則同「來源」一節 |
+
+兩表的列順序就是頁面順序。未發佈的酒款不輸出，略過的筆數列為提示。

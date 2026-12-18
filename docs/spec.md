@@ -11,7 +11,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 核心體驗：從口味 → 推薦理由 → 酒款詳情 → 收藏 → 隨時回訪。
 - 次要體驗：從 IBA 分類、基酒或香氣探索 → 搜尋與比較 → 閱讀相關知識。
 - 專題亮點：可解釋的推薦演算法、結構化資料、互動表單、RWD、Bootstrap 元件、自製一致插畫、來源可追溯。
-- 成功條件：初次使用者能在手機上完成核心體驗；所有已發佈酒款均有有效的資料與詳情連結；推薦理由與輸入、資料相符；六頁有一致的導覽與設計系統。
+- 成功條件：初次使用者能在手機上完成核心體驗；所有已發佈酒款均有有效的資料與詳情連結；推薦理由與輸入、資料相符；七頁有一致的導覽與設計系統。
 - 站名 Sip Atlas；中文副標「經典調酒風味圖鑑」。
 - 展示用一句話：「從你喜歡的風味，找到值得認識的經典。」
 
@@ -29,7 +29,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 
 中英文名、搜尋別名、IBA 分類、主要基酒（可多值）、酸、甜、苦、酒感四軸的本站評分及理由、香氣標籤、長短飲與氣泡型態、口感、白話短介、材料及用量單位、依序整理的調製步驟、杯型與技法、裝飾、配方過敏原資訊及查核狀態、官方個別酒譜網址、最後核對日期、插畫與替代文字。每款均使用共用詳情模板。
 
-最低交付為 12 款完整酒譜、四軸風味校準、12 張專屬插畫與六頁功能；可擴到 30 款完整內容及視時程再擴 54 款。超出首批若圖輯尚未完成，可用核對過的共用杯型圖；圖上不加文字，以 alt 註明杯型示意（例如「古典杯示意圖」）。首批故事優先整理（例如 80–160 字），有獨立可信來源才刊出；依實際完成篇數呈現。未完成的酒款留在工作簿草稿，不為湊數發布。
+最低交付為 12 款完整酒譜、四軸風味校準、12 張專屬插畫與七頁功能；可擴到 30 款完整內容及視時程再擴 54 款。超出首批若圖輯尚未完成，可用核對過的共用杯型圖；圖上不加文字，以 alt 註明杯型示意（例如「古典杯示意圖」）。首批故事優先整理（例如 80–160 字），有獨立可信來源才刊出；依實際完成篇數呈現。未完成的酒款留在工作簿草稿，不為湊數發布。
 
 ### 2.2 分類、選集與未來擴充
 
@@ -70,8 +70,8 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 
 ## 3. 資訊架構
 
-首頁、風味探索、圖鑑、調酒知識、收藏為五個全站主導覽標籤；酒款詳情是一種可由酒卡或網址進入的第六頁。首頁 logo 回首頁。
-全站頁尾顯示站名、「酒譜與分類參考 IBA 官方公開資料」、「關於本站」連結（basics.html#about）及「未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車」教育性文字。資料來源、風味評分方式與 AI 插畫說明集中在 basics.html#about。主導覽標示當前頁（aria-current）；詳情頁將圖鑑標示為上層。每頁用主標題、main、合理 h2/h3 階層、可見鍵盤焦點及跳至主要內容連結。
+主導覽七項，順序為首頁、風味探索、調酒圖鑑、調酒知識、調酒文化、收藏、關於作者。「調酒圖鑑」是下拉選單的按鈕，選項為全部酒款（library.html）與三個 IBA 分類（library.html?category=對應代碼）。「關於作者」以新分頁開啟 https://drchao.nuk.edu.tw/~a1126150/homework/myself.html。網站共七頁，酒款詳情由酒卡或網址進入。首頁 logo 回首頁。
+全站頁尾顯示站名、「酒譜與分類參考 IBA 官方公開資料」、「關於本站」連結（basics.html#about）、「關於作者」連結及「未滿 18 歲請勿飲酒｜飲酒過量有害健康｜酒後不開車」教育性文字。資料來源、風味評分方式與 AI 插畫說明集中在 basics.html#about。主導覽標示當前頁（aria-current）；詳情頁將圖鑑標示為上層。每頁用主標題、main、合理 h2/h3 階層、可見鍵盤焦點及跳至主要內容連結。
 
 ### 3.1 首頁 index.html
 
@@ -79,7 +79,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 
 - Hero：副標「經典調酒風味圖鑑」、主標「Flavors & Classic Recipes」、一句「探索調酒的風味與酒譜。」、主要按鈕「風味探索」→ finder.html、次要按鈕「瀏覽調酒圖鑑」→ library.html；一張核對後的主視覺插畫。
 - 三個 IBA 分類入口：只顯示類別名稱（中英文）、該類酒款插畫與已發佈數量（由資料計算），不放短描述；連到 library.html?category=對應代碼。
-- 精選酒款：3 張共用酒卡，從已發布、已校準資料挑選，風味有差異。
+- 精選酒款：輪播，列出有精選排序的已發佈酒款，依 featuredRank 排列；目前 6 款為 Daiquiri、Negroni、Mojito、Espresso Martini、Bramble、Pina Colada。每張放插畫、中英文酒名、酒款簡介與酒譜連結。不自動播放；可用前後按鈕、指示點與手機左右滑換張。各張高度一致，換張時頁面不移動。
 - 認識風味的簡短入口：連到 basics.html 的 sour、spirit、aroma、short-long 詞條。頁尾共用。
 - 載入／失敗：資料區域顯示狀態，失敗可重試；導覽入口仍可使用。
 
@@ -104,7 +104,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 篩選：IBA 分類單選（全部＋3 類；若有非 IBA 則另加「其他選集」入口）、基酒複選、香氣複選、長短飲單選、氣泡單選（皆含不限）。口感及家族可先從知識或詳情顯示，如果有時間可加入次要複選組。採 responsive offcanvas：lg 以上常駐，以下按「篩選」開啟側邊面板。共用同一組 DOM 控制項，手機與桌機狀態一致。
 - 不同篩選組交集；同組複選聯集。例：琴酒或蘭姆酒，且有柑橘或草本，且符合分類。
 - 結果標題、動態筆數、作用中條件摘要、清除全部按鈕、排序（預設英文名 A–Z；可選 Z–A、精選優先）。
-- 12 款／頁；不篩選時 12 款為 1 頁，30 款為 3 頁（末頁 6），54 款為 5 頁（末頁 6）。改搜尋、篩選、排序時回第 1 頁；分頁按 session 內目前查詢狀態。顯示上一頁／下一頁及可達頁碼；當前頁 aria-current="page"，無結果隱藏分頁。
+- 6 款／頁；不篩選時 12 款為 2 頁，30 款為 5 頁，54 款為 9 頁。改搜尋、篩選、排序時回第 1 頁；分頁按 session 內目前查詢狀態。顯示上一頁／下一頁及可達頁碼；當前頁 aria-current="page"，無結果隱藏分頁。
 - 共用酒卡：圖片（沒有插畫時用共用杯型圖，圖上不加文字，alt 註明杯型示意）、酒名（英文在上、中文在下）、基酒與 1–2 個風味標籤、可讀收藏鍵、進入詳情。整卡視覺可點區使用合法連結結構，收藏為獨立 button，避免互動元素巢狀。
 - 空結果顯示「找不到符合的酒款」、現有條件及清除入口；讀取失敗提供重試，和空結果區分。
 
@@ -147,7 +147,18 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 - 文化：IBA 酒單與分類簡介，不放精選故事入口；可依酒名跳回詳情。
 - 以 Accordion 分組，每章預設展開第一條；詞條連酒款詳情／套用篩選的圖鑑。詞條錨點先展開該條，章節錨點展開該章第一條。
 
-### 3.6 收藏 favorites.html
+### 3.6 調酒文化 culture.html
+
+目標：用影片與地圖認識經典調酒。資料取自工作簿「影片」「起源地」兩張工作表（data/culture.json）。
+
+- 以 Bootstrap Tabs 分「影片」「起源地圖」，預設影片。
+- 影片：取自各款 IBA 原頁的 YouTube 影片。播放清單列出酒款，預設第一款；播放區 16:9，以該款插畫為封面，按下播放才載入 YouTube。換酒款或切換頁籤時移除播放中的影片。附「在 YouTube 觀看」連結。
+- 起源地圖：Leaflet 搭配 OpenStreetMap 圖磚，顯示 OpenStreetMap 版權。標記彈窗顯示酒名、地點、說明與酒譜連結；座標相同的酒款共用一個標記。旁邊清單列出相同內容，來源集中在頁籤底部。
+- 地點、說明與座標一律取自工作簿，不在程式中增加或改寫。
+- 第一次切到地圖頁籤才建立地圖；圖磚讀不到時顯示提示，清單仍可用。
+- YouTube 與 OpenStreetMap 需要來源網址，頁面與伺服器不設定會擋掉 Referer 的 Referrer-Policy。
+
+### 3.7 收藏 favorites.html
 
 目標：在同瀏覽器、同網站來源保存收藏與輕鬆回訪。
 
@@ -159,15 +170,19 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 
 ## 4. Bootstrap 及前端技術
 
-首版：HTML5 多頁網站、CSS、Bootstrap 5.3.x（實作時選定並固定版本）、原生 JavaScript ES modules、靜態 JSON、localStorage。所有頁面都使用同一版 Bootstrap CSS 與 JS bundle（含 Popper）。本地開發使用 HTTP，例如在專案根目錄執行 python -m http.server 8000，瀏覽 http://localhost:8000/。直接雙擊 HTML 的 file:// 環境常因瀏覽器限制使 fetch JSON／ES module 無法載入；以 HTTP 本機伺服器運行。期末上傳到老師提供的個人空間，資料夾名稱為 project，首頁為 project/index.html，網址形如 /~student/project/。以 python scripts/build-submission.py 產生 dist/project/：先跑工作簿輸出與資料驗證，有錯即停止；只複製六頁引用、JS import 鏈與已發佈資料用到的檔案；再檢查沒有絕對路徑、檔名大小寫與引用完全一致、沒有引用未包含的檔案。上傳整個 dist/project/ 資料夾內容。所有 JSON、圖、頁面與 vendor 路徑均使用相對路徑，支援任意子目錄；上傳後實際點六頁並測深層 id、重整、資產載入。GitHub repo 只作備份，不使用 GitHub Pages。
+首版：HTML5 多頁網站、CSS、Bootstrap 5.3.x（實作時選定並固定版本）、原生 JavaScript ES modules、靜態 JSON、localStorage。所有頁面都使用同一版 Bootstrap CSS 與 JS bundle（含 Popper）。本地開發使用 HTTP，例如在專案根目錄執行 python -m http.server 8000，瀏覽 http://localhost:8000/。直接雙擊 HTML 的 file:// 環境常因瀏覽器限制使 fetch JSON／ES module 無法載入；以 HTTP 本機伺服器運行。期末上傳到老師提供的個人空間，資料夾名稱為 project，首頁為 project/index.html，網址形如 /~student/project/。以 python scripts/build-submission.py 產生 dist/project/：先跑工作簿輸出與資料驗證，有錯即停止；只複製七頁引用、JS import 鏈與已發佈資料用到的檔案；再檢查沒有絕對路徑、檔名大小寫與引用完全一致、沒有引用未包含的檔案。上傳整個 dist/project/ 資料夾內容。所有 JSON、圖、頁面與 vendor 路徑均使用相對路徑，支援任意子目錄；上傳後實際點七頁並測深層 id、重整、資產載入。GitHub repo 只作備份，不使用 GitHub Pages。
 
 建議將固定版 Bootstrap 資產置於 vendor/ 便於課堂離線預覽；如用 CDN 記錄版本與 integrity，依課程要求處理。網站核心不需後端、登入、外部即時推薦或 API key。
 
 | 元件／機制 | 具體使用 | 驗收 |
 |---|---|---|
 | Navbar、Collapse | 全站 .navbar-expand-lg，行動版 toggler | 可收合、鍵盤可用、目前頁 |
+| Dropdown | 導覽列「調酒圖鑑」 | 滑鼠、觸控與鍵盤皆可開合 |
+| Carousel | 首頁精選酒款 | 不自動播放、可滑動、高度一致 |
+| Tabs | 調酒文化的影片與起源地圖 | 方向鍵切換，地圖正常顯示 |
+| Ratio | 調酒文化的播放區 | 維持 16:9 |
 | 網格、utilities | .container、.row、.col-*、.g-*、.d-* | 手機 1、md/lg 2、xl 3 欄（圖鑑有側欄） |
-| Card | 首頁、推薦、圖鑑與收藏的同一渲染器 | 同 id 的資料和收藏一致 |
+| Card | 推薦、圖鑑、相關酒款與收藏的同一渲染器 | 同 id 的資料和收藏一致 |
 | Buttons、Form select、Checks | 基酒、香氣、送出、清除、收藏 | default、focus、active、disabled |
 | Form range | 四維 0–5 滑桿 | 方向鍵、label、數值、不拘 |
 | Input group | 圖鑑搜尋 | 可輸入並清除 |
@@ -181,14 +196,14 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 | Toast | 收藏狀態 | aria-live、操作回饋 |
 | Alert / Spinner | 載入、錯誤、零結果 | 中文明確訊息及可恢復操作 |
 
-上述 15 種元件／機制要能從實際頁面操作驗收。課程若有指定 Tooltip、Modal 或 Carousel，可將有意義的互動加到知識頁或酒款比較，保持資訊層級及可及性。Bootstrap 官方文件：https://getbootstrap.com/docs/5.3/
+上述 19 列元件／機制要能從實際頁面操作驗收。課程若另外指定 Tooltip 或 Modal，可將有意義的互動加到知識頁或酒款比較，保持資訊層級及可及性。Bootstrap 官方文件：https://getbootstrap.com/docs/5.3/
 
 ## 5. 專案結構
 
 ```text
 sip-atlas/
 ├── index.html、finder.html、library.html
-├── cocktail.html、basics.html、favorites.html
+├── cocktail.html、basics.html、culture.html、favorites.html
 ├── AGENTS.md              # 共用規則
 ├── CLAUDE.md              # 只寫 @AGENTS.md
 ├── README.md
@@ -199,7 +214,8 @@ sip-atlas/
 ├── data/                  # 腳本產生，不手改
 │   ├── cocktails.json
 │   ├── taxonomy.json
-│   └── glossary.json
+│   ├── glossary.json
+│   └── culture.json       # 影片與起源地
 ├── css/
 │   └── style.css
 ├── js/
@@ -209,7 +225,7 @@ sip-atlas/
 │   ├── recommend.js       # 推薦計算，不操作 DOM
 │   ├── finder-state.js    # 探索頁偏好的暫存與還原
 │   ├── glossary.js        # 酒款欄位對應知識詞條
-│   └── home.js、finder.js、library.js、detail.js、basics.js、favorites.js
+│   └── home.js、finder.js、library.js、detail.js、basics.js、culture.js、favorites.js
 ├── images/
 │   ├── cocktails/         # <id>.webp
 │   ├── glassware/         # 杯型示意 SVG
@@ -219,10 +235,12 @@ sip-atlas/
 ├── scripts/
 │   ├── export-workbook.py   # 待實作，任務 01
 │   ├── validate-data.py     # 待實作，任務 01
-│   └── optimize-images.py   # 已提供
+│   ├── optimize-images.py   # 已提供
+│   ├── build-submission.py  # 產生繳交資料夾
+│   └── serve.mjs            # 本機靜態伺服器
 ├── tests/
 │   └── recommend.test.mjs
-├── vendor/                # 固定版本的 Bootstrap
+├── vendor/                # 固定版本的 Bootstrap 5.3.9、Leaflet 1.9.4
 └── docs/
     ├── spec.md、design.md、prompts.md
     ├── data-mapping.md    # 工作簿與 JSON 對照
@@ -310,10 +328,11 @@ sip-atlas/
 }
 ```
 
-### 6.2 taxonomy.json / glossary.json
+### 6.2 taxonomy.json / glossary.json / culture.json
 
 - taxonomy.json：schemaVersion；categories、bases、aromas、glassware、techniques、units、collections、drinkFormats、carbonation、mouthfeel、families、allergenTypes 各用物件陣列（id, labelZh, labelEn；可加 description）。例如 ml→毫升、barspoon→吧匙；不定量可 unit:null 且 note 指出材料狀態。
 - glossary.json：schemaVersion、entries[]，每筆 {id, group, nameZh, nameEn, summary, relatedCocktailIds[], sources[]}，group 為 bases/glassware/techniques/flavors/culture 等；詞條可直接使用 taxonomy id 作關聯，錨點唯一。
+- culture.json：schemaVersion: 1；videos[] 每筆 {cocktailId, youtubeId, ibaUrl, checkedAt}；origins[] 每筆 {cocktailId, place, note, lat, lng, sources[]}。只輸出已發佈酒款，同一款在各陣列最多一筆。驗證酒款 id、YouTube 影片 id、IBA 酒譜網址、日期、緯度 ±90、經度 ±180，以及每個地點至少一個來源。
 - UI 的類別、基酒、長短飲、氣泡與香氣選項從已發佈資料及字典生成。Finder 香氣款數採已發布且校準、符合基酒的候選；含零款及已選項。Library 香氣數可從目前搜尋、類別、基酒、型態、氣泡等其他篩選生成（忽略香氣本組），維持同組 OR。總數從實際發布資料計算。
 - 驗證：id 唯一，引用字典合法、URL 為可用 https、來源完整、已發佈材料/步驟非空、圖片存在且 alt 合理、calibrated 四軸風味為完整 0–5 整數且有 notes、已發布 allergen.status reviewed、含有／需確認來源說明及字典合法、精選排名不衝突、關聯酒款存在、發布數符合里程碑。腳本報出 id/欄位/錯誤並非零錯誤碼，人工核對來源仍必要。
 - 誤填分數或未校準不得進推薦。開發可用獨立明標的測試 fixture 驗證完整流程；正式資料不把 fixture 的虛構分數當編輯成果。
@@ -368,7 +387,7 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 - 每頁 viewport meta、lang="zh-Hant-TW"、語意區塊；橫向不溢出、長中英文名可自然換行；圖片有尺寸或 aspect-ratio 預留，不強迫裁杯腳；卡片文字不截斷必要資訊。
 - 行動範圍 360/390，平板 768，桌機 1024/1440px，另測手機橫向、200% 瀏覽器縮放。鍵盤可完整導覽，焦點可見，表單 label、ARIA 狀態同步，offcanvas 關閉後回到觸發點，滑桿可用方向鍵調值。重要資訊有文字，不以色彩單獨傳遞。
 - 內容色彩目標 WCAG AA（一般文字符合 4.5:1、UI 邊界與焦點可辨）；目標觸控面約 44x44 CSS px，圖示 button 有可讀名稱。支援 prefers-reduced-motion。
-- 圖鑑與推薦的非首屏圖片 loading="lazy"、width/height 或固定比例，WebP 壓縮。每頁初始載入避免下載 54 張圖片；每次只繪製當前 12 張卡。圖片失敗可回退共用杯型圖，alt 註明杯型示意。
+- 圖鑑與推薦的非首屏圖片 loading="lazy"、width/height 或固定比例，WebP 壓縮。每頁初始載入避免下載 54 張圖片；每次只繪製當前 6 張卡。圖片失敗可回退共用杯型圖，alt 註明杯型示意。
 - fetch JSON 的 loading/error/empty 分開，訊息可理解。收藏失敗時如實提示。測資料載入失敗時重試與恢復。
 
 ## 9. 交付里程碑
@@ -377,9 +396,9 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 |---|---|---|
 | P0 定義 | 本規格、設計系統、3 杯母圖、首批酒款 | 內容框架、色票、字級、圖片規格確認；有課程特殊要求時補入 |
 | P1 3 款 | 3 款真實資料、首頁/圖鑑/詳情/收藏骨架 | 查資料、直接網址、收藏重整、390px 操作完整，量測每款內容編輯時間 |
-| P2 12 款（必做） | 6 頁、推薦、知識詞條、第一批完整內容與插畫 | 12 款均可查、可解釋推薦、各類 4；RWD 導航與零結果 |
+| P2 12 款（必做） | 7 頁、推薦、知識詞條、第一批完整內容與插畫 | 12 款均可查、可解釋推薦、各類 4；RWD 導航與零結果 |
 | P3 30 款（主要目標） | 資料擴增、複合搜尋、URL 歷史、分頁 | 各類 10；複選/返回/載入失敗及固定演算法案例 |
-| P4 54 款（時間允許） | 各類 18、完整酒譜、風味校準、12 篇故事，目標 54 張插畫 | 資料驗證全通、5 頁分頁、插畫與來源校對、所有驗收案例；若使用杯型圖則逐款在 alt 註明 |
+| P4 54 款（時間允許） | 各類 18、完整酒譜、風味校準、12 篇故事，目標 54 張插畫 | 資料驗證全通、9 頁分頁、插畫與來源校對、所有驗收案例；若使用杯型圖則逐款在 alt 註明 |
 | P5 交付 | README、操作錄影或截圖、結案報告、個人空間網址 | 個人空間網址可使用、課程指定格式、可重現的執行和測試方式、實際元件表 |
 
 內容工時估算：先完整整理 3 款實測每款時間。若每款基本內容 45 分鐘，12 款是 9、30 款是 22.5、54 款是 40.5 人時；額外文化考證、插畫修訂、程式、測試另估。使用小批次發佈使任一階段可操作。
@@ -397,7 +416,9 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 - [ ] 無效 id、錯誤 query、直接網址、瀏覽器返回/前進正常。
 - [ ] 收藏新增/取消、重整、同站多分頁、空清單、儲存失敗狀態。
 - [ ] 360/390/768/992/1024/1200/1440 與橫向、200% 縮放；圖鑑 992 側欄＋兩欄卡，1200 起三欄；鍵盤滑桿、focus、抽屜及 toast。
-- [ ] 工作簿轉 JSON、資料驗證與獨立 JS 測試可重現；build-submission.py 檢查通過，老師個人空間的 /~student/project/ 網址可實際走通六頁、相對資產、詳情直達、收藏重整及篩選抽屜。
+- [ ] 工作簿轉 JSON、資料驗證與獨立 JS 測試可重現；build-submission.py 檢查通過，老師個人空間的 /~student/project/ 網址可實際走通七頁、相對資產、詳情直達、收藏重整及篩選抽屜。
+- [ ] 導覽下拉可用滑鼠、觸控與鍵盤開合；首頁輪播不自動播放、換張時頁面不移動。
+- [ ] 調酒文化：影片可在頁面播放，換酒款會停止播放；切到地圖頁籤時地圖完整顯示。
 - [ ] 每種要求的 Bootstrap 元件實際可操作；截圖標註課程對應元件。
 - [ ] 圖片延遲載入與預留比例，無壞圖；載入失敗改顯示共用杯型圖；文字對比檢查。
 - [ ] 無 console 未處理錯誤、無外部任意 return URL、無秘密金鑰、無誤導資料；文件記錄實際已跑測試、尚未跑的項目及限制。

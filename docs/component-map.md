@@ -1,7 +1,7 @@
 # 元件對照表（任務 02）
 
 來源：`docs/references/prototype/sip-atlas-handoff/`（Bootstrap 5.3.9，定稿 2026-12-18）。
-範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。任務 04 補上 `finder.html`。任務 05 補上 `index.html` 與 `basics.html`。
+範圍：任務 02 的 `library.html`、`cocktail.html`、`favorites.html` 與共用導覽、頁尾。任務 04 補上 `finder.html`。任務 05 補上 `index.html` 與 `basics.html`。任務 09 補上 `culture.html`、導覽下拉與首頁輪播（原型沒有，樣式依 design.md）。
 
 原型只取版面與樣式。class 名稱沿用原型，CSS 重寫進 `css/style.css`，不複製原型的內嵌 `style`、假資料或 `states/` 的 HTML。
 
@@ -24,8 +24,9 @@
 |---|---|---|---|---|
 | 跳至主要內容 | 全部 | `.skip-link`（自訂）、`main#main[tabindex=-1]` | ink、radius-sm | 無 |
 | 導覽列 | 全部 | `.navbar .navbar-expand-lg .atlas-navbar`、`.navbar-toggler`、`.collapse .navbar-collapse`、`.nav-link.active[aria-current=page]`、`.nav-t` 底線 | paper、line、ink、text、accent、control-line、display-font、focus | 無（靜態 HTML，Bootstrap Collapse） |
+| 調酒圖鑑下拉 | 全部 | `.nav-item.dropdown > button.dropdown-toggle[data-bs-toggle=dropdown]`、`.dropdown-menu .dropdown-item` | surface、line、soft-blue、ink | 無（Bootstrap Dropdown） |
 | 品牌字樣 | 全部 | `.navbar-brand`、`.brand-wordmark` | ink、display-font | 無 |
-| 頁尾 | 全部 | `.atlas-footer .container .row`；站名、IBA 說明、「關於本站」→ `basics.html#about`、三項提醒 | line、muted、text、ink | 無（靜態 HTML） |
+| 頁尾 | 全部 | `.atlas-footer .container .row`；站名、IBA 說明、「關於本站」→ `basics.html#about`、「關於作者」、三項提醒 | line、muted、text、ink | 無（靜態 HTML） |
 | 按鈕 | 全部 | `.btn-primary`、`.btn-outline-primary`、`.btn-link` | ink、ink-strong、surface、soft-blue、line、muted、radius-sm | 無 |
 | 焦點外圈 | 全部 | `:focus-visible` | focus（= surface＋ink 雙層） | 無 |
 | Toast | 圖鑑、詳情、收藏 | `.toast-container.position-fixed.bottom-0`、`.toast[role=status]`、`.btn-close-white`、`.btn-toast`（復原） | ink、ink-strong、surface、radius-sm | `cards.js`（showToast） |
@@ -108,7 +109,7 @@
 |---|---|---|---|---|
 | 主視覺 | 首頁 | `.home-hero`、`.home-title`、`.home-cta`＋`.btn` | display-font、heading-zh、muted | 無（靜態 HTML） |
 | 分類入口 | 首頁 | `.row.row-cols-lg-3`、`.cat-entry`＋`.stretched-link` | surface、line、art-paper、control-line、focus | `home.js` |
-| 精選酒款 | 首頁 | 共用酒卡網格；順序取自 `recommend.js` 的精選模式 | 同酒卡 | `home.js`＋`cards.js` |
+| 精選酒款 | 首頁 | `#featured.carousel.slide`、`.carousel-item`、`.carousel-indicators`、`[data-bs-slide]` 按鈕；依 `featuredRank` 排列 | surface、line、ink、control-line | `home.js`（Bootstrap Carousel） |
 | 認識風味 | 首頁 | `.flavor-links` | line | 無（靜態 HTML） |
 | 讀取中、失敗 | 首頁 | 同圖鑑 | 同圖鑑 | `home.js` |
 
@@ -122,6 +123,16 @@
 | 關於本站 | 知識 | `#about`、`dl.about-list` | ink | 無（靜態 HTML） |
 | 詞條資料來源 | 知識 | `.source-list` | 無 | `basics.js` |
 
+## 調酒文化 culture.html（任務 09）
+
+| 元件 | 使用頁面 | Bootstrap 元件與 class | `--atlas-*` 變數 | 負責 JS |
+|---|---|---|---|---|
+| 頁籤 | 文化 | `.nav.nav-tabs.atlas-tabs`、`.tab-pane` | accent、line、ink | Bootstrap Tab |
+| 播放區 | 文化 | `.ratio.ratio-16x9.video-player`、`.video-cover` | art-paper、ink、focus | `culture.js` |
+| 播放清單 | 文化 | `.list-group.video-list > button.list-group-item-action` | surface、soft-blue、accent | `culture.js` |
+| 起源地圖 | 文化 | Leaflet 1.9.4，`.origin-map`、`.map-pin` | accent、surface、line | `culture.js` |
+| 地點清單、來源 | 文化 | `.origin-list`、`.source-list` | line、ink | `culture.js` |
+
 ## JS 分工
 
 | 檔案 | 內容 | 碰 DOM |
@@ -133,7 +144,7 @@
 | `js/recommend.js` | 7.3 推薦排名與香氣款數 | 否 |
 | `js/finder-state.js` | 探索頁偏好的解析與還原時機 | 否 |
 | `js/glossary.js` | 酒款欄位對應知識詞條錨點 | 否 |
-| `js/home.js`、`js/basics.js`、`js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
+| `js/home.js`、`js/basics.js`、`js/culture.js`、`js/library.js`、`js/detail.js`、`js/favorites.js`、`js/finder.js` | 各頁組裝 | 是 |
 
 `search.js` 不在任務清單，但規格 7.1 要求搜尋可單獨驗證，所以拆出。
 

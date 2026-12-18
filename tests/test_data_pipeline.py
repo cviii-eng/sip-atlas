@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts"
 WORKBOOK = ROOT / "content" / "sip-atlas.xlsx"
 DATA = ROOT / "data"
-JSON_FILES = ("cocktails.json", "taxonomy.json", "glossary.json")
+JSON_FILES = ("cocktails.json", "taxonomy.json", "glossary.json", "culture.json")
 SEEDS = ("daiquiri", "negroni", "mojito")
 
 sys.path.insert(0, str(SCRIPTS))
@@ -231,6 +231,37 @@ class FailureTests(PipelineTestCase):
         self.assertNotEqual(code, 0)
         self.assertIn("警告  negroni  allergens.sources", log)
         self.assertTrue(any("checkedAt" in line for line in error_lines(log)), log)
+
+    def edit_culture(self, sheet: str, column: str, value):
+        def mutate(wb, ws, h, rows):
+            target = wb[sheet]
+            header = {cell.value: cell.column for cell in target[1]}
+            target.cell(2, header[column]).value = value
+        return mutate
+
+    def test_unknown_video_cocktail_fails(self):
+        self.assert_export_fails("video-id", self.edit_culture(sw.SHEET_VIDEOS, "酒款 ID", "no-such-drink"),
+                                 "不在 54款製作清單")
+
+    def test_bad_youtube_url_fails(self):
+        self.assert_export_fails("video-url", self.edit_culture(sw.SHEET_VIDEOS, "YouTube 網址", "https://example.org/x"),
+                                 "YouTube 網址")
+
+    def test_bad_coordinates_fail(self):
+        self.assert_export_fails("origin-lat", self.edit_culture(sw.SHEET_ORIGINS, "緯度", 95), "origins.lat")
+        self.assert_export_fails("origin-lng", self.edit_culture(sw.SHEET_ORIGINS, "經度", None), "origins.lng")
+
+    def test_origin_without_source_fails(self):
+        self.assert_export_fails("origin-src", self.edit_culture(sw.SHEET_ORIGINS, "來源 URL（| 分隔）", None),
+                                 "origins.sources")
+
+    def test_culture_skips_unpublished_cocktails(self):
+        workbook = self.copy_workbook("culture-skip", unpublish_all=True)
+        code, log, out = self.export(workbook, "culture-skip")
+        self.assertEqual(code, 0, log)
+        culture = json.loads((out / "culture.json").read_text(encoding="utf-8"))
+        for key in ("videos", "origins"):
+            self.assertEqual({e["cocktailId"] for e in culture[key]}, set(SEEDS))
 
     def test_validate_rejects_tampered_json(self):
         bad = self.tmp / "tampered"

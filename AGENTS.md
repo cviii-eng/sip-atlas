@@ -30,6 +30,7 @@
 ## 指令
 - 安裝：`python -m pip install -r requirements.txt`
 - 本機預覽：`python -m http.server 8000`，開 http://localhost:8000/
+- 備用預覽（Node）：`node scripts/serve.mjs [資料夾] [埠]`，開 http://127.0.0.1:8000/
 - 輸出資料：`python scripts/export-workbook.py`
 - 驗證資料：`python scripts/validate-data.py`
 - 轉換插畫：`python scripts/optimize-images.py`（首頁主圖加 `--hero`）

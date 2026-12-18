@@ -38,6 +38,12 @@ export async function loadGlossary() {
   return (await fetchJson("glossary.json")).entries ?? [];
 }
 
+// 文化頁專用：影片與起源地。
+export async function loadCulture() {
+  const { videos = [], origins = [] } = await fetchJson("culture.json");
+  return { videos, origins };
+}
+
 export function assetUrl(path) {
   return new URL(`../${path}`, import.meta.url).href;
 }

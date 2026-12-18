@@ -642,7 +642,7 @@
         "rum"
       ],
       "collections": [],
-      "featuredRank": null,
+      "featuredRank": 6,
       "intro": "蘭姆酒、椰子奶油與鳳梨汁加冰攪打，質地綿密的熱帶風格長飲。",
       "flavorNote": "鳳梨與椰香濃郁，甜味主導，果酸只在尾端帶出一點亮度。",
       "taste": {
@@ -885,7 +885,7 @@
       "collections": [
         "coffee"
       ],
-      "featuredRank": null,
+      "featuredRank": 4,
       "intro": "伏特加、咖啡利口酒與現萃濃縮咖啡搖盪而成，表面會形成細緻泡沫。",
       "flavorNote": "咖啡的苦與利口酒的甜勢均力敵，酒感藏在咖啡香後面。",
       "taste": {
@@ -989,7 +989,7 @@
         "gin"
       ],
       "collections": [],
-      "featuredRank": null,
+      "featuredRank": 5,
       "intro": "琴酒酸酒加上黑莓利口酒，碎冰讓深紫色慢慢往下暈開。",
       "flavorNote": "檸檬酸味與黑莓甜香並行，越喝莓果味越明顯。",
       "taste": {

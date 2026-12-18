@@ -19,9 +19,10 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUT = ROOT / "dist" / "project"
 
-PAGES = ["index.html", "library.html", "cocktail.html", "favorites.html", "finder.html", "basics.html"]
-# Bootstrap 授權要求散布時附上 LICENSE。
-EXTRA_FILES = ["vendor/bootstrap/LICENSE"]
+PAGES = ["index.html", "library.html", "cocktail.html", "favorites.html", "finder.html", "basics.html",
+         "culture.html"]
+# Bootstrap 與 Leaflet 的授權要求散布時附上 LICENSE。
+EXTRA_FILES = ["vendor/bootstrap/LICENSE", "vendor/leaflet/LICENSE"]
 TEXT_SUFFIXES = {".html", ".css", ".js", ".json", ".svg"}
 ASSET_SUFFIXES = r"html|js|mjs|json|css|svg|webp|png|jpe?g|gif|ico|woff2?"
 EXTERNAL_SCHEMES = {"http", "https", "mailto", "tel", "data"}
@@ -46,7 +47,7 @@ def run_step(label: str, args: list[str]) -> None:
 
 
 def collect_files() -> list[str]:
-    """從六頁的引用、JS 的 import 鏈與資料推導檔案，尚未接上頁面的模組和資料不放。"""
+    """從各頁的引用、JS 的 import 鏈與資料推導檔案，尚未接上頁面的模組和資料不放。"""
     files = list(PAGES) + list(EXTRA_FILES)
     scripts: list[str] = []
     for page in PAGES:
@@ -58,6 +59,8 @@ def collect_files() -> list[str]:
                 files.append(target)
                 if target.endswith(".js") and not target.startswith("vendor/"):
                     scripts.append(target)
+                if target.endswith(".css"):
+                    files += css_assets(target, (ROOT / target).read_text(encoding="utf-8"))
 
     seen: set[str] = set()
     while scripts:
@@ -84,6 +87,16 @@ def collect_files() -> list[str]:
         if cocktail.get("glass"):
             files.append(f"images/glassware/{cocktail['glass']}.svg")
     return sorted(set(files))
+
+
+def css_assets(rel: str, text: str) -> list[str]:
+    """樣式表 url() 與 @import 指到的檔案，路徑換成相對於網站根目錄。"""
+    found = []
+    for match in re.finditer(r"""url\(\s*["']?([^"')]+)["']?\s*\)|@import\s+["']([^"']+)["']""", text):
+        target = classify(match.group(1) or match.group(2))
+        if target:
+            found.append(os.path.normpath(os.path.join(os.path.dirname(rel), target)).replace("\\", "/"))
+    return found
 
 
 def copy_files(files: list[str], out: Path) -> list[str]:
@@ -170,6 +183,9 @@ def check_output(out: Path) -> tuple[list[str], list[str], set[str]]:
 
     for rel in all_files:
         path = out / rel
+        if rel.startswith("vendor/") and path.suffix == ".css":
+            for target in css_assets(rel, path.read_text(encoding="utf-8")):
+                check_ref(out, rel, [""], target, errors, used)
         if path.suffix not in TEXT_SUFFIXES or rel.startswith("vendor/"):
             continue
         text = path.read_text(encoding="utf-8")
@@ -191,10 +207,8 @@ def check_output(out: Path) -> tuple[list[str], list[str], set[str]]:
                 check_ref(out, rel, [here], target, errors, used)
 
         elif path.suffix == ".css":
-            for match in re.finditer(r"""url\(\s*["']?([^"')]+)["']?\s*\)|@import\s+["']([^"']+)["']""", text):
-                target = classify(match.group(1) or match.group(2))
-                if target:
-                    check_ref(out, rel, [here], target, errors, used)
+            for target in css_assets(rel, text):
+                check_ref(out, rel, [""], target, errors, used)
 
         elif path.suffix == ".js":
             for match in re.finditer(r"""(?:from|import)\s*\(?\s*["']([^"']+)["']""", text):
