@@ -9,7 +9,7 @@
 | 2 | CC | `01-data-pipeline.md`，可與設計同時做 | 三款輸出成 JSON 且驗證通過 |
 | 2 | GPT | 三款種子插畫，見 `../illustrations.md` | 與母圖並排後風格一致 |
 | 3 | CC | `02-core-flow.md` | 圖鑑 → 詳情 → 收藏可操作 |
-| 4 | CC | `03-deploy.md` | 公開網址可用 |
+| 4 | CC | `03-deploy.md` | 繳交資料夾可用 |
 | 5 | CC | `04-finder.md` | 推薦結果與理由正確 |
 | 6 | CD | 首頁、知識、收藏三頁 | 沿用同一套元件 |
 | 7 | CC | `05-home-basics.md` | 六頁都能使用 |

@@ -156,7 +156,7 @@ Sip Atlas 是結合個人風味推薦、經典調酒圖鑑、調酒知識與收�
 
 ## 4. Bootstrap 及前端技術
 
-首版：HTML5 多頁網站、CSS、Bootstrap 5.3.x（實作時選定並固定版本）、原生 JavaScript ES modules、靜態 JSON、localStorage。所有頁面都使用同一版 Bootstrap CSS 與 JS bundle（含 Popper）。本地開發使用 HTTP，例如在專案根目錄執行 python -m http.server 8000，瀏覽 http://localhost:8000/。直接雙擊 HTML 的 file:// 環境常因瀏覽器限制使 fetch JSON／ES module 無法載入；以 HTTP 本機伺服器運行。期末須部署 GitHub Pages 並繳交實際可訪問的 HTTPS 網址。發布分支 root 應有 index.html，Settings → Pages → Deploy from a branch（實際選擇部署分支及 /）；也可用 Pages Actions。所有 JSON、圖、頁面與 vendor 路徑均使用相對路徑，支援 /<repo>/ 子目錄；部署後實際點六頁並測深層 id、重整、資產載入。官方：https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+首版：HTML5 多頁網站、CSS、Bootstrap 5.3.x（實作時選定並固定版本）、原生 JavaScript ES modules、靜態 JSON、localStorage。所有頁面都使用同一版 Bootstrap CSS 與 JS bundle（含 Popper）。本地開發使用 HTTP，例如在專案根目錄執行 python -m http.server 8000，瀏覽 http://localhost:8000/。直接雙擊 HTML 的 file:// 環境常因瀏覽器限制使 fetch JSON／ES module 無法載入；以 HTTP 本機伺服器運行。期末上傳到老師提供的個人空間，資料夾名稱為 project，首頁為 project/index.html，網址形如 /~student/project/。以 python scripts/build-submission.py 產生 dist/project/：先跑工作簿輸出與資料驗證，有錯即停止；只複製六頁引用、JS import 鏈與已發佈資料用到的檔案；再檢查沒有絕對路徑、檔名大小寫與引用完全一致、沒有引用未包含的檔案。上傳整個 dist/project/ 資料夾內容。所有 JSON、圖、頁面與 vendor 路徑均使用相對路徑，支援任意子目錄；上傳後實際點六頁並測深層 id、重整、資產載入。GitHub repo 只作備份，不使用 GitHub Pages。
 
 建議將固定版 Bootstrap 資產置於 vendor/ 便於課堂離線預覽；如用 CDN 記錄版本與 integrity，依課程要求處理。網站核心不需後端、登入、外部即時推薦或 API key。
 
@@ -375,7 +375,7 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 | P2 12 款（必做） | 6 頁、推薦、知識詞條、第一批完整內容與插畫 | 12 款均可查、可解釋推薦、各類 4；RWD 導航與零結果 |
 | P3 30 款（主要目標） | 資料擴增、複合搜尋、URL 歷史、分頁 | 各類 10；複選/返回/載入失敗及固定演算法案例 |
 | P4 54 款（時間允許） | 各類 18、完整酒譜、風味校準、12 篇故事，目標 54 張插畫 | 資料驗證全通、5 頁分頁、插畫與來源校對、所有驗收案例；若使用杯型圖則逐款在 alt 註明 |
-| P5 交付 | README、操作錄影或截圖、結案報告、GitHub Pages 網址 | 公開網址可使用、課程指定格式、可重現的執行和測試方式、實際元件表 |
+| P5 交付 | README、操作錄影或截圖、結案報告、個人空間網址 | 個人空間網址可使用、課程指定格式、可重現的執行和測試方式、實際元件表 |
 
 內容工時估算：先完整整理 3 款實測每款時間。若每款基本內容 45 分鐘，12 款是 9、30 款是 22.5、54 款是 40.5 人時；額外文化考證、插畫修訂、程式、測試另估。使用小批次發佈使任一階段可操作。
 
@@ -392,7 +392,7 @@ Bootstrap 5.3 預設 mobile-first：xs <576、sm >=576、md >=768、lg >=992、x
 - [ ] 無效 id、錯誤 query、直接網址、瀏覽器返回/前進正常。
 - [ ] 收藏新增/取消、重整、同站多分頁、空清單、儲存失敗狀態。
 - [ ] 360/390/768/992/1024/1200/1440 與橫向、200% 縮放；圖鑑 992 側欄＋兩欄卡，1200 起三欄；鍵盤滑桿、focus、抽屜及 toast。
-- [ ] 工作簿轉 JSON、資料驗證與獨立 JS 測試可重現；GitHub Pages HTTPS 網址可實際走通六頁、相對資產、詳情直達及收藏重整。
+- [ ] 工作簿轉 JSON、資料驗證與獨立 JS 測試可重現；build-submission.py 檢查通過，老師個人空間的 /~student/project/ 網址可實際走通六頁、相對資產、詳情直達、收藏重整及篩選抽屜。
 - [ ] 每種要求的 Bootstrap 元件實際可操作；截圖標註課程對應元件。
 - [ ] 圖片延遲載入與預留比例，無壞圖；載入失敗改顯示共用杯型圖；文字對比檢查。
 - [ ] 無 console 未處理錯誤、無外部任意 return URL、無秘密金鑰、無誤導資料；文件記錄實際已跑測試、尚未跑的項目及限制。

@@ -9,7 +9,7 @@
 ## 技術
 - 靜態多頁網站：HTML、Bootstrap 5.3（固定同一版本）、原生 JavaScript ES modules、JSON、localStorage
 - 不加框架、打包工具、後端或 API key
-- 所有路徑用相對路徑，要能在 GitHub Pages 的 `/<repo>/` 子目錄運作
+- 所有路徑用相對路徑，要能在老師個人空間的 `/~student/project/` 子目錄運作
 - 顏色、間距、字體只用 `css/style.css` 的 `--atlas-*` 變數
 
 ## 資料
@@ -33,6 +33,7 @@
 - 輸出資料：`python scripts/export-workbook.py`
 - 驗證資料：`python scripts/validate-data.py`
 - 轉換插畫：`python scripts/optimize-images.py`
+- 產生繳交資料夾：`python scripts/build-submission.py`（輸出 `dist/project/`）
 - 資料流程測試：`python -m unittest tests/test_data_pipeline.py -v`
 - 推薦測試：`node --test tests/recommend.test.mjs`
 - 搜尋測試：`node --test tests/search.test.mjs`
