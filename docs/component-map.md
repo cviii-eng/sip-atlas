@@ -158,6 +158,6 @@
 ## 資料與素材缺口（只回報，不補造）
 
 - 三款種子 `story` 都是 null：「文化與故事」整段省略，資料來源改全寬。原型的 Negroni 故事不搬。
-- 12 款插畫已審核（2026-12-18），工作簿改為 illustration；已發佈的三款顯示插畫，載入失敗時改用杯型圖。
+- 12 款插畫已審核（2026-12-18），工作簿改為 illustration；已發佈的 12 款都顯示插畫，載入失敗時改用杯型圖。
 - 網站 `data/glossary.json` 為 0 筆，basics.html 本任務是「製作中」頁；詳情頁連往知識詞條的連結先指向 `basics.html`。
-- `images/glassware/` 沒有 collins、unknown 的 SVG；現有三款用不到。
+- `images/glassware/` 沒有 collins、unknown 的 SVG；現有 12 款用不到。
